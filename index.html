@@ -1,6 +1,98 @@
 <!doctype html>
 <html lang="ja">
 <head>
+<!-- ============================================================
+     Google Analytics 4 / Bible Reality（測定ID: G-LYL7553FF3）
+     設置場所：全ページの <head> 直後（他のタグより前）に、この全文を1回だけ貼り付け
+     ・見た目／レイアウト／文言／既存機能には一切影響しません
+     ・個人情報・決済情報は送信しません
+     ============================================================ -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-LYL7553FF3"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+
+  (function () {
+    var MEASUREMENT_ID = 'G-LYL7553FF3';
+
+    // --- 重複計測の防止：このタグが2回貼られても、設定とイベントは1回だけ ---
+    if (window.__brGa4Installed) return;
+    window.__brGa4Installed = true;
+
+    // --- 個人情報の混入防止：URLのクエリにメール・電話・氏名等が含まれていたら除去 ---
+    function cleanUrl(href) {
+      try {
+        var u = new URL(href);
+        var drop = /(mail|tel|phone|name|address|addr|zip|card|token|password|pass)/i;
+        var keys = [];
+        u.searchParams.forEach(function (v, k) { keys.push(k); });
+        keys.forEach(function (k) {
+          var v = u.searchParams.get(k) || '';
+          if (drop.test(k) || v.indexOf('@') !== -1) u.searchParams.delete(k);
+        });
+        return u.toString();
+      } catch (e) { return href; }
+    }
+
+    gtag('js', new Date());
+    gtag('config', MEASUREMENT_ID, {
+      page_location: cleanUrl(location.href)
+    });
+
+    // --- 入会ボタンのクリック（＝入会手続きページへの遷移）---
+    // 申込フォーム（reservestock）へのリンクを自動検知。ボタンが増えても追記不要。
+    var JOIN_LINK = /reservestock\.jp\/conclusion_form\//i;
+
+    function joinPosition(a) {
+      if (a.closest('header')) return 'header';
+      if (a.closest('footer')) return 'footer';
+      var sec = a.closest('section');
+      if (sec) {
+        if (sec.id) return sec.id;
+        if (sec.className) return String(sec.className).split(/\s+/)[0];
+      }
+      // ページ内の何番目の入会リンクか（位置の目安）
+      var all = document.querySelectorAll('a[href*="reservestock.jp/conclusion_form/"]');
+      for (var i = 0; i < all.length; i++) if (all[i] === a) return 'cta_' + (i + 1);
+      return 'unknown';
+    }
+
+    document.addEventListener('click', function (ev) {
+      var a = ev.target && ev.target.closest ? ev.target.closest('a[href]') : null;
+      if (!a || !JOIN_LINK.test(a.href)) return;
+      var url = a.href.split('?')[0].split('#')[0]; // クエリは送らない
+      gtag('event', 'join_click', {
+        link_url: url,
+        link_text: (a.textContent || '').replace(/\s+/g, ' ').trim().slice(0, 100),
+        link_position: joinPosition(a),
+        transport_type: 'beacon'
+      });
+    }, true);
+
+    // --- スクロール深度（25/50/75/100%）---
+    // GA4標準の拡張計測は90%のみなので、段階的な到達率を補完。各段階は1ページ1回。
+    var marks = [25, 50, 75, 100], sent = {}, ticking = false;
+    function checkScroll() {
+      ticking = false;
+      var doc = document.documentElement, body = document.body;
+      var full = Math.max(doc.scrollHeight, body ? body.scrollHeight : 0);
+      var seen = (window.pageYOffset || doc.scrollTop) + window.innerHeight;
+      if (full <= 0) return;
+      var pct = Math.min(100, Math.round(seen / full * 100));
+      for (var i = 0; i < marks.length; i++) {
+        var m = marks[i];
+        if (pct >= m && !sent[m]) {
+          sent[m] = true;
+          gtag('event', 'scroll_depth', { percent_scrolled: m });
+        }
+      }
+    }
+    window.addEventListener('scroll', function () {
+      if (!ticking) { ticking = true; requestAnimationFrame(checkScroll); }
+    }, { passive: true });
+  })();
+</script>
+<!-- ============ /Google Analytics 4 ============ -->
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Bible Reality｜聖書がわかれば世界が読める</title>
