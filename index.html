@@ -903,12 +903,12 @@ footer{font-size:.88rem}
     <p class="lead reveal d1">横にスワイプして、直近の回をのぞいてみてください。</p>
   </div>
   <div class="rail reveal d1">
-    <div class="th a2"><span class="no">Bible Reality 141</span><div class="t"><small>世界が報じない</small><span class="gold">エルサレム<br>の今</span></div><div class="dt">2026.9.9</div></div>
     <div class="th a3"><span class="no">Bible Reality 142</span><div class="t"><small>世界が消したい</small><span class="gold">イスラエル<br>の歴史</span></div><div class="dt">2026.9.23</div></div>
     <div class="th a4"><span class="no">Bible Reality 143</span><div class="t"><small>ソロモンの海 海底考古学の衝撃</small><span class="gold">明かされる<br>3000年前の真実</span></div><div class="dt">2026.10.7</div></div>
     <div class="th a5"><span class="no">Bible Reality 144</span><div class="t"><small>大逆転の世界史</small><span class="gold">地底からの<br>叫び声</span></div><div class="dt">2026.10.14</div></div>
     <div class="th a6"><span class="no">Bible Reality 145</span><div class="t"><span class="gold">真の勝利者<br>は誰か？</span></div><div class="dt">2026.11.11</div></div>
-    <div class="th a1"><span class="no">Bible Reality 146</span><div class="t"><small>米中露の平和宣言</small><span class="gold">反キリスト<br>統治への暗示</span></div><div class="dt">最新回</div></div>
+    <div class="th a1"><span class="no">Bible Reality 146</span><div class="t"><small>米中露の平和宣言</small><span class="gold">反キリスト<br>統治への暗示</span></div><div class="dt">2026.11.25</div></div>
+    <div class="th a2"><span class="no">Bible Reality 147</span><div class="t"><span class="gold">第四の国に立つ<br>十人の王</span></div><div class="dt">最新回</div></div>
   </div>
 </section>
 
@@ -1091,6 +1091,7 @@ footer{font-size:.88rem}
 <li><b>第144回</b><span>地底からの叫び声　大逆転の世界史</span></li>
 <li><b>第145回</b><span>真の勝利者は誰か？</span></li>
 <li><b>第146回</b><span>反キリスト統治への暗示</span></li>
+<li><b>第147回</b><span>第四の国に立つ十人の王</span></li>
       </ol>
     </details>
   </div>
@@ -1574,7 +1575,7 @@ o.style.cssText='position:fixed;inset:0;z-index:2147483647;background:#000 url(i
 document.body.appendChild(o)})();
 
 /* real thumbnails: put the image in img_opt/ and add a line to TH, then run build.py. Falls back to the CSS design if missing */
-const TH={140:'img/th140.webp',141:'img/th141.webp',142:'img/th142.webp',143:'img/th143.webp',144:'img/th144.webp',145:'img/th145.webp',146:'img/th146.webp'};
+const TH={140:'img/th140.webp',141:'img/th141.webp',142:'img/th142.webp',143:'img/th143.webp',144:'img/th144.webp',145:'img/th145.webp',146:'img/th146.webp',147:'img/th147.webp'};
 $$('.th').forEach(el=>{
   const n=(el.querySelector('.no').textContent.match(/\d+/)||[])[0];if(!n||!TH[n])return;
   const im=new Image();im.alt='Bible Reality '+n;im.className='real';im.decoding='async';
