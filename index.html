@@ -769,7 +769,8 @@ h2.title.topics-title{font-size:clamp(1.15rem,5.7vw,2.5rem)!important;line-heigh
 .final::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 50% 40%,rgba(5,6,10,.2),var(--bg) 85%);z-index:1}
 .final .wrap{position:relative;z-index:2}
 .final .logo-st{display:block;width:min(var(--cw,100vw),1672px);max-width:none;height:auto;aspect-ratio:1672/941;object-fit:contain;margin:0 0 clamp(12px,3.2vw,40px) calc(50% - min(var(--cw,100vw),1672px)/2);border-radius:0;box-shadow:none}
-.final h2{font-family:var(--sans);font-weight:900;font-size:clamp(1.6rem,5.4vw,3.6rem);line-height:1.3}
+.final h2 .gold{filter:none}
+.final h2{filter:drop-shadow(0 2px 0 var(--gold4)) drop-shadow(0 8px 14px rgba(0,0,0,.65));font-family:var(--sans);font-weight:900;font-size:clamp(1.6rem,5.4vw,3.6rem);line-height:1.3}
 .final p.s{margin:clamp(14px,3vw,26px) auto 0;max-width:42em;color:#f0ecdf;font-family:var(--serif);font-weight:700;font-size:clamp(1.02rem,4.4vw,1.3rem);line-height:1.8;letter-spacing:.03em}
 .final .acts{margin-top:36px;display:flex;flex-direction:column;align-items:center;gap:14px}
 .final .acts small{color:var(--mute)}
@@ -1653,10 +1654,10 @@ setTimeout(fit,400);setTimeout(fit,1500);mq.addEventListener&&mq.addEventListene
 <section class="final" id="final">
   <div class="bgimg"></div>
   <div class="wrap">
-    <img class="logo-st reveal" src="img/8.webp" alt="Bible Reality 聖書がわかれば世界が読める">
-    <h2 class="reveal"><span class="gold"><span class="nw">今すぐ、この視点を</span><span class="nw">手に入れる！</span></span></h2>
-    <p class="s reveal d2">都市伝説の、その先へ。<br><span class="nw">世界の見え方が変われば、</span><span class="nw">ニュースの意味も変わる。</span></p>
-    <div class="acts reveal d3">
+    <img class="logo-st" src="img/8.webp" alt="Bible Reality 聖書がわかれば世界が読める">
+    <h2><span class="gold"><span class="nw">今すぐ、この視点を</span><span class="nw">手に入れる！</span></span></h2>
+    <p class="s">都市伝説の、その先へ。<br><span class="nw">世界の見え方が変われば、</span><span class="nw">ニュースの意味も変わる。</span></p>
+    <div class="acts">
       <a class="btn gold-btn xl cta go-btn" href="https://smart.reservestock.jp/conclusion_form/index/5777" target="_blank" rel="noopener"><span style="text-align:center;line-height:1.5;letter-spacing:.12em">GO</span></a>
       <small>申込フォーム（リザーブストック）へ移動します</small>
     </div>
