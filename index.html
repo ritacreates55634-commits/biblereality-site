@@ -613,6 +613,11 @@ h2.title.topics-title{font-size:clamp(1.15rem,5.7vw,2.5rem)!important;line-heigh
 .inst .profile .eyebrow{margin-bottom:14px}
 .inst .profile p+p{margin-top:16px}
 .inst .profile p:not(.eyebrow){font-size:.95rem;line-height:1.95;color:#d9d5ca;max-width:52em}
+.inst .profile .books-t{margin:26px 0 10px;font-size:.95rem;font-weight:700;letter-spacing:.08em;color:#f9c953}
+.inst .profile .books{margin:0;padding:0;list-style:none;max-width:52em}
+.inst .profile .books li{position:relative;padding-left:1.1em;font-size:.9rem;line-height:1.8;color:#d9d5ca}
+.inst .profile .books li+li{margin-top:6px}
+.inst .profile .books li::before{content:"";position:absolute;left:.1em;top:.8em;width:5px;height:5px;border-radius:50%;background:#f9c953}
 .inst .pts{display:grid;gap:12px;margin-top:20px;list-style:none}
 .inst .pts li{padding:14px 18px;border:1px solid var(--line);border-radius:12px;background:rgba(255,255,255,.02);font-size:.95rem}
 .inst .pts li b{color:var(--gold2)}
@@ -764,15 +769,15 @@ h2.title.topics-title{font-size:clamp(1.15rem,5.7vw,2.5rem)!important;line-heigh
 .faq .ans{padding:0 0 12px;color:#d2cec3;font-size:clamp(.98rem,3.8vw,1.12rem);line-height:1.85;max-width:46em}
 
 /* final */
-.final{overflow:hidden;text-align:center}
+.final{overflow:hidden;text-align:center;padding:clamp(14px,2.6vw,44px) 0 clamp(22px,4vw,56px)}
 .final .bgimg{position:absolute;inset:0;background:url(img/5.webp) center/cover;opacity:.55;z-index:0}
 .final::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 50% 40%,rgba(5,6,10,.2),var(--bg) 85%);z-index:1}
 .final .wrap{position:relative;z-index:2}
 .final .logo-st{display:block;width:min(var(--cw,100vw),1672px);max-width:none;height:auto;aspect-ratio:1672/941;object-fit:contain;margin:0 0 clamp(12px,3.2vw,40px) calc(50% - min(var(--cw,100vw),1672px)/2);border-radius:0;box-shadow:none}
 .final h2 .gold{filter:none}
 .final h2{filter:drop-shadow(0 2px 0 var(--gold4)) drop-shadow(0 8px 14px rgba(0,0,0,.65));font-family:var(--sans);font-weight:900;font-size:clamp(1.6rem,5.4vw,3.6rem);line-height:1.3}
-.final p.s{margin:clamp(14px,3vw,26px) auto 0;max-width:42em;color:#f0ecdf;font-family:var(--serif);font-weight:700;font-size:clamp(1.02rem,4.4vw,1.3rem);line-height:1.8;letter-spacing:.03em}
-.final .acts{margin-top:36px;display:flex;flex-direction:column;align-items:center;gap:14px}
+.final p.s{margin:clamp(14px,3vw,26px) auto 0;max-width:42em;color:#f0ecdf;font-family:var(--serif);font-weight:700;font-size:clamp(1.02rem,4.4vw,1.3rem);line-height:1.65;letter-spacing:.03em}
+.final .acts{margin-top:clamp(18px,3vw,32px);display:flex;flex-direction:column;align-items:center;gap:14px}
 .final .acts small{color:var(--mute)}
 
 /* demo form */
@@ -1131,9 +1136,39 @@ l.addEventListener("scroll",upd,{passive:true});addEventListener("resize",upd);a
       <summary><span class="op">詳しいプロフィールを見る</span><span class="cl">詳しいプロフィールを閉じる</span></summary>
     <div class="profile">
       <p class="eyebrow">Profile</p>
-      <p>10代の頃、序列主義の教育体制に疑問を抱き、日本初のフリースクール「寺子屋学園」を設立。<br>全米フリースクール連合議長パット・モンゴメリー女史との対談（続・教育に強制はいらない/一光社/1982年掲載）や、立松 和平（作家）、保坂 展人（元 衆議院議員）との対談（今・人間として/径書房1982年創刊第3号掲載）等、教育界において活発な活動を展開。<br>教育問題と並行して音楽活動にも力を注ぎ、新人歌手のバックなどのキャリアを積み、91年、ポリドール系のレーベルよりデビュー。</p>
-      <p>93年渡米し、一般カウンセリング・プリマリタル・カウンセリング・聖書学などを学び、インターンを経て牧師になる。<br>2000年に出版した処女作「この人と結婚していいの？」（新潮社）が24万部を超えるベストセラーに。著書多数。</p>
-      <p>アーティスト/プロデューサーとして、HEAVENESEを率い、日本国内のみならず、海外においても精力的に活動を展開している。<br>現在は、フリースクール代表をはじめ、牧師・カウンセラー・カフェオーナー・ミュージシャン・作家・企業セミナー講師など多岐に渡りKumikoと夫婦二人三脚で精力的に活躍。</p>
+      <p>10代の頃、序列主義的な教育体制に疑問を抱き、日本初のフリースクール「寺子屋学園」を設立。全米フリースクール連合議長パット・モンゴメリー女史との対談（『続・教育に強制はいらない』一光社／1982年掲載）や、立松和平（作家）、保坂展人（元衆議院議員）らとの対談（『今・人間として』径書房／1982年創刊第3号掲載）など、10代の頃から教育問題に取り組み、精力的な活動を展開する。</p>
+      <p>教育問題への取り組みと並行して音楽活動にも力を注ぎ、ファッションショーの音楽監督や新人歌手のバックミュージシャンなどを務める。20歳のとき、ゴスペルミュージカルに魅了され渡米。帰国後は聖歌隊の指揮をはじめ、独自の音楽活動を展開し、1991年、ポリドール系のレーベルよりデビュー。</p>
+      <p>1993年、再び渡米し、一般カウンセリング、プリマリタル・カウンセリング、聖書学などを学ぶ。インターンシップを経て、1994年3月、牧師となる。</p>
+      <p>1995年9月、米国で活躍するゴスペルミュージシャンたちの無償の協力を得て、阪神・淡路大震災の被災者支援コンサート「ゴスペルフェスタ」を企画・制作。活動拠点を日本に移し本格的活動を開始。</p>
+      <p>2000年に出版した『この人と結婚していいの？』（新潮文庫）は、24万部を超えるロングセラーとなる。</p>
+      <p>米国で広く行われているプリマリタル・カウンセリング（結婚前カウンセリング）を日本で初めて本格的に導入した第一人者として、結婚情報誌『ゼクシィ』をはじめ、ブライダル業界からも厚い信頼を得ている。日本社会にPMSという概念を広く浸透させた立役者でもある。</p>
+      <p>2005年、グラミー賞を8度受賞したゴスペル界の巨匠、アンドレー・クラウチと共同で、日本の伝統音楽とゴスペルやR&amp;Bなどのブラックミュージックを融合させた音楽プロジェクトの制作に着手。</p>
+      <p>2012年、HEAVENESE（ヘヴニーズ）名義で、米国Stiletto Flats Musicより全米デビューEPをリリース。3度の米国ツアーをはじめ、台湾、中東のドバイ、イスラエル、アフリカのエチオピア、エリトリアなどで公演を成功させる。</p>
+      <p>特に、長年にわたり対立してきたエチオピアとエリトリアの和平に寄与した日本の音楽グループとして高い評価を受け、その活動は地上波テレビなどのメディアでも取り上げられた。</p>
+      <p>コンサート活動にとどまらず、2011年の初の米国ツアーでは、在ロサンゼルス日本国総領事館主催の「天皇誕生日祝賀会及び新総領事着任祝賀会」において、夫婦でそれぞれ日米両国の国歌を独唱。</p>
+      <p>また、2012年11月の2度目の米国ツアーでは、ロサンゼルス郡、グランドパーク、国際交流基金、在ロサンゼルス日本国総領事館共催の「日米桜植樹100周年セレモニー」においても、日米友好の証として、夫婦でそれぞれ両国の国歌を独唱した。</p>
+      <p>カウンセリングの分野では、「人は自分の信じている通りにしか生きられない」という理念に基づく「自尊心理論」の提唱者として、恋愛・結婚カウンセリングを中心に、人間関係全般や進路指導など、多岐にわたる相談に応じている。</p>
+      <p>2016年、東久邇宮まごころ文化褒賞を受賞。</p>
+      <p>2020年4月5日、緊急事態宣言の発令を目前に控え、日本橋三井ホールで開催予定だったライブが延期を余儀なくされたことを受け、一度限りの予定でYouTubeを通じた初のライブ配信を実施。</p>
+      <p>以来、毎週日曜日、休むことなく配信を継続。コロナ問題をはじめとする世界情勢を、米国メディアの報道などを通して紹介する時事問題コーナーに加え、社会風刺を盛り込んだパロディやコント、音楽、歴史などを織り交ぜた独自の教育的エンターテインメント番組へと発展する。</p>
+      <p>現在も「HEAVENESE style season 4 ever」として、毎週日曜日に配信を続けている。</p>
+      <p>現在、株式会社コミティッド代表、コミティッド・ジャパン牧師、KICK BACK CAFEオーナー、プリマリタル・カウンセラー、プリマリタルカウンセリング協会理事長、ホスピタリティー・ウエディング協会理事、HEAVENESEリーダー、企業セミナー講師、作家として、夫婦二人三脚で多岐にわたる活動を展開している。</p>
+      <h4 class="books-t">主な著書</h4>
+      <ul class="books">
+        <li>『この人と結婚していいの？』（新潮文庫）</li>
+        <li>『本当に好きな人と世界でいちばん幸せになる！』（すばる舎）</li>
+        <li>『選ばれて幸せになる7つの法則』（光文社 知恵の森文庫）</li>
+        <li>『あなたが輝く奇跡の法則』（JCベストブックス）</li>
+        <li>『明けない夜はない Gospel Voice』（ディスカヴァー・トゥエンティワン）</li>
+        <li>『大好きな彼と別れて世界で一番悲しいときに読む本』（青春出版社）</li>
+        <li>『ほんのちょっとでも結婚が気になるあなたへ』（角川書店）</li>
+        <li>『あなたを苦しめる過去から自由になる本』（すばる舎）</li>
+        <li>『超訳聖書 古代ユダヤ賢人の言葉』（ディスカヴァー・トゥエンティワン）</li>
+        <li>『50年後も幸せな夫婦でいられる方法』（主婦の友社）</li>
+        <li>『結婚に遅いということはない 「いつかは結婚」をかたちにする本』（さくら舎）</li>
+        <li>『Happy Wedding Diary 幸せな結婚のための253問』（河出書房新社）</li>
+        <li>『あなたを苦しめる母から自由になる本 母から離れ、自分らしい結婚を手に入れるレッスン』（SBクリエイティブ）</li>
+      </ul>
     </div>
     </details>
   </div>
