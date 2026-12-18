@@ -1190,7 +1190,11 @@ p.style.height=Math.max(H,Math.ceil(h*s)+84+24)+"px"}
 var t;function q(){clearTimeout(t);t=setTimeout(fit,30)}
 fit();addEventListener("resize",q);addEventListener("load",fit);addEventListener("pageshow",fit);
 if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);
-var d=p.querySelector("details");if(d)d.addEventListener("toggle",fit);
+var d=p.querySelector("details");
+if(d){var sm=d.querySelector("summary"),keepY=null,root=document.documentElement;
+function restore(){if(keepY===null)return;if(Math.abs(scrollY-keepY)>2)scrollTo({top:keepY,left:0,behavior:"instant"})}
+sm&&sm.addEventListener("click",function(){keepY=scrollY;root.style.scrollSnapType="none";root.style.scrollBehavior="auto";[0,60,200,500].forEach(function(t){setTimeout(restore,t)});setTimeout(function(){keepY=null;root.style.scrollBehavior="";if(!d.open)root.style.scrollSnapType=""},900)});
+d.addEventListener("toggle",function(){var y=keepY===null?scrollY:keepY;fit();if(Math.abs(scrollY-y)>2)scrollTo({top:y,left:0,behavior:"instant"})})}
 setTimeout(fit,400);setTimeout(fit,1500);mq.addEventListener&&mq.addEventListener("change",fit)})();</script>
 <!-- TOPICS -->
 <section class="topics" id="topics">
@@ -1746,7 +1750,8 @@ const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 /* いつでも、ファーストビューから表示する(ハッシュ付きリンク、再読み込み、戻る操作でも) */
 (function(){
-  const top=()=>{window.scrollTo(0,0)};
+  let touched=false;['pointerdown','touchstart','wheel','keydown','mousedown'].forEach(ev=>addEventListener(ev,()=>{touched=true},{passive:true,capture:true,once:true}));
+  const top=()=>{if(!touched)window.scrollTo(0,0)};
   top();
   addEventListener('load',()=>{top();setTimeout(top,60);setTimeout(top,400)});
   addEventListener('pageshow',e=>{if(e.persisted)top()});
