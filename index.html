@@ -99,6 +99,7 @@
 <meta name="description" content="都市伝説、UFO、陰謀論、世界情勢、ユダヤ問題。一次資料である聖書から世界を読み解く、非キリスト教牧師・石井希尚（Marre）のオンライン講座。全回アーカイブ見放題、1か月だけでもOK。">
 <meta property="og:title" content="Bible Reality｜聖書がわかれば世界が読める">
 <meta property="og:description" content="日本のメディアが語らない世界の真相に迫る！一次資料から読み解く唯一無二の講座。">
+<script>document.documentElement.classList.add("fitwait");setTimeout(function(){var r=document.documentElement;r.classList.remove("fitwait");r.classList.add("hd")},15000)</script>
 <link rel="canonical" href="https://biblereality.jp/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Bible Reality">
@@ -201,6 +202,7 @@ header.top.solid{background:rgba(5,6,10,.94)}
 .hero.gl .globe,.hero.gl .bg::before{display:none}
 .hero .rule{display:block;width:0;height:1px;background:linear-gradient(90deg,var(--gold2),rgba(255,208,77,0));margin:26px 0 24px;animation:ruleGrow 1.8s 1.6s cubic-bezier(.2,.8,.2,1) forwards}
 @keyframes ruleGrow{to{width:min(190px,54vw)}}
+html.fitwait .hero *{animation-play-state:paused!important}
 .hero-sub{max-width:36em;font-family:var(--serif);font-weight:500;font-size:clamp(.78rem,3.35vw,1.12rem);line-height:2.05;letter-spacing:.03em;color:#d9d5cc;opacity:0;animation:fade 1.2s .2s forwards}
 .hero-sub b{font-weight:700;color:#fad77a;text-shadow:0 0 18px rgba(250,215,122,.24)}
 .hero-sub .hs-blk{display:block}.hero-sub .hs-blk+.hs-blk{margin-top:.95em}
@@ -1980,7 +1982,11 @@ function fit(){
   if(art&&z<ZT&&getComputedStyle(art).display!=='none'){for(const r of [1.7,1.9,2.1,2.25]){art.style.aspectRatio=r+'/1';z=layout();if(z>=ZT)break}}
   clearTitle();
 }
-fit();setTimeout(()=>document.documentElement.classList.add('hd'),3200);addEventListener('resize',()=>{clearTimeout(fit.t);fit.t=setTimeout(fit,80)});addEventListener('orientationchange',()=>setTimeout(fit,250));
+fit();
+(function(){const root=document.documentElement;let done=false;function release(){if(done)return;done=true;fit();requestAnimationFrame(()=>{root.classList.remove('fitwait');setTimeout(()=>root.classList.add('hd'),3200)})}
+const waits=[];if(document.fonts&&document.fonts.ready)waits.push(document.fonts.ready);
+[artD,hero.querySelector('.hero-art-m')].forEach(im=>{if(im&&!im.complete)waits.push(new Promise(r=>{im.addEventListener('load',r,{once:true});im.addEventListener('error',r,{once:true})}))});
+if(!waits.length)release();else{Promise.all(waits).then(release);setTimeout(release,2500)}})();addEventListener('resize',()=>{clearTimeout(fit.t);fit.t=setTimeout(fit,80)});addEventListener('orientationchange',()=>setTimeout(fit,250));
 if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);addEventListener('load',fit)})();
 
 /* flashlight */
