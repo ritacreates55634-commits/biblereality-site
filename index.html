@@ -100,6 +100,10 @@
 <meta property="og:title" content="Bible Reality｜聖書がわかれば世界が読める">
 <meta property="og:description" content="日本のメディアが語らない世界の真相に迫る！一次資料から読み解く唯一無二の講座。">
 <script>if(window.matchMedia&&matchMedia("(min-width:900px)").matches)document.documentElement.classList.add("fitwait");setTimeout(function(){var r=document.documentElement;r.classList.remove("fitwait");r.classList.add("hd")},15000)</script>
+<script>/* iOS Safari: スクロール中にバーが出入りすると resize が連発し、トップの再計算・WebGLの作り直しでズームや飛びが起きる。幅が変わらない resize は無視する(スマホ・タブレットのみ) */
+(function(){try{if(!matchMedia("(pointer:coarse)").matches)return;var add=window.addEventListener;window.addEventListener=function(t,f,c){if(t==="resize"&&typeof f==="function"){var lw=innerWidth,g=function(e){var w=innerWidth;if(Math.abs(w-lw)<1)return;lw=w;return f.call(this,e)};return add.call(this,t,g,c)}return add.call(this,t,f,c)};
+/* ピンチ・ダブルタップによる意図しない拡大を止める */
+["gesturestart","gesturechange","gestureend"].forEach(function(n){document.addEventListener(n,function(e){e.preventDefault()},{passive:false})})}catch(e){}})();</script>
 <link rel="canonical" href="https://biblereality.jp/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Bible Reality">
@@ -129,7 +133,7 @@
   --gut:clamp(18px,5vw,64px);
 }
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;touch-action:manipulation}
 body{word-break:auto-phrase;background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.85;overflow-x:hidden;-webkit-font-smoothing:antialiased}
 img{max-width:100%;display:block}
 a{color:inherit}
