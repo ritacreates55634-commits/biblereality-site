@@ -69,6 +69,17 @@
       });
     }, true);
 
+    // --- 申込ページ(apply.html)へのボタン。どの位置が押されたかを記録 ---
+    document.addEventListener('click', function (ev) {
+      var a = ev.target && ev.target.closest ? ev.target.closest('a[href$="apply.html"]') : null;
+      if (!a) return;
+      gtag('event', 'apply_click', {
+        link_text: (a.textContent || '').replace(/\s+/g, ' ').trim().slice(0, 100),
+        link_position: joinPosition(a),
+        transport_type: 'beacon'
+      });
+    }, true);
+
     // --- スクロール深度（25/50/75/100%）---
     // GA4標準の拡張計測は90%のみなので、段階的な到達率を補完。各段階は1ページ1回。
     var marks = [25, 50, 75, 100], sent = {}, ticking = false;
@@ -1033,7 +1044,7 @@ footer{font-size:.88rem}
 
 <header class="top" id="hd">
   <a class="logo" href="#top">Bible Reality<small>聖書がわかれば世界が読める</small></a>
-  <a class="btn gold-btn sm cta" href="https://smart.reservestock.jp/conclusion_form/index/5777" target="_blank" rel="noopener">申込む</a>
+  <a class="btn gold-btn sm cta" href="apply.html">申込む</a>
 </header>
 
 <!-- HERO -->
@@ -1285,7 +1296,7 @@ setTimeout(fit,400);setTimeout(fit,1500);mq.addEventListener&&mq.addEventListene
     <div class="tconc reveal">
       <p class="t1"><span class="nw">断言した予測が、</span><span class="nw">現実の動きと重なってきたのは、</span><br><span class="nw">世界情勢分析の指標としての</span><span class="nw">聖書が優れているから。</span></p>
       <p class="t2"><span class="nw">この視点を、</span><span class="nw">あなたも手に入れることができる講座です。</span></p>
-      <a class="btn gold-btn cta" href="https://smart.reservestock.jp/conclusion_form/index/5777" target="_blank" rel="noopener">今すぐ、この視点を手に入れる！</a>
+      <a class="btn gold-btn cta" href="apply.html">今すぐ、この視点を手に入れる！</a>
     </div>
   </div>
 </section>
@@ -1734,7 +1745,7 @@ setTimeout(fit,400);setTimeout(fit,1500);mq.addEventListener&&mq.addEventListene
     <h2><span class="gold"><span class="nw">今すぐ、この視点を</span><span class="nw">手に入れる！</span></span></h2>
     <p class="s">都市伝説の、その先へ。<br><span class="nw">世界の見え方が変われば、</span><span class="nw">ニュースの意味も変わる。</span></p>
     <div class="acts">
-      <a class="btn gold-btn xl cta go-btn" href="https://smart.reservestock.jp/conclusion_form/index/5777" target="_blank" rel="noopener"><span style="text-align:center;line-height:1.5;letter-spacing:.12em">GO</span></a>
+      <a class="btn gold-btn xl cta go-btn" href="apply.html"><span style="text-align:center;line-height:1.5;letter-spacing:.12em">GO</span></a>
       <small>申込フォーム（リザーブストック）へ移動します</small>
     </div>
   </div>
