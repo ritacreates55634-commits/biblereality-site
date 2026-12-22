@@ -1110,9 +1110,37 @@ function home(){if([].some.call(l.querySelectorAll("video"),function(x){return !
 home();addEventListener("pageshow",home);
 if("IntersectionObserver" in window){var seen=false;new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){if(!seen)home();seen=true}else seen=false})},{threshold:.35}).observe(w)}
 p.onclick=function(){go(-1)};n.onclick=function(){go(1)};l.addEventListener("scroll",upd,{passive:true});addEventListener("resize",upd);addEventListener("load",upd);upd();
+
+/* ===== GA4 ショート動画の視聴計測（video_start / video_progress 25,50,75 / video_complete） =====
+   ・動画の識別は data-v 属性（videos/br01.mp4〜br10.mp4）、タイトルは .shnow span
+   ・対象はショート動画10本のみ。GA4の設定（G-LYL7553FF3）は既存の gtag をそのまま使う
+   ・一時停止からの再開は数えない。最後まで見た後の再生は、新しい1回として数える
+   ・各段階は1回の再生につき1回だけ送る */
+var BR_MARKS=[25,50,75];
+function brTrack(v,st){
+  var path=(st.getAttribute("data-v")||"").split("?")[0].split("#")[0];
+  var mm=/(?:^|\/)(br\d{2})\.mp4$/i.exec(path);if(!mm)return;
+  var id=mm[1].toLowerCase();
+  var card=st.closest?st.closest(".shc"):null,tn=card?card.querySelector(".shnow span"):null;
+  var title=((tn&&tn.textContent)||id).replace(/\s+/g," ").trim().slice(0,100);
+  var s={started:false,marks:{},done:false,last:0};
+  function send(name,pct){if(typeof window.gtag!=="function")return;var q={video_id:id,video_title:title,video_percent:pct,video_provider:"self_hosted",video_url:path};if(v.duration&&isFinite(v.duration))q.video_duration=Math.round(v.duration);window.gtag("event",name,q)}
+  function start(){s={started:true,marks:{},done:false,last:0};send("video_start",0)}
+  function complete(){if(!s.started||s.done)return;s.done=true;send("video_complete",100)}
+  v.addEventListener("play",function(){if(s.started&&!s.done)return;start()});
+  v.addEventListener("timeupdate",function(){var d=v.duration;if(!d||!isFinite(d))return;
+    if(s.done&&!v.paused&&v.currentTime<s.last-1)start();s.last=v.currentTime;
+    if(!s.started||s.done)return;var pct=v.currentTime/d*100;
+    for(var i=0;i<BR_MARKS.length;i++){var k=BR_MARKS[i];if(pct>=k&&!s.marks[k]){s.marks[k]=true;send("video_progress",k)}}
+    if(v.loop&&pct>=99)complete()});
+  v.addEventListener("ended",complete);
+}
+/* ===== /GA4 ショート動画の視聴計測 ===== */
+
 l.addEventListener("click",function(e){var b=e.target.closest(".shpb");if(!b)return;var st=b.parentNode;
 [].forEach.call(l.querySelectorAll("video"),function(x){x.pause()});
 var v=document.createElement("video");v.controls=true;v.playsInline=true;v.preload="auto";v.setAttribute("playsinline","");v.poster=st.querySelector("img").getAttribute("src");v.src=st.dataset.v;v.setAttribute("aria-label",b.getAttribute("aria-label").replace("を再生する",""));
+brTrack(v,st);
 st.appendChild(v);b.remove();var dd=st.querySelector(".shdur");if(dd)dd.remove();
 v.addEventListener("error",function(){if(st.querySelector(".sherr"))return;var m=document.createElement("p");m.className="sherr";m.textContent="動画を読み込めませんでした。ページを再読み込みして、もう一度お試しください。";st.appendChild(m)});
 v.addEventListener("loadedmetadata",function(){try{if(v.currentTime>0.05)v.currentTime=0}catch(e){}});
