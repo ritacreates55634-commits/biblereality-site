@@ -221,10 +221,11 @@ header.top.solid{background:rgba(5,6,10,.94)}
 @keyframes ruleGrow{to{width:min(190px,54vw)}}
 html.fitwait .hero *{animation-play-state:paused!important}
 .hero-sub{max-width:36em;font-family:var(--serif);font-weight:500;font-size:clamp(.78rem,3.35vw,1.12rem);line-height:2.05;letter-spacing:.03em;color:#d9d5cc;opacity:0;animation:fade 1.2s .2s forwards}
+.brm{display:none}@media(max-width:599px){.brm{display:inline}}
 .hero-sub b{font-weight:700;color:#fad77a;text-shadow:0 0 18px rgba(250,215,122,.24)}
 .hero-sub .hs-blk{display:block}.hero-sub .hs-blk+.hs-blk{margin-top:.95em}
-.hero-sub .hs-blk:first-child{font-size:1.6em;line-height:1.5;letter-spacing:.04em}.hero-sub .hs-blk:first-child+.hs-blk{margin-top:.7em}
-@media(max-width:599px){.hero-sub .hs-blk:first-child{font-size:1.3em}}
+.hero-sub .hs-blk.hs-head{font-size:1.6em;line-height:1.5;letter-spacing:.04em}.hero-sub .hs-blk.hs-head+.hs-blk{margin-top:.7em}
+@media(max-width:599px){.hero-sub .hs-blk.hs-head{font-size:1.3em}}
 .hero-cta{margin-top:34px;display:flex;flex-wrap:wrap;gap:16px;opacity:0;animation:fade 1.2s .4s forwards}
 .hero-cta .btn.ghost{border:0;border-bottom:1px solid rgba(255,208,77,.6);border-radius:0;background:none;padding:6px 2px;font-family:var(--serif);font-weight:700;font-size:.95rem;letter-spacing:.1em;color:var(--gold1)}
 .hero-cta .btn.ghost:hover{transform:none;border-bottom-color:var(--gold1)}
@@ -271,7 +272,7 @@ header.top::after{content:"";position:absolute;left:var(--gut);right:var(--gut);
 .hero h1 .t1{font-size:17vw}
 .hero h1 .t2{font-size:5.85vw}
 .hero-sub{font-size:clamp(.88rem,3.87vw,1.05rem)}
-.hero-sub .hs-blk:first-child{font-size:1.43em}
+.hero-sub .hs-blk.hs-head{font-size:1.43em}
 }
 @media(min-width:900px){
 .hero-inner{width:min(1480px,100%);padding:clamp(84px,11.5vh,124px) var(--gut) 36px;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);column-gap:clamp(32px,5vw,88px);align-items:start}
@@ -283,7 +284,7 @@ header.top::after{content:"";position:absolute;left:var(--gut);right:var(--gut);
 .hero h1 .t2{font-size:clamp(1.9rem,min(3.8vw,6.6vh),3.8rem);margin-top:.3em}
 .hero .rule{margin:clamp(14px,2.4vh,26px) 0 clamp(16px,2.8vh,30px)}
 .hero-sub{font-size:clamp(1.1rem,min(1.6vw,3vh),1.65rem);line-height:1.95}
-.hero-sub .hs-blk:first-child{font-size:1.6em}
+.hero-sub .hs-blk.hs-head{font-size:1.6em}
 .badge-row{margin-top:0;gap:clamp(10px,1.6vh,14px)}
 .badge{font-size:clamp(1.1rem,min(1.55vw,2.9vh),1.55rem)}
 .hero-go{width:min(100%,370px);margin-top:clamp(20px,3.4vh,34px);gap:clamp(10px,1.8vh,16px)}
@@ -306,8 +307,8 @@ header.top::after{content:"";position:absolute;left:var(--gut);right:var(--gut);
 .hero h1 .t2{font-size:min(5.85vw,3.2vh);margin-top:.2em}
 .hero .rule{margin:clamp(8px,1.8vh,16px) 0 clamp(8px,1.6vh,14px)}
 .hero-sub{font-size:min(3.87vw,2.2vh);line-height:1.8}
-.hero-sub .hs-blk:first-child{font-size:1.43em}
-.hero-sub .hs-blk:first-child+.hs-blk{margin-top:.45em}
+.hero-sub .hs-blk.hs-head{font-size:1.43em}
+.hero-sub .hs-blk.hs-head+.hs-blk{margin-top:.45em}
 .badge-row{margin-top:clamp(8px,1.8vh,16px);gap:clamp(4px,.9vh,8px)}
 .badge{font-size:min(4vw,2.3vh)}
 .hero-go{margin-top:clamp(10px,2.4vh,22px);gap:clamp(6px,1.4vh,12px)}
@@ -320,8 +321,8 @@ header.top::after{content:"";position:absolute;left:var(--gut);right:var(--gut);
 .hero h1 .t2{font-size:min(5.4vw,3vh);margin-top:.1em}
 .hero .rule{margin:clamp(6px,1.2vh,10px) 0 clamp(6px,1.1vh,10px)}
 .hero-sub{font-size:min(3.6vw,2.05vh);line-height:1.6}
-.hero-sub .hs-blk:first-child{font-size:1.38em}
-.hero-sub .hs-blk:first-child+.hs-blk{margin-top:.3em}
+.hero-sub .hs-blk.hs-head{font-size:1.38em}
+.hero-sub .hs-blk.hs-head+.hs-blk{margin-top:.3em}
 .badge-row{margin-top:6px;gap:2px}
 .badge{font-size:min(3.8vw,2.1vh)}
 .hero-go{margin-top:8px;gap:4px}
@@ -332,8 +333,8 @@ header.top::after{content:"";position:absolute;left:var(--gut);right:var(--gut);
 .hero-inner{padding-top:min(84px,10.2vh);padding-bottom:32px}
 .hero .rule{margin:16px 0 16px}
 .hero-sub{font-size:min(4.25vw,2.2vh);line-height:1.85}
-.hero-sub .hs-blk:first-child{font-size:1.45em}
-.hero-sub .hs-blk:first-child+.hs-blk{margin-top:.7em}
+.hero-sub .hs-blk.hs-head{font-size:1.45em}
+.hero-sub .hs-blk.hs-head+.hs-blk{margin-top:.7em}
 .badge-row{margin-top:min(20px,2.3vh);gap:min(10px,1.2vh)}
 .badge{font-size:min(4.2vw,2.3vh);letter-spacing:.05em}
 .hero-go{margin-top:min(24px,2.7vh);gap:min(14px,1.6vh)}
@@ -342,7 +343,7 @@ header.top::after{content:"";position:absolute;left:var(--gut);right:var(--gut);
 }
 @media(max-width:899px){
 .hero-sub{font-size:min(4.25vw,22px)}
-.hero-sub .hs-blk:first-child{font-size:1.45em}
+.hero-sub .hs-blk.hs-head{font-size:1.45em}
 .badge{font-size:min(4.2vw,23px)}
 .hero-go .btn.xl{font-size:min(4.9vw,26px)}
 .hero-go .hlink{font-size:min(4vw,21px)}
@@ -585,6 +586,7 @@ h2.title.topics-title{font-size:clamp(1.15rem,5.7vw,2.5rem)!important;line-heigh
 .track{background:linear-gradient(180deg,var(--bg),#0b0a08 40%,var(--bg))}
 .tgrid{margin-top:26px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
 .tcard{display:flex;flex-direction:column;border-radius:14px;overflow:hidden;background:#0e0d0c;border:1px solid rgba(249,201,83,.22)}
+@media(min-width:861px){.tgrid .tcard:last-child:nth-child(odd){grid-column:1/-1;justify-self:center;width:calc(50% - 7px)}}
 .tcard figure{position:relative;margin:0;aspect-ratio:16/9;overflow:hidden;background:#0a0908}
 .tcard figure img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .8s}
 .tcard:hover figure img{transform:scale(1.05)}
@@ -764,7 +766,7 @@ h2.title.topics-title{font-size:clamp(1.15rem,5.7vw,2.5rem)!important;line-heigh
 .pane .tag{font-family:var(--disp);letter-spacing:.3em;font-size:.72rem;color:var(--gold2)}
 .pane h3{font-family:var(--serif);font-size:clamp(1.5rem,3.2vw,2.2rem);margin:10px 0 12px;line-height:1.35}
 .pane p{color:#cfcbc0;font-size:.96rem}
-.pane .oknote{margin-top:14px;padding:12px 14px;border-left:3px solid #f9c953;border-radius:0 8px 8px 0;background:rgba(249,201,83,.09);font-weight:700;font-size:.92rem;line-height:1.85;color:#fff3d0}
+.pane .oknote{margin-top:14px;padding:12px 14px;border-left:2.25px solid #f9c953;border-radius:0 8px 8px 0;background:rgba(249,201,83,.09);font-weight:700;font-size:.92rem;line-height:1.85;color:#fff3d0}
 .pane ul{margin-top:14px;list-style:none;display:grid;gap:8px;font-size:.92rem}
 .pane li::before{content:"◆ ";color:var(--gold2)}
 
@@ -904,8 +906,8 @@ footer{font-size:.88rem}
 }
 
 .globe,#gl{display:none!important}
-.hero .hero-sub .hs-blk:first-child{filter:drop-shadow(0 2px 3px rgba(0,0,0,.85)) drop-shadow(0 0 14px rgba(0,0,0,.6))}
-.hero .hero-sub .hs-blk:first-child b{background:linear-gradient(180deg,#fff0a8 0%,#ffd04d 38%,#e39a1a 68%,#ffd96b 100%);-webkit-background-clip:text;background-clip:text;color:transparent!important;-webkit-text-fill-color:transparent;text-shadow:none!important}
+.hero .hero-sub .hs-blk.hs-head{filter:drop-shadow(0 2px 3px rgba(0,0,0,.85)) drop-shadow(0 0 14px rgba(0,0,0,.6))}
+.hero .hero-sub .hs-blk.hs-head b{background:linear-gradient(180deg,#fff0a8 0%,#ffd04d 38%,#e39a1a 68%,#ffd96b 100%);-webkit-background-clip:text;background-clip:text;color:transparent!important;-webkit-text-fill-color:transparent;text-shadow:none!important}
 @media(max-width:899px){
  .hero-inner{text-align:center}
  .hero-sub{color:#fffdf6}
@@ -917,8 +919,8 @@ footer{font-size:.88rem}
 @media(max-width:899px){
  .badge-row{display:none!important}
  .hero-sub{font-size:min(4.7vw,2.75vh,27px);line-height:1.85;font-weight:600}
- .hero-sub .hs-blk:first-child{font-size:min(6.2vw,3.5vh,33px);line-height:1.5}
- .hero-sub .hs-blk:first-child+.hs-blk{margin-top:.8em}
+ .hero-sub .hs-blk.hs-head{font-size:min(6.2vw,3.5vh,33px);line-height:1.5}
+ .hero-sub .hs-blk.hs-head+.hs-blk{margin-top:.8em}
  .hero-go{margin-top:min(28px,3.4vh);gap:min(16px,1.9vh);width:min(100%,520px)}
  .hero-go .btn.xl{padding:min(19px,2.4vh) 28px;font-size:min(5.2vw,2.9vh,28px)}
  .hero-go .hlink{font-size:min(4.3vw,2.4vh,22px)}
@@ -942,8 +944,8 @@ footer{font-size:.88rem}
 @media(min-width:900px) and (max-width:1100px) and (orientation:portrait){
  .badge-row{display:none!important}
  .hero-inner>.hero-sub{font-size:27px!important;line-height:1.85;font-weight:700;max-width:min(30em,100%)!important}
- .hero-inner>.hero-sub .hs-blk:first-child{font-size:36px;line-height:1.5}
- .hero-inner>.hero-sub .hs-blk:first-child+.hs-blk{margin-top:.8em}
+ .hero-inner>.hero-sub .hs-blk.hs-head{font-size:36px;line-height:1.5}
+ .hero-inner>.hero-sub .hs-blk.hs-head+.hs-blk{margin-top:.8em}
  .hero-inner>.hero-side{width:min(100%,520px)}
  .hero-go{width:100%;margin-top:28px;gap:16px}
  .hero-go .btn.xl{padding:19px 28px;font-size:28px}
@@ -1038,7 +1040,341 @@ footer{font-size:.88rem}
  .p2 .inst .insthead .eyebrow{display:none}
  .p2 .inst .insthead .title{font-size:min(7.1vw,28px);line-height:1.4;letter-spacing:.05em}
 }
-</style></head>
+/* トップの見出し(画像の中のタイトルがあった位置に重ねる。位置はJSで合わせる) */
+.hero-inner{position:relative}
+.hero-ttl{position:absolute;left:0;right:0;top:0;z-index:2;margin:0;padding:0 8px;text-align:center;font-family:var(--serif);font-weight:800;font-size:min(9.2vw,56px);line-height:1.45;letter-spacing:.02em;color:#f8ebc6;text-shadow:0 2px 4px rgba(0,0,0,.95),0 0 18px rgba(0,0,0,.85),0 0 40px rgba(0,0,0,.6);opacity:0;animation:fade 1.2s .2s forwards}
+.hero-ttl .nw{display:block}
+.hd .hero .hero-ttl{opacity:1!important}
+.hero-sub .hs-lead{font-size:.98em;letter-spacing:0}
+@media(min-width:900px){.hero-ttl{font-size:clamp(2.2rem,min(4.6vw,8.4vh),5.4rem)}.hero-ttl{line-height:1.38}}
+@media(min-width:900px) and (max-width:1100px) and (orientation:portrait){.hero-ttl{font-size:8vw}.hero-ttl .nw{display:block}}
+/* 後ろの画像には暗い影を重ねない。文字の読みやすさは、文字の細い縁取りだけで保つ */
+.hero .hero-ttl{text-shadow:0 1px 3px rgba(0,0,0,.95),0 0 6px rgba(0,0,0,.55)}
+.hero-sub .hs-lead{font-size:1.25em;letter-spacing:.02em}
+@media(min-width:900px){
+ .hero::before{background:none!important}
+ #herobg::after{background:radial-gradient(ellipse 360px 110px at 90px 34px,rgba(5,6,10,.7),rgba(5,6,10,0) 100%)!important}
+ .hero-inner>.hero-sub,.hero-inner>.hero-sub b,.hero-inner .hlink{text-shadow:0 0 2px #000,0 1px 3px #000,0 0 7px rgba(0,0,0,.85)!important}
+ .hero .hero-sub .hs-lead{font-size:1.5em}
+ .hero .hero-sub .hs-lead+.hs-blk{margin-top:clamp(14px,8vh,84px)}
+ .hero .hero-inner>.hero-side .hero-go{width:min(520px,90vw)!important}
+}
+/* 見出し(黒い背景)→ 画像 → 本文 の順に縦に並べる */
+.hero .hero-ttl{position:static;margin:0 0 6px;padding:0 4px}
+.hero .hero-inner h1{position:absolute!important;width:1px!important;height:1px!important;overflow:hidden!important;clip:rect(0 0 0 0)!important;margin:-1px!important;padding:0!important}
+.hero .hero-inner>.hero-art-m{display:block!important;width:var(--cw,100vw)!important;max-width:none!important;height:auto;aspect-ratio:16/9!important;object-fit:cover;object-position:50% 50%;margin:6px calc(50% - var(--cw,100vw)/2) 14px!important;align-self:center;-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 6%,#000 95%,transparent 100%);mask-image:linear-gradient(180deg,transparent 0,#000 6%,#000 95%,transparent 100%)}
+@media(min-width:600px){.hero .hero-inner>.hero-art-m{aspect-ratio:3/1!important}}
+@media(min-width:900px){
+ .hero .hero-ttl{font-size:clamp(2.2rem,4.3vw,4.6rem)}
+ .hero .hero-ttl .nw{display:inline-block}
+ .hero .hero-inner>.hero-art-m{width:min(var(--cw,100vw),1800px)!important;margin:4px calc(50% - min(var(--cw,100vw),1800px)/2) 18px!important}
+ .hero .hero-sub .hs-lead+.hs-blk{margin-top:.8em}
+}
+/* 1画面目に収めるための余白と文字の大きさ */
+.hero{min-height:0!important;padding-bottom:0!important}
+/* 枠の幅を画面幅に固定(iPhoneで、画像の幅につられて右へ広がるのを防ぐ) */
+.hero{grid-template-columns:minmax(0,1fr)!important}
+.hero .hero-inner{min-width:0;max-width:100%}
+.hero .hero-inner>*{min-width:0}
+@media(max-width:899px){.hero .hero-inner{width:100%!important;margin-left:0!important;margin-right:0!important}}
+.hero .hero-inner{padding-bottom:clamp(8px,1.6vh,22px)!important}
+.hero .hero-ttl{font-size:min(9vw,4.8vh,56px);line-height:1.4}
+.hero .hero-sub .hs-lead{font-size:1.2em}
+@media(max-width:899px){
+ .hero .hero-inner>.hero-sub{font-size:min(4.5vw,2.25vh,25px);line-height:1.75}
+ .hero .hero-go{margin-top:min(20px,2vh);gap:min(12px,1.2vh)}
+ .hero .hero-go .btn.xl{padding:min(17px,1.9vh) 28px;font-size:min(5vw,2.5vh,28px)}
+}
+@media(min-width:900px){
+ .hero .hero-ttl{font-size:clamp(2rem,min(3.9vw,7vh),4.4rem)}
+ .hero .hero-inner>.hero-art-m{object-position:50% 82%!important}
+ .hero .hero-inner>.hero-sub{font-size:clamp(.95rem,min(1.35vw,2.3vh),1.4rem);line-height:1.8;margin-top:0;margin-bottom:0}
+ .hero .hero-sub .hs-lead{font-size:1.5em}
+ .hero .hero-sub .hs-lead+.hs-blk{margin-top:.35em}
+ .hero .hero-go{margin-top:1.4vh;gap:.8vh}
+ .hero .hero-go .btn.xl{padding:min(16px,1.7vh) 28px}
+}
+
+/* ===== 記録と講師（見本に合わせた詰めた配置） ===== */
+.p2 .wrap{box-sizing:border-box}
+.p2 .lede{padding:44px 0 0}
+.p2 .shorts{padding:18px 0 8px}
+@media(min-width:900px){
+ .p2 .wrap{max-width:1146px;margin:0 auto;padding:0 24px}
+ .p2 .lede h2.title{font-size:min(3.2vw,38px);line-height:1.55;padding-left:28px;border-left-width:6px}
+}
+#track{padding:34px 0 0}
+.trw{max-width:720px!important;margin-left:auto;margin-right:auto}
+.treb{margin:0;text-align:center;font-family:var(--serif);letter-spacing:.14em;font-size:.92rem;color:#e9e4d6}
+.trh{margin:8px 0 14px;text-align:center;font-family:var(--serif);font-weight:800;font-size:min(8.6vw,52px);line-height:1.4;letter-spacing:.03em;color:#f8f1dd}
+.trh em{font-style:normal;color:#f9c953}
+.trlist{list-style:none;margin:0;padding:0}
+.trow{display:grid;grid-template-columns:32% minmax(0,1fr);gap:14px;align-items:center;padding:11px 0;border-bottom:1px solid rgba(249,201,83,.45)}
+.trow:last-child{border-bottom:0}
+.trow img{display:block;width:100%;height:auto;aspect-ratio:246/170;object-fit:cover;border-radius:8px}
+.trb{border-left:3px solid #f9c953;padding-left:13px}
+.trb h3{margin:0;font-family:var(--serif);font-size:min(4.8vw,26px);line-height:1.45;color:#f8f1dd}
+.trb p{margin:3px 0 0;font-size:min(3.3vw,17px);line-height:1.6;color:#ded9cc}
+.trd{display:block;margin-top:2px;font-family:var(--serif);font-style:italic;font-size:min(2.9vw,14px);color:#bdb7a8}
+.btn.trbtn{display:flex;justify-content:center;align-items:center;gap:14px;width:100%;box-sizing:border-box;margin:12px 0 0;padding:15px 18px;border-radius:12px;font-family:var(--serif);font-size:min(4.9vw,24px)}
+.trbtn i{font-style:normal;font-size:.85em}
+.lcard{display:grid;grid-template-columns:34% minmax(0,1fr);grid-template-rows:auto 1fr;column-gap:16px;row-gap:10px;margin-top:18px;padding-top:18px;border-top:1px solid rgba(249,201,83,.45)}
+.lcph{grid-column:1;grid-row:1/3;align-self:start;aspect-ratio:4/5;overflow:hidden;border:1px solid rgba(249,201,83,.7);border-radius:12px;background:#d9d9d9}
+.lcph img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 0}
+.lcph{position:relative}
+.lcph::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,#07080d 0,rgba(11,12,17,.82) 14%,rgba(11,12,17,.35) 34%,rgba(11,12,17,0) 54%)}
+.lctx{grid-column:2;grid-row:1}
+.lck{margin:0;font-family:var(--serif);font-size:min(3.8vw,18px);color:#f8f1dd}
+.lcn{margin:0;font-family:var(--serif);font-weight:800;font-size:min(6vw,32px);line-height:1.45;color:#f8f1dd}
+.lcd{margin:4px 0 0;font-size:min(3.6vw,17px);line-height:1.65;color:#ded9cc}
+.inst .lcard .profdet{grid-column:2;grid-row:2;margin:0;align-self:start}
+.inst .lcard .profdet summary{border-radius:8px;padding:9px 8px;font-size:min(3.3vw,16px);letter-spacing:.02em}
+.inst .lcard .profdet[open]{grid-column:1/-1;grid-row:3}
+.lcmore{margin-top:18px}
+.lcmore .title{font-size:1.5rem;line-height:1.5;margin:0 0 14px}
+.lcmore blockquote{font-size:1.2rem!important}
+/* 記録の部分は、どの端末でも1画面に収める(高さに合わせて縮める) */
+#track{padding:0;scroll-margin-top:0;box-sizing:border-box;--hh:76px;--u:calc((100vh - var(--hh)) / 100)}
+@supports (height:100svh){#track{--u:calc((100svh - var(--hh)) / 100)}}
+#track{scroll-margin-top:calc(var(--hh) - 24px)}
+#track .trw{padding-top:24px;padding-bottom:calc(var(--u)*1.5)}
+#track .trh{margin:calc(var(--u)*1.5) 0 calc(var(--u)*2);font-size:min(8.6vw,calc(var(--u)*6.6),52px);line-height:1.35}
+#track .trow{grid-template-columns:min(29vw,calc(var(--u)*25),230px) minmax(0,1fr);padding:calc(var(--u)*1.4) 0}
+#track .trb h3{font-size:min(4.4vw,calc(var(--u)*3.4),26px);line-height:1.4;letter-spacing:0}
+#track .trb p{font-size:min(3.3vw,calc(var(--u)*2.3),17px);line-height:1.5;margin-top:2px}
+#track .trd{font-size:min(2.9vw,calc(var(--u)*2),14px)}
+#track .btn.trbtn{margin-top:calc(var(--u)*1.6);padding:calc(var(--u)*2.2) 18px;font-size:min(4.9vw,calc(var(--u)*3.3),24px)}
+@media(min-width:900px){#track{--hh:84px;scroll-snap-align:start}}
+.trplay{display:block;position:relative;width:100%;margin:0;padding:0;border:0;background:none;cursor:pointer;border-radius:8px}
+.trplay span{position:absolute;left:50%;top:50%;width:38px;height:38px;margin:-19px 0 0 -19px;border-radius:50%;background:rgba(10,10,14,.68);border:1.5px solid #f9c953;box-sizing:border-box}
+.trplay span::after{content:"";position:absolute;left:14px;top:10px;border-left:12px solid #fff;border-top:7.5px solid transparent;border-bottom:7.5px solid transparent}
+.trmodal{position:fixed;inset:0;z-index:1000;display:flex;align-items:center;justify-content:center;background:rgba(3,3,6,.94);padding:56px 12px 24px;box-sizing:border-box}
+.trmodal video{max-width:100%;max-height:100%;width:min(100%,960px);background:#000}
+.trmodal button{position:absolute;top:10px;right:12px;width:42px;height:42px;border-radius:50%;border:1px solid #f9c953;background:#101016;color:#fff;font-size:22px;line-height:1;cursor:pointer}
+/* トップ画面: 1画面ちょうど。見出しは1行、テロップは画面の下端、写真が残りの高さを埋めます */
+.hero{height:calc(100vh - var(--mq))!important;height:calc(100svh - var(--mq))!important;min-height:420px!important;display:flex!important;flex-direction:column;padding:0!important;margin:0}
+.hero .hero-inner{box-sizing:border-box;flex:1 1 auto;min-height:0;height:100%;display:flex!important;flex-direction:column;align-items:center;justify-content:center;text-align:center;width:100%!important;max-width:none!important;margin:0!important;padding:66px 0 min(18px,2vh)!important}
+.hero .hero-inner .hero-ttl{flex:none;position:static;width:100%;box-sizing:border-box;margin:0;padding:min(10px,1.2vh) 8px;white-space:nowrap;text-align:center;letter-spacing:0;line-height:1.5;font-size:min(calc((100vw - 24px)/21.3),7vh,68px)!important}
+.hero .hero-inner .hero-ttl .nw{display:inline!important;max-width:none}
+.hero .hero-inner>.hero-art-m{display:block!important;flex:0 1 auto;min-height:0;width:100%!important;max-width:1800px!important;height:100vw;aspect-ratio:auto!important;object-fit:cover;object-position:50% 70%!important;margin:0 auto!important;align-self:center}
+.hero .hero-inner>.rule,.hero .hero-inner>.hero-side{display:none!important}
+.hero .hero-inner>.hero-sub{flex:none;box-sizing:border-box;width:100%;max-width:none!important;margin:0 auto!important;padding:min(20px,2.4vh) 10px 0;text-align:center}
+@media(max-width:599px){.hero .hero-inner>.hero-art-m{height:118vw;object-position:50% 50%!important}}
+@media(min-width:600px){.hero .hero-inner>.hero-art-m{height:44vw}}
+@media(min-width:900px){.hero .hero-inner{padding-top:84px!important}}
+/* 2ページ目: 「断言してきた」と「過去の講座映像」を1画面に。スクロールは吸い付けずに、なめらかに */
+html{scroll-snap-type:none!important;scroll-behavior:smooth}
+.hero,.p2.fit,#track{scroll-snap-align:none!important}
+.pg2{--hh:66px;--u:calc((100vh - var(--hh)) / 100);box-sizing:border-box;height:100vh;min-height:500px;padding:var(--hh) 0 0;display:flex;flex-direction:column;justify-content:center;overflow:hidden;background:var(--bg)}
+@supports (height:100svh){.pg2{height:100svh;--u:calc((100svh - var(--hh)) / 100)}}
+@media(min-width:900px){.pg2{--hh:84px}}
+.pg2 #track{flex:none;padding:0;scroll-margin-top:0;--u:inherit}
+.pg2 #track .trw{padding-top:0;padding-bottom:0}
+.pg2 #track .trh{margin:0 0 calc(var(--u)*1);font-size:min(8.4vw,calc(var(--u)*5.2),52px);line-height:1.3}
+.pg2 #track .trow{grid-template-columns:min(29vw,calc(var(--u)*16),230px) minmax(0,1fr);padding:calc(var(--u)*.8) 0;gap:12px}
+.pg2 #track .trb h3{font-size:min(4.4vw,calc(var(--u)*2.8),26px);line-height:1.35}
+.pg2 #track .trb p{font-size:min(3.3vw,calc(var(--u)*2.1),17px);line-height:1.45;margin-top:1px}
+.pg2 #track .trd{font-size:min(2.9vw,calc(var(--u)*1.7),14px);line-height:1.5}
+.pg2 .trplay span{transform:scale(.85)}
+.pg2 .p2{flex:none;display:block;margin:0;padding:0}
+.pg2 .p2 .shorts{padding:calc(var(--u)*2) 0 0;background:none}
+.pg2 .p2 .shorts .sttl{margin:0;font-size:min(6.4vw,calc(var(--u)*3.6),28px);line-height:1.35}
+.pg2 .p2 .shwrap{margin-top:calc(var(--u)*1.2)}
+.pg2 .p2 .shl .shc{flex-basis:min(72%,calc(var(--u)*42));gap:calc(var(--u)*.7);padding:calc(var(--u)*.9) 8px}
+@media(min-width:900px){.pg2 .p2 .shl .shc{flex-basis:min(calc((100% - 40px)/3),calc(var(--u)*46))}}
+.pg2 .p2 .shstage{aspect-ratio:2.13/1}
+.pg2 .p2 .shnow span{font-size:min(4vw,calc(var(--u)*2.4),19px);line-height:1.35}
+.pg2 .p2 .shsrc{margin-top:0;gap:0}
+.pg2 .p2 .shsrc-t{font-size:min(3.1vw,calc(var(--u)*1.75),13px);line-height:1.4}
+.pg2 .p2 .shsrc-d{font-size:min(3vw,calc(var(--u)*1.6),12px);line-height:1.4}
+.pg2 .p2 .shdots{display:flex;margin-top:calc(var(--u)*1.2);gap:10px}
+.pg2 .p2 .shdots i{width:8px;height:8px}
+.pg2 .p2 .shhint{display:none}
+/* トップ画面の「料金・受講方法」 */
+.hero .hero-inner>.hero-side{display:block!important;flex:none;width:100%!important;max-width:none;margin:0!important;padding:min(16px,1.8vh) 0 0;text-align:center}
+.hero .hero-inner>.hero-side .hero-go{display:flex;justify-content:center;width:100%!important;margin:0!important}
+.hero .hero-inner>.hero-side .hlink{font-size:min(4.3vw,2.4vh,19px)}
+/* 2ページ目のパソコン表示: 見出しは横一行、3つの出来事は横並びで大きく */
+@media(min-width:900px){
+.pg2 #track .trw{box-sizing:border-box;width:100%;max-width:1200px!important;padding-left:28px;padding-right:28px}
+.pg2 #track .trh{margin:0 0 calc(var(--u)*2.4);font-size:min(5vw,calc(var(--u)*8.4),64px);line-height:1.3;white-space:nowrap}
+.pg2 #track .trh br{display:none}
+.pg2 #track .trlist{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.pg2 #track .trow{display:flex;flex-direction:column;align-items:stretch;gap:calc(var(--u)*1.4);padding:0;border:0}
+.pg2 #track .trow>img,.pg2 #track .trow .trplay img{width:100%;height:calc(var(--u)*24);max-height:250px;aspect-ratio:auto;object-fit:cover;border-radius:10px}
+.pg2 #track .trb{padding-left:14px}
+.pg2 #track .trb h3{font-size:min(2.15vw,calc(var(--u)*4),30px);line-height:1.35;white-space:nowrap}
+.pg2 #track .trb p{font-size:min(1.45vw,calc(var(--u)*2.8),19px);line-height:1.5;margin-top:4px}
+.pg2 #track .trd{font-size:min(1.2vw,calc(var(--u)*2.2),15px)}
+.pg2 .trplay span{transform:scale(1.4)}
+}
+.pv-go{display:flex;flex-direction:column;align-items:center;gap:12px;margin-top:clamp(20px,3vw,30px);text-align:center}
+.pv-go small{font-size:.8rem;color:#9b9da8;line-height:1.6}
+.pv-go p{margin:0 0 6px;font-family:var(--serif);font-weight:700;font-size:clamp(1rem,4.4vw,1.5rem);line-height:1.9;color:#f4efe2}
+.trd>span{display:block;white-space:nowrap}
+@media(min-width:900px){.pg2 #track .trd>span{display:inline-block;margin-right:14px}}
+@media(max-width:899px){.pg2 #track .trd{line-height:1.3}.pg2 #track .trow{padding:calc(var(--u)*.55) 0}}
+/* トップの見出しは、添付の金文字の画像を使います */
+.hero .hero-inner .hero-ttl{line-height:0!important;padding-left:10px;padding-right:10px;text-shadow:none!important}
+.hero .hero-inner .hero-ttl img{display:inline-block;width:100%;max-width:min(880px,79vh);height:auto;filter:drop-shadow(0 2px 3px rgba(0,0,0,.95)) drop-shadow(0 0 14px rgba(0,0,0,.7))}
+@media(min-width:900px){.hero .hero-inner .hero-ttl img{max-width:min(780px,76vh)}}
+@media(max-width:899px){.hero .hero-inner .hero-ttl img{max-width:min(80%,560px)}}
+/* 左上の下線と見出しがくっつかないように、間をあけます */
+@media(max-width:899px){.hero .hero-inner .hero-ttl{padding-top:clamp(20px,3.4vh,34px);padding-bottom:clamp(8px,1.4vh,16px)}}
+/* 料金の枠(1列・中央寄せ) */
+.pbox.pone{display:block;max-width:720px;margin-left:auto;margin-right:auto;text-align:center}
+.pone .p-lead{font-family:var(--serif);font-weight:800;font-size:clamp(1.15rem,4.6vw,1.6rem);line-height:1.8}
+.pone .p-arc{display:inline-block;margin:16px 0 26px;padding:8px 20px;border-radius:999px;font-weight:900;font-size:clamp(.95rem,4vw,1.15rem);color:#1b1100;background:linear-gradient(180deg,#fff0a8,#ffd04d 60%,#eaa81c)}
+.pone .p-was{color:#d6c9a8}
+.pone .p-now{margin-top:6px;font-weight:900;font-size:1.2rem;color:var(--gold1)}
+.pone .amt{justify-content:center}
+.pbox.pone .safe{margin-top:20px;padding:11px 12px;border:1px solid rgba(255,208,77,.75);border-radius:12px;background:rgba(255,208,77,.1);color:var(--gold1);font-weight:700;font-size:clamp(.98rem,4vw,1.12rem);line-height:1.7}
+.pone .p-pay{margin-top:18px;font-size:.9rem;color:#cfcbc0}
+/* 講師プロフィールの後ろの動画欄は、高さを固定せずに表示します */
+.pg2.pgv{height:auto;min-height:0;padding:clamp(28px,5vw,56px) 0;--u:calc(100vh / 72)}
+@supports (height:100svh){.pg2.pgv{height:auto;--u:calc(100svh / 72)}}
+/* 断言してきた・講師・無料体験の間の余白を詰めます(1画面の高さに固定しない) */
+#pg2.pg2{height:auto;min-height:0;padding:clamp(28px,4vw,44px) 0 0;overflow:visible;--u:calc(100vh / 100)}
+@supports (height:100svh){#pg2.pg2{height:auto;--u:calc(100svh / 100)}}
+#pg2.pg2 #track .trw{padding-bottom:0}
+#inst.inst{padding-top:clamp(40px,5vw,64px);padding-bottom:clamp(28px,4vw,48px)}
+.pg2.pgv{padding:clamp(24px,3vw,40px) 0 clamp(32px,4vw,48px)}
+/* スマホでは講師プロフィールを短くまとめます */
+@media(max-width:899px){
+#inst.inst{padding-top:28px;padding-bottom:20px}
+#inst .insthead{margin-bottom:12px}
+#inst .insthead .eyebrow{margin-bottom:6px;font-size:.72rem}
+#inst .insthead .title{font-size:min(6vw,30px);line-height:1.45;margin-bottom:0}
+#inst .grid{gap:12px}
+#inst .grid>.portrait{padding-bottom:50%;border-radius:14px}
+#inst .portrait .person{width:50%;right:0}
+#inst .portrait .nm{left:16px;bottom:10px}
+#inst .portrait .nm b{font-size:1.15rem}
+#inst .portrait .nm span{font-size:.62rem}
+#inst .grid>div:last-child{gap:10px}
+#inst .grid>div:last-child blockquote{font-size:min(4.4vw,22px);line-height:1.6;padding-left:14px;margin:0}
+#inst .grid>div:last-child .pts{gap:8px;margin-top:0;grid-auto-rows:auto;flex:none}
+#inst .grid>div:last-child .pts li{display:block;padding:8px 12px;font-size:.82rem;line-height:1.65}
+#inst .profdet{margin-top:12px}
+#inst .profdet summary{padding:8px 18px;font-size:.9rem}
+}
+</style>
+<style>
+/* トップ: 文字(PNG)と説明文を宝箱の上に置く。画像ファイルは加工しない。宝箱の上端は画像の上から約44% */
+.hero .hero-inner{justify-content:center!important}
+.hero .hero-inner .hero-ttl{order:1;position:relative!important;z-index:3;height:auto!important;padding:0 6px!important;margin:0!important}
+.hero .hero-inner .hero-ttl img{position:static;width:min(90vw,48vh,520px)!important;max-width:100%!important}
+.hero .hero-inner>.hero-sub{order:2;position:relative;z-index:3;padding:min(10px,1.2vh) 10px 0!important;margin:0!important;line-height:1.7!important;text-shadow:0 0 3px #000,0 1px 8px #000!important}
+.hero .hero-inner>.hero-side{order:4;position:relative;z-index:3;padding-top:min(10px,1.2vh)!important}
+.hero .hero-inner>.hero-art-m{order:3;flex:none!important;height:74vw!important;aspect-ratio:auto!important;object-position:50% 50%!important;-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 30%);mask-image:linear-gradient(180deg,transparent 0,#000 30%);margin-top:calc(min(10px,1.2vh) - 32.4vw)!important;margin-bottom:0!important}
+@media(max-width:899px){.hero .hero-inner{padding-top:74px!important}
+.hero .hero-inner>.hero-sub{font-size:min(3.8vw,2vh,19px)!important}
+.hero .hero-sub .hs-lead{font-size:1.2em!important}
+.hero .hero-sub .hs-lead+.hs-blk{margin-top:.35em!important}}
+@media(min-width:900px){.hero .hero-inner{padding-top:10px!important}
+.hero .hero-inner .hero-ttl img{width:min(640px,44vw,calc(96vh - 250px))!important}
+.hero .hero-inner>.hero-sub{font-size:clamp(.82rem,min(1.3vw,2.15vh),1.35rem)!important}
+.hero .hero-sub .hs-lead{font-size:1.4em!important}
+.hero .hero-sub .hs-lead+.hs-blk{margin-top:.2em!important}
+.hero .hero-inner>.hero-art-m{width:min(100vw,1800px)!important;height:calc(min(100vw,1800px)/3)!important;margin-top:calc(min(10px,1.2vh) - min(100vw,1800px)*.146)!important;margin-left:auto!important;margin-right:auto!important}
+.hero .hero-inner>.hero-side{margin-top:calc(-1 * min(12px,1.5vh))!important}}
+@media(orientation:landscape) and (max-height:500px){.hero{height:auto!important;min-height:0!important}
+.hero .hero-inner{height:auto!important;padding:70px 0 12px!important}
+.hero .hero-inner .hero-ttl img{width:min(46vw,400px)!important}
+.hero .hero-inner>.hero-sub{font-size:14px!important}
+.hero .hero-inner>.hero-art-m{width:100vw!important;height:33.33vw!important;margin-top:calc(8px - 14.6vw)!important}}
+</style>
+<style>
+/* 一番上の画面では左上の小さいロゴと下線を隠す(スクロールすると表示) */
+header.top>a[href="#top"]{transition:opacity .3s,visibility .3s}
+header.top:not(.solid)>a[href="#top"]{opacity:0;visibility:hidden}
+header.top:not(.solid)::after{opacity:0}
+</style>
+<style>
+/* パソコンでも右上の「申込む」を表示 */
+header.top .btn.sm.cta{display:inline-flex;margin-left:auto}
+</style>
+<style>
+/* 一番上の画面では「申込む」も隠す(ロゴと同じタイミングで表示) */
+header.top .btn.sm.cta{transition:opacity .3s,visibility .3s}
+header.top:not(.solid) .btn.sm.cta{opacity:0;visibility:hidden}
+</style>
+<style>
+/* トップ: 箱の画像は元の画角のまま下側に置き、文字を画面全体に広げて重ねる(画像ファイルは加工しない)。戻すときはこのstyleを削除 */
+.hero .hero-inner{position:relative!important;justify-content:space-evenly!important}
+.hero .hero-inner>.hero-art-m{position:absolute!important;z-index:0;left:0!important;width:100%!important;max-width:none!important;margin:0!important;object-fit:cover;object-position:50% 100%!important;-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 14%)!important;mask-image:linear-gradient(180deg,transparent 0,#000 14%)!important}
+.hero .hero-inner>.hero-side{margin:0!important;padding-top:0!important;top:0!important}
+.hero .hero-inner>.hero-sub{padding-top:0!important}
+@media(min-width:900px){.hero .hero-inner{padding-top:12px!important}
+.hero .hero-inner>.hero-art-m{top:auto!important;bottom:0!important;height:calc(100vw / 3)!important;max-height:100%!important}
+.hero .hero-inner .hero-ttl img{width:min(760px,52vw,calc(96vh - 200px))!important}
+.hero .hero-inner>.hero-sub{font-size:clamp(.9rem,min(1.5vw,2.5vh),1.6rem)!important;line-height:2!important}}
+@media(max-width:899px){.hero .hero-inner>.hero-art-m{height:74vw!important;max-height:100%!important;top:calc(58% - 37vw)!important;bottom:auto!important;object-position:50% 50%!important;-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 22%,#000 82%,transparent 100%)!important;mask-image:linear-gradient(180deg,transparent 0,#000 22%,#000 82%,transparent 100%)!important}
+.hero .hero-inner>.hero-sub{font-size:min(4.1vw,2.15vh,21px)!important;line-height:2!important}
+.hero .hero-sub .hs-lead+.hs-blk{margin-top:.9em!important}}
+@media(orientation:landscape) and (max-height:500px){.hero .hero-inner>.hero-art-m{top:auto!important;bottom:0!important;height:100%!important;object-position:50% 60%!important}}
+.hero .hero-inner>.hero-sub,.hero .hero-inner>.hero-side{filter:drop-shadow(0 0 4px rgba(0,0,0,.95))}
+</style>
+<style>
+/* トップの箱の画像を暗めにして文字を読みやすくする(画像ファイルはそのまま。数値を1に近づけると明るくなる) */
+.hero .hero-inner>.hero-art-m{filter:brightness(.66)!important}
+@media(max-width:899px){.hero .hero-inner>.hero-art-m{filter:brightness(.72)!important}}
+</style>
+<style>
+/* top section: text artwork */
+.hero .hero-inner{justify-content:flex-start!important}
+.hero .hero-inner>.hx{--w:min(100vw,160vh);position:relative;z-index:3;flex:none;display:flex;flex-direction:column;align-items:center;width:100%;margin:0;padding:0;filter:drop-shadow(0 0 1px rgba(0,0,0,.6))}
+.hero .hx img{display:block;height:auto;max-width:100%;filter:drop-shadow(0 2px 3px rgba(0,0,0,.95)) drop-shadow(0 0 12px rgba(0,0,0,.75))}
+.hero .hx .hx1{width:49.5vw;max-width:min(270px,30vh);margin:min(1.93vw,10.5px,1.17vh) 0}
+.hero .hx .hx2{width:97vw;max-width:min(640px,58vh);margin-top:3vh}
+.hero .hx .hx3{width:96vw;max-width:min(600px,54vh);margin-top:2.6vh}
+.hero .hx .hx4{width:95vw;max-width:min(580px,52vh);margin-top:4vh}
+.hero .hx .hxgo{display:flex;align-items:center;justify-content:center;gap:10px;width:min(64vw,300px);margin-top:4vh;padding:11px 8px;border:1px solid #c99a3c;border-radius:6px;box-shadow:inset 0 0 0 3px rgba(8,7,10,.55),inset 0 0 0 4px rgba(201,154,60,.6);background:rgba(8,7,10,.5);text-decoration:none}
+.hero .hx .hx5{width:62%}
+.hero .hx .hxgo::before,.hero .hx .hxgo::after{color:#e2b552;font-size:14px;line-height:1}
+.hero .hx .hxgo::before{content:"\2192"}.hero .hx .hxgo::after{content:"\2190"}
+@media(min-width:900px){.hero .hero-inner{padding-top:4px!important}
+.hero .hx .hx1{width:calc(var(--w)*.413);max-width:none}
+.hero .hx .hx2{width:calc(var(--w)*.733);max-width:none;margin-top:calc(var(--w)*.014)}
+.hero .hx .hx3{width:calc(var(--w)*.838);max-width:none;margin-top:calc(var(--w)*.02)}
+.hero .hx .hx4{width:calc(var(--w)*.64);max-width:none;margin-top:calc(var(--w)*.038)}
+.hero .hx .hxgo{width:calc(var(--w)*.243);margin-top:calc(var(--w)*.033);padding:calc(var(--w)*.01) 8px}
+.hero .hx .hx5{width:66%}}
+@media(max-width:899px){.hero .hero-inner{padding-top:max(40px,7vh)!important}.hero .hero-inner>.hx{flex:1 1 auto}.hero .hx .hx2{margin-top:3.6vh}.hero .hx .hx3{margin-top:3vh}.hero .hx .hx4{margin-top:4.4vh}.hero .hx .hxgo{margin-top:auto;margin-bottom:min(9vh,80px)}}
+@media(orientation:landscape) and (max-height:500px){.hero .hero-inner>.hx{--w:min(100vw,200vh);padding-bottom:12px}
+.hero .hx .hx1{width:calc(var(--w)*.255);max-width:none}.hero .hx .hx2{width:calc(var(--w)*.6);max-width:none;margin-top:6px}.hero .hx .hx3{width:calc(var(--w)*.66);max-width:none;margin-top:6px}.hero .hx .hx4{width:calc(var(--w)*.56);max-width:none;margin-top:8px}.hero .hx .hxgo{width:220px;margin-top:8px}}
+</style>
+<style>
+/* top section: match the sample layout */
+.hero .hx .hxflare{display:block;position:relative;flex:none;width:100%;height:0;pointer-events:none}
+@media(max-width:899px){.hero .hero-inner{padding-top:max(48px,13vh)!important}.hero .hx .hx2{margin-top:5.2vh}.hero .hx .hx3{margin-top:4.6vh}.hero .hx .hxflare{margin-top:3.4vh}.hero .hx .hx4{margin-top:3.8vh}.hero .hx .hxgo{margin-top:11vh;margin-bottom:auto}
+.hero .hero-inner>.hero-art-m{top:calc(var(--ly,44%) - 43.3vw)!important}}
+@media(min-width:900px) and (min-height:501px){
+.hero .hero-inner{padding:0!important}
+.hero .hero-inner>.hx{--w:min(100vw,calc((100vh - var(--mq,72px))*1.68));--w:min(100vw,calc((100svh - var(--mq,72px))*1.68));display:block;width:var(--w);height:calc(var(--w)*.585)}
+.hero .hx>img,.hero .hx>.hxgo,.hero .hx>.hxflare{position:absolute;left:50%;transform:translateX(-50%);margin:0!important;max-width:none!important}
+.hero .hx .hx1{top:calc(var(--w)*.017);width:calc(var(--w)*.315)}
+.hero .hx .hx2{top:calc(var(--w)*.128);width:calc(var(--w)*.748)}
+.hero .hx .hx3{top:calc(var(--w)*.33);width:calc(var(--w)*.839)}
+.hero .hx .hxflare{top:calc(var(--w)*.404);width:var(--w)}
+.hero .hx .hx4{top:calc(var(--w)*.425);width:calc(var(--w)*.634)}
+.hero .hx .hxgo{top:calc(var(--w)*.529);width:calc(var(--w)*.243);height:calc(var(--w)*.051);padding:0;box-sizing:border-box}
+.hero .hx .hx5{width:71%}
+.hero .hero-inner>.hero-art-m{left:-20.8vw!important;width:143vw!important;height:47.67vw!important;max-width:none!important;max-height:none!important;top:calc(var(--ly,39vw) - 27.9vw)!important;bottom:auto!important;filter:brightness(.82)!important}}
+/* upright phones only: text gathered in the middle, tall version of the artwork fills the screen */
+@media(max-width:599px) and (orientation:portrait){
+.hero{overflow:hidden}
+.hero .hero-inner{padding-top:0!important;padding-bottom:0!important}
+.hero .hero-inner>.hx{flex:1 1 auto;justify-content:center}
+.hero .hx .hx1{width:56vw;max-width:min(300px,34vh);margin:0}
+.hero .hx .hx2{margin-top:2.6vh}
+.hero .hx .hx3{margin-top:2.2vh}
+.hero .hx .hxflare{margin-top:1vh}
+.hero .hx .hx4{margin-top:12.5vw}
+.hero .hx .hxgo{margin-top:4.6vh;margin-bottom:0;width:min(72vw,320px);padding:13px 8px}
+.hero .hero-inner>.hero-art-m{content:url(img/ph_chesttall.webp);left:0!important;width:100%!important;height:200.8vw!important;max-height:none!important;top:calc(var(--ly,53%) - 114vw)!important;bottom:auto!important;object-fit:cover;object-position:50% 50%!important;filter:brightness(.8)!important;-webkit-mask-image:none!important;mask-image:none!important}}
+</style>
+</head>
 <body>
 <div id="prog"></div>
 
@@ -1049,138 +1385,149 @@ footer{font-size:.88rem}
 
 <!-- HERO -->
 <section class="hero" id="top">
-  <div class="bg" id="herobg"><img class="hero-art-d" src="img/hero_chest.webp" fetchpriority="high" decoding="async" alt="" width="1600" height="900"><div class="globe" aria-hidden="true"><div class="map"></div></div></div>
+  <div class="bg" id="herobg"><div class="globe" aria-hidden="true"><div class="map"></div></div></div>
   <canvas id="gl" aria-hidden="true"></canvas>
   <div class="dark" id="herodark"></div>
-  <div class="hero-inner"><img class="hero-art-m" src="img/hero_chest.webp" fetchpriority="high" decoding="async" alt="Bible Reality 聖書がわかれば世界が読める" width="1600" height="900">
+  <div class="hero-inner">
+    <div class="hx">
+      <img class="hx1" src="img/ph_hx1.webp" width="830" height="194" alt="Bible Reality 聖書がわかれば世界が読める" decoding="async" fetchpriority="high">
+      <img class="hx2" src="img/ph_hx2.webp" width="1365" height="315" alt="世界の嘘を見抜き、時代の行方を知る。" decoding="async" fetchpriority="high">
+      <img class="hx3" src="img/ph_hx3.webp" width="1252" height="88" alt="驚くほど腑に落ちる、目から鱗の講座。" decoding="async" fetchpriority="high">
+      <span class="hxflare" aria-hidden="true"></span>
+      <img class="hx4" src="img/ph_hx4.webp" width="1250" height="110" alt="世界情勢、ユダヤ問題、神道、日本の歴史、都市伝説。バラバラに見える出来事が、一本の線でつながっていく。" decoding="async" fetchpriority="high">
+      <span class="hx4m" role="img" aria-label="世界情勢、ユダヤ問題、神道、日本の歴史、都市伝説。バラバラに見える出来事が、一本の線でつながっていく。"><img src="img/ph_h4a.webp" width="1340" height="110" style="--w4:1340" alt="" decoding="async"><img src="img/ph_h4b.webp" width="1050" height="110" style="--w4:1050" alt="" decoding="async"><img src="img/ph_h4c.webp" width="1230" height="110" style="--w4:1230" alt="" decoding="async"><img src="img/ph_h4d.webp" width="1245" height="110" style="--w4:1245" alt="" decoding="async"></span>
+        <a class="hxsay" href="#trru" data-go="trru"><span>世界が動く前に、<em>断言</em>してきた。</span></a>
+        <a class="hxarrow" href="#trru" data-go="trru" aria-label="次へ"><svg viewBox="0 0 48 28" aria-hidden="true"><path d="M5 5L24 23L43 5" fill="none" stroke="#e2b552" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <a class="hxgo" href="#price" data-go="price"><img class="hx5" src="img/ph_hx5.webp" width="414" height="51" alt="料金・受講方法" decoding="async" fetchpriority="high"></a>
+    </div>
+    <img class="hero-art-m" src="img/hero_chest_wide.webp" fetchpriority="high" decoding="async" alt="宝箱のある書斎" width="2000" height="667">
     <p class="hero-eyebrow">聖書がわかれば世界が読める</p>
     <h1 aria-label="Bible Reality 聖書がわかれば世界が読める">
       <span class="ln t1" data-t="Bible Reality"></span>
       <span class="ln t2" data-t="聖書がわかれば世界が読める"></span>
     </h1>
-    <span class="rule" aria-hidden="true"></span>
-    <p class="hero-sub"><span class="hs-blk"><span class="nw"><b>世界の見方が、</b></span><span class="nw"><b>根底から変わる。</b></span></span><span class="hs-blk"><span class="nw">世界情勢、</span><span class="nw">ユダヤ問題、</span><span class="nw">神道、</span><span class="nw">日本の歴史、</span><span class="nw">都市伝説。</span><br><span class="nw">一見バラバラに見える出来事が、</span><span class="nw">一本の線で</span><span class="nw">つながっていく。</span><br><span class="nw">聖書を軸に、</span><span class="nw">混迷する世界を</span><span class="nw">読み解く。</span><br><span class="nw">驚くほど腑に落ちる</span><span class="nw"><b>目から鱗</b>の講座。</span></span></p>
-    <div class="hero-side">
-    <div class="badge-row">
-      <span class="badge">キリスト教徒にならなくていい</span>
-      <span class="badge">聖書の知識がなくてもいい</span>
-      <span class="badge">全回アーカイブ見放題</span>
-    </div>
-    <div class="hero-go">
-      <a class="btn gold-btn xl hgo" href="#p2" data-go="p2"><span>サンプルを見る</span><i aria-hidden="true">›</i></a>
-      <a class="hlink" href="#price" data-go="price">料金・受講方法</a>
-    </div>
-    </div>
   </div>
   <div class="scrollcue"><span>SCROLL</span><i></i></div>
 </section>
 
 <div class="marq" aria-hidden="true"><div class="track" id="mq"></div></div>
 
-<div class="p2" id="p2"><div class="p2in" id="p2in">
-<!-- LEAD TITLE -->
-<section class="lede" id="lede">
-  <div class="wrap">
-    <h2 class="title reveal"><span class="l1"><span class="nw">YouTubeを何本見ても、</span><span class="nw">答えが見つからない。</span></span><span class="l2"><span class="nw">そろそろ、</span><span class="nw"><em class="gold">クリック稼ぎの情報</em>から</span><span class="nw">卒業しませんか？</span></span></h2>
+<script>(function(){var hero=document.querySelector(".hero"),f=hero&&hero.querySelector(".hxflare");if(!f)return;var box=hero.querySelector(".hero-inner");function set(){box.style.setProperty("--ly",Math.round(f.getBoundingClientRect().top-box.getBoundingClientRect().top)+"px")}set();addEventListener("load",set);addEventListener("resize",function(){setTimeout(set,150)});if(window.ResizeObserver){var ro=new ResizeObserver(set);ro.observe(box);[].forEach.call(box.querySelectorAll(".hx img"),function(i){ro.observe(i)})}})();</script>
+<div class="pg2" id="pg2">
+<!-- TRACK RECORD -->
+<section class="track" id="track">
+  <div class="wrap trw">
+    <ul class="trlist">
+      <li id="trru" class="trow reveal">
+        <div class="trpick"><button type="button" class="trplay" data-v="videos/br09.mp4" data-title="ロシアは100%侵攻する" aria-label="動画を再生する：ロシアは100%侵攻する"><img src="img/ph_trru2.webp" alt="ロシアの旗とウクライナの地図" width="738" height="440" loading="lazy" decoding="async"><span aria-hidden="true"></span></button></div>
+        <div class="trb"><h3><span class="nw">「ロシアは<em>100%</em>侵攻する」</span></h3><p>元駐ウクライナ大使さえ侵攻を否定する中、<br>実際の侵攻の<em>15日前</em>に断言。</p><span class="trd"><span>講座：第33回（2022年2月9日）</span><span>侵攻開始：2022年2月24日</span></span></div>
+      </li>
+      <li class="trow reveal">
+        <div class="trpick"><button type="button" class="trplay" data-v="videos/tr_iran3.mp4" data-title="米・イランは開戦前夜だ！" aria-label="動画を再生する：米・イランは開戦前夜だ！"><img src="img/ph_trir2.webp" alt="イランの旗と地図" width="738" height="440" loading="lazy" decoding="async"><span aria-hidden="true"></span></button></div>
+        <div class="trb"><h3><span class="nw">「米・イランは<em>開戦前夜</em>だ！」</span></h3><p>核交渉の行方に注目が集まる中、日本の報道では見えないイラン国内の弾圧、地下教会の実情、米国キリスト教社会の動向から、<em>開戦3日前</em>に戦争の勃発を断言。</p><span class="trd"><span>講座：第128回（2026年2月25日）</span><span>開戦：2026年2月28日</span></span></div>
+      </li>
+      <li class="trow reveal">
+        <div class="trpick tr2"><button type="button" class="trplay" data-v="videos/tr_ww3.mp4" data-v2="videos/tr_ww3b.mp4" data-n="米軍の核施設空爆直後" data-n2="イラン戦争開戦直後" data-title="第三次世界大戦説を一蹴" aria-label="動画を再生する：第三次世界大戦説を一蹴"><img src="img/ph_trww2.webp" alt="世界地図の新聞" width="738" height="440" loading="lazy" decoding="async"><span aria-hidden="true"></span></button><div class="trnums"><button type="button" data-i="0">▶ 米軍の核施設空爆直後</button><button type="button" data-i="1">▶ イラン戦争開戦直後</button></div></div>
+        <div class="trb"><h3><span class="nw">第三次世界大戦説を一蹴</span></h3><p>世界のメディアや著名な論客、MAGA陣営からも第三次世界大戦を懸念する声が上がる中、<em>2度</em>にわたり<span class="nw">「第三次世界大戦ではない」</span>と断言。</p><span class="trd"><span>講座：第112回（2025年6月25日）</span><span>講座：第129回（2026年3月18日）</span></span></div>
+      </li>
+    </ul>
   </div>
 </section>
-
-<!-- SHORTS -->
-<section class="shorts" id="shorts">
-  <div class="wrap">
-    <p class="eyebrow reveal" style="justify-content:center">Short Movies</p>
-    <h2 class="sttl reveal"><span class="nw">サンプルを見る</span></h2>
-    <div class="shwrap reveal d1" id="shwrap">
-      <button type="button" class="shnav prev" aria-label="前の動画へ">‹</button>
-      <div class="shl" id="shl" aria-label="サンプル動画の一覧">
-      <article class="shc"><div class="shstage" data-v="videos/br09.mp4"><img src="videos/br09.webp" alt="" loading="lazy" decoding="async"><small class="shdur">0:26</small><button type="button" class="shpb" aria-label="1本目を再生する：ロシアは１００％侵攻する！"></button></div><p class="shnow"><b>1</b><span>ロシアは１００％侵攻する！</span></p><p class="shsrc"><span class="shsrc-t">第33回「秒読み開始！エゼキエル戦争プーチンはゴグなの<span class="nb">か？」より</span></span><span class="shsrc-d">開催日　2022年2月9日</span></p></article>
-      <article class="shc"><div class="shstage" data-v="videos/br07.mp4"><img src="videos/br07.webp" alt="" loading="lazy" decoding="async"><small class="shdur">0:45</small><button type="button" class="shpb" aria-label="2本目を再生する：アッラーの正体"></button></div><p class="shnow"><b>2</b><span>アッラーの正体</span></p><p class="shsrc"><span class="shsrc-t">第125回「2026アラびっ<span class="nb">くり」より</span></span><span class="shsrc-d">開催日　2026年1月14日</span></p></article>
-      <article class="shc"><div class="shstage" data-v="videos/br05.mp4"><img src="videos/br05.webp" alt="" loading="lazy" decoding="async"><small class="shdur">0:51</small><button type="button" class="shpb" aria-label="3本目を再生する：イスラエルの存在は神の計画か？"></button></div><p class="shnow"><b>3</b><span><span class="nw">イスラエルの存在は</span><span class="nw">神の計画か？</span></span></p><p class="shsrc"><span class="shsrc-t">第135回「イスラエルは誰の国か？／シオニズムの真<span class="nb">実５」より</span></span><span class="shsrc-d">開催日　2026年6月10日</span></p></article>
-      <article class="shc"><div class="shstage" data-v="videos/br06.mp4"><img src="videos/br06.webp" alt="" loading="lazy" decoding="async"><small class="shdur">0:51</small><button type="button" class="shpb" aria-label="4本目を再生する：ややこしい理由"></button></div><p class="shnow"><b>4</b><span>ややこしい理由</span></p><p class="shsrc"><span class="shsrc-t">第135回「イスラエルは誰の国か？／シオニズムの真<span class="nb">実５」より</span></span><span class="shsrc-d">開催日　2026年6月10日</span></p></article>
-      <article class="shc"><div class="shstage" data-v="videos/br01.mp4"><img src="videos/br01.webp" alt="" loading="lazy" decoding="async"><small class="shdur">0:33</small><button type="button" class="shpb" aria-label="5本目を再生する：世界を読み解く鍵"></button></div><p class="shnow"><b>5</b><span>世界を読み解く鍵</span></p><p class="shsrc"><span class="shsrc-t">第1回「聖書預言とは何なの<span class="nb">か？」より</span></span><span class="shsrc-d">開催日　2020年9月30日</span></p></article>
-      <article class="shc"><div class="shstage" data-v="videos/br02.mp4"><img src="videos/br02.webp" alt="" loading="lazy" decoding="async"><small class="shdur">0:18</small><button type="button" class="shpb" aria-label="6本目を再生する：都市伝説とは次元が違う"></button></div><p class="shnow"><b>6</b><span>都市伝説とは次元が違う</span></p><p class="shsrc"><span class="shsrc-t">第1回「聖書預言とは何なの<span class="nb">か？」より</span></span><span class="shsrc-d">開催日　2020年9月30日</span></p></article>
-      <article class="shc"><div class="shstage" data-v="videos/br03.mp4"><img src="videos/br03.webp" alt="" loading="lazy" decoding="async"><small class="shdur">0:20</small><button type="button" class="shpb" aria-label="7本目を再生する：聖書の26.8％が預言"></button></div><p class="shnow"><b>7</b><span>聖書の26.8％が預言</span></p><p class="shsrc"><span class="shsrc-t">第2回「預言解釈 基本<span class="nb">のキ」より</span></span><span class="shsrc-d">開催日　2020年10月14日</span></p></article>
-      <article class="shc"><div class="shstage" data-v="videos/br04.mp4"><img src="videos/br04.webp" alt="" loading="lazy" decoding="async"><small class="shdur">0:32</small><button type="button" class="shpb" aria-label="8本目を再生する：これが分からないと全部分からない"></button></div><p class="shnow"><b>8</b><span><span class="nw">これが分からないと</span><span class="nw">全部分からない</span></span></p><p class="shsrc"><span class="shsrc-t">第2回「預言解釈 基本<span class="nb">のキ」より</span></span><span class="shsrc-d">開催日　2020年10月14日</span></p></article>
-      <article class="shc"><div class="shstage" data-v="videos/br08.mp4"><img src="videos/br08.webp" alt="" loading="lazy" decoding="async"><small class="shdur">3:59</small><button type="button" class="shpb" aria-label="9本目を再生する：666を理知的に理解せよ"></button></div><p class="shnow"><b>9</b><span>666を理知的に理解せよ</span></p><p class="shsrc"><span class="shsrc-t">第9回「６６６の<span class="nb">正体」より</span></span><span class="shsrc-d">開催日　2021年2月3日</span></p></article>
-      <article class="shc"><div class="shstage" data-v="videos/br10.mp4"><img src="videos/br10.webp" alt="" loading="lazy" decoding="async"><small class="shdur">1:36</small><button type="button" class="shpb" aria-label="10本目を再生する：プーチンの指導者"></button></div><p class="shnow"><b>10</b><span>プーチンの指導者</span></p><p class="shsrc"><span class="shsrc-t">第35回「プーチンは何者か？！ウクライナ侵攻の<span class="nb">真相」より</span></span><span class="shsrc-d">開催日　2022年3月9日</span></p></article>
-      </div>
-      <button type="button" class="shnav next" aria-label="次の動画へ">›</button>
-    </div>
-    <div class="shdots" id="shdots" aria-hidden="true"></div>
-    <p class="shhint reveal d1"><span class="nw">横にスライドして、</span><span class="nw">見たい動画を</span><span class="nw">お選びください。</span></p>
-  </div>
-</section>
-<script>(function(){var a=document.querySelectorAll('.hero-art-d,.hero-art-m');function show(i){if(i.classList.contains('in'))return;requestAnimationFrame(function(){requestAnimationFrame(function(){i.classList.add('in')})})}
-a.forEach(function(i){if(i.complete&&i.naturalWidth>0)show(i);else{i.addEventListener('load',function(){show(i)});i.addEventListener('error',function(){i.classList.add('in')})}});
-setTimeout(function(){a.forEach(function(i){i.classList.add('in')})},4000)})();</script>
-<script>
-(function(){var w=document.getElementById("shwrap"),l=document.getElementById("shl");if(!w||!l)return;var p=w.querySelector(".prev"),n=w.querySelector(".next");
-function upd(){var m=l.scrollWidth-l.clientWidth;w.classList.toggle("can",m>6);p.disabled=l.scrollLeft<6;n.disabled=l.scrollLeft>m-6;var lr=l.getBoundingClientRect();[].forEach.call(l.querySelectorAll("video"),function(x){var r=x.getBoundingClientRect();if(r.right<lr.left+8||r.left>lr.right-8)x.pause()})}
-function go(d){var c=l.querySelector(".shc");l.scrollBy({left:d*(c.offsetWidth+(parseFloat(getComputedStyle(l).columnGap)||12)),behavior:"smooth"})}
-function home(){if([].some.call(l.querySelectorAll("video"),function(x){return !x.paused}))return;l.style.scrollSnapType="none";l.scrollLeft=0;requestAnimationFrame(function(){l.style.scrollSnapType="";upd()})}
-home();addEventListener("pageshow",home);
-if("IntersectionObserver" in window){var seen=false;new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){if(!seen)home();seen=true}else seen=false})},{threshold:.35}).observe(w)}
-p.onclick=function(){go(-1)};n.onclick=function(){go(1)};l.addEventListener("scroll",upd,{passive:true});addEventListener("resize",upd);addEventListener("load",upd);upd();
-
-/* ===== GA4 ショート動画の視聴計測（video_start / video_progress 25,50,75 / video_complete） =====
-   ・動画の識別は data-v 属性（videos/br01.mp4〜br10.mp4）、タイトルは .shnow span
-   ・対象はショート動画10本のみ。GA4の設定（G-LYL7553FF3）は既存の gtag をそのまま使う
-   ・一時停止からの再開は数えない。最後まで見た後の再生は、新しい1回として数える
-   ・各段階は1回の再生につき1回だけ送る */
-var BR_MARKS=[25,50,75];
-function brTrack(v,st){
-  var path=(st.getAttribute("data-v")||"").split("?")[0].split("#")[0];
-  var mm=/(?:^|\/)(br\d{2})\.mp4$/i.exec(path);if(!mm)return;
-  var id=mm[1].toLowerCase();
-  var card=st.closest?st.closest(".shc"):null,tn=card?card.querySelector(".shnow span"):null;
-  var title=((tn&&tn.textContent)||id).replace(/\s+/g," ").trim().slice(0,100);
-  var s={started:false,marks:{},done:false,last:0};
-  function send(name,pct){if(typeof window.gtag!=="function")return;var q={video_id:id,video_title:title,video_percent:pct,video_provider:"self_hosted",video_url:path};if(v.duration&&isFinite(v.duration))q.video_duration=Math.round(v.duration);window.gtag("event",name,q)}
-  function start(){s={started:true,marks:{},done:false,last:0};send("video_start",0)}
-  function complete(){if(!s.started||s.done)return;s.done=true;send("video_complete",100)}
-  v.addEventListener("play",function(){if(s.started&&!s.done)return;start()});
-  v.addEventListener("timeupdate",function(){var d=v.duration;if(!d||!isFinite(d))return;
-    if(s.done&&!v.paused&&v.currentTime<s.last-1)start();s.last=v.currentTime;
-    if(!s.started||s.done)return;var pct=v.currentTime/d*100;
-    for(var i=0;i<BR_MARKS.length;i++){var k=BR_MARKS[i];if(pct>=k&&!s.marks[k]){s.marks[k]=true;send("video_progress",k)}}
-    if(v.loop&&pct>=99)complete()});
-  v.addEventListener("ended",complete);
-}
-/* ===== /GA4 ショート動画の視聴計測 ===== */
-
-l.addEventListener("click",function(e){var b=e.target.closest(".shpb");if(!b)return;var st=b.parentNode;
-[].forEach.call(l.querySelectorAll("video"),function(x){x.pause()});
-var v=document.createElement("video");v.controls=true;v.playsInline=true;v.preload="auto";v.setAttribute("playsinline","");v.poster=st.querySelector("img").getAttribute("src");v.src=st.dataset.v;v.setAttribute("aria-label",b.getAttribute("aria-label").replace("を再生する",""));
-brTrack(v,st);
-st.appendChild(v);b.remove();var dd=st.querySelector(".shdur");if(dd)dd.remove();
-v.addEventListener("error",function(){if(st.querySelector(".sherr"))return;var m=document.createElement("p");m.className="sherr";m.textContent="動画を読み込めませんでした。ページを再読み込みして、もう一度お試しください。";st.appendChild(m)});
-v.addEventListener("loadedmetadata",function(){try{if(v.currentTime>0.05)v.currentTime=0}catch(e){}});
-var r=v.play();if(r&&r.catch)r.catch(function(){})})})();
-</script>
-
-<script>(function(){var l=document.getElementById("shl"),d=document.getElementById("shdots");if(!l||!d)return;var cs=l.querySelectorAll(".shc");[].forEach.call(cs,function(){d.appendChild(document.createElement("i"))});var dots=d.children;
-function step(){var c=cs[0];return c.offsetWidth+(parseFloat(getComputedStyle(l).columnGap)||9)}
-function upd(){if(!cs[0])return;var i=Math.round(l.scrollLeft/step());if(l.scrollLeft+l.clientWidth>=l.scrollWidth-4)i=cs.length-1;[].forEach.call(dots,function(x,k){x.className=k===i?"on":""})}
-l.addEventListener("scroll",upd,{passive:true});addEventListener("resize",upd);addEventListener("load",upd);upd();
-[].forEach.call(dots,function(x,k){x.onclick=function(){l.scrollTo({left:k*step(),behavior:"smooth"})}})})();</script>
+</div><!-- /pg2 -->
+<style>
+.trpick{position:relative;min-width:0}
+.trnums{position:absolute;left:0;right:0;bottom:0;display:flex;gap:3px;padding:3px}
+.trnums button{flex:1 1 0;min-width:0;margin:0;padding:3px 0;border:1px solid #f9c953;border-radius:6px;background:rgba(10,10,14,.86);color:#f9c953;font-family:var(--serif);font-weight:700;font-size:clamp(10px,2.8vw,15px);line-height:1.4;white-space:nowrap;cursor:pointer}
+.trnums button:hover,.trnums button:focus-visible{background:#f9c953;color:#14100a}
+.trpick .trplay span{top:36%}
+@media (min-width:900px){.trnums{gap:8px;padding:8px}.trnums button{padding:6px 0;font-size:15px}.trpick .trplay span{top:45%}}
+.trmodal .trtabs{position:absolute;top:10px;left:12px;display:flex;gap:8px}
+.trmodal .trtabs button{position:static;width:auto;height:42px;padding:0 16px;border-radius:21px;font-size:15px}
+.trmodal .trtabs button[aria-pressed="true"]{background:#f9c953;color:#14100a;font-weight:700}
+</style>
+<style>
+/* track record: large cards */
+#track .trw .trlist{display:grid;grid-template-columns:minmax(0,1fr);gap:20px;max-width:520px;margin:0 auto}
+#track .trw .trlist .trow{container-type:inline-size;display:block;padding:8px;border:0;border-radius:16px;background:#08080a;box-shadow:0 0 0 1px rgba(249,201,83,.16)}
+#track .trw .trlist .trow .trplay img{width:100%;height:auto;max-height:none;aspect-ratio:738/440;object-fit:cover;border-radius:10px}
+#track .trw .trlist .trplay span{top:49%;transform:none;width:14cqw;height:14cqw;margin:-7cqw 0 0 -7cqw;border-width:2px}
+#track .trw .trlist .trplay span::after{left:5cqw;top:4cqw;border-left-width:5cqw;border-top-width:3cqw;border-bottom-width:3cqw}
+#track .trw .trlist .tr2 .trplay span{display:none}
+#track .trw .trlist .trnums{gap:2cqw;padding:2cqw}
+#track .trw .trlist .trnums button{padding:2.2cqw 0;border-width:1.5px;border-radius:8px;font-size:3.6cqw}
+#track .trw .trlist .trb{margin:12px 2px 4px;padding-left:12px;border-left:3px solid #f9c953}
+#track .trw .trlist .trb h3{margin:0;font-size:6.4cqw;line-height:1.4;letter-spacing:0;white-space:nowrap}
+#track .trw .trlist .trb p{margin:6px 0 0;font-size:3.9cqw;line-height:1.65;color:#ece7da}
+#track .trw .trlist .trb em{font-style:normal;font-weight:700;color:#f9c953}
+#track .trw .trlist .trd{margin-top:6px;font-size:3.4cqw;line-height:1.6}
+#track .trw .trlist .trd>span{display:block;margin:0}
+@media(min-width:900px){#track .trw .trlist{grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;max-width:none}}
+</style>
 <!-- INSTRUCTOR -->
-<section class="inst" id="inst">
-  <div class="wrap insthead">
-    <p class="eyebrow reveal">Lecturer</p>
-    <h2 class="title reveal"><span class="nw">日本で</span><span class="nw">ただひとりの、</span><br><span class="nw"><em class="gold">非キリスト教</em></span><span class="nw">牧師。</span></h2>
-  </div>
-  <div class="wrap grid">
-    <div class="portrait"><div class="person"><img src="img/marre.webp" alt="石井 希尚（Marre）" width="800" height="1203" loading="eager" decoding="async" fetchpriority="high"></div><div class="nm"><span>PASTOR / AUTHOR</span><b>石井 希尚<br>Marre</b></div></div>
-    <div>
-      <blockquote class="reveal d1">聖書＝キリスト教ではない。<br>キリスト教は、信じなくていい。<br>でも、<span class="nw">聖書の中身を</span><span class="nw">信じるべきだ！</span></blockquote>
-      <ul class="pts reveal d2">
-        <li><div><b>『聖書がわかれば世界が読める』著者。</b><br>30年以上に渡り、聖書と世界情勢の研究・分析を行ってきました。</div></li>
-        <li><div><b>教養としての聖書。</b><br><span class="nw">宗教の勧誘ではなく、</span><span class="nw">世界を読むための指標として</span><span class="nw">聖書を解説します。</span></div></li>
-      </ul>
-    </div>
-  </div>
-  <div class="wrap">
-    <details class="profdet reveal d2" id="profdet">
+<style>
+.inst2{background:#07080d;padding:clamp(34px,5vw,64px) 0 clamp(30px,4.5vw,56px)}
+.inst2 .nw{display:inline-block}
+.inst2 .iw{display:grid;grid-template-columns:minmax(0,1fr);grid-template-areas:"h" "p" "l" "y" "d";row-gap:16px;max-width:1140px}
+.inst2 h2{grid-area:h;margin:0;font-family:var(--serif);font-weight:800;font-size:min(5.7vw,44px);line-height:1.45;letter-spacing:0;text-align:center;color:#f6f1e4}
+.inst2 h2 span{display:block;white-space:nowrap}
+.inst2 h2 em{font-style:normal;color:#e9c46a;font-size:1.08em}
+.inst2 .ip{grid-area:p;margin:0;display:grid;grid-template-columns:42% minmax(0,1fr);column-gap:16px;align-items:end}
+.inst2 .person{position:relative;aspect-ratio:241/329;overflow:hidden;border-radius:6px;background:#cfcfd2}
+.inst2 .person img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 0;display:block}
+.inst2 .person::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,rgba(8,9,13,.62) 0,rgba(8,9,13,.2) 18%,rgba(8,9,13,0) 36%)}
+.inst2 figcaption{font-family:var(--serif);color:#f6f1e4}
+.inst2 figcaption span{display:block;font-size:.9rem;color:#d8d2c4}
+.inst2 figcaption b{display:block;font-size:clamp(1.25rem,5.4vw,1.55rem);line-height:1.5}
+.inst2 figcaption small{display:block;margin-top:6px;font-size:.84rem;line-height:1.7;color:#d8d2c4}
+.inst2 .il{grid-area:l;margin:0;font-family:var(--serif);font-size:clamp(.95rem,4vw,1.15rem);line-height:1.9;color:#eee9dc;text-align:left}
+.inst2 .il>span{display:block}
+.inst2 .iy{grid-area:y;margin:0;border-top:1px solid rgba(233,196,106,.6)}
+.inst2 .iy>div{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;border-bottom:1px solid rgba(233,196,106,.6);padding:12px 0}
+.inst2 .iy dt{font-family:var(--serif);font-weight:800;font-size:clamp(1.25rem,5.4vw,1.7rem);color:#e9c46a;padding:0 14px 0 4px;border-right:2px solid #e9c46a;white-space:nowrap}
+.inst2 .iy dt small{font-size:.68em;margin-left:2px}
+.inst2 .iy dd{margin:0;padding-left:14px;font-family:var(--serif);font-size:clamp(.9rem,3.8vw,1.15rem);line-height:1.65;color:#eee9dc}
+.inst2 .profdet{grid-area:d;margin:0;min-width:0}
+.inst2 .profdet summary{list-style:none;cursor:pointer;box-sizing:border-box;width:100%;text-align:center;font-family:var(--serif);font-weight:700;font-size:1rem;letter-spacing:.06em;color:#eee9dc;border:1.5px solid rgba(233,196,106,.8);border-radius:8px;padding:12px 16px}
+.inst2 .profdet summary::-webkit-details-marker{display:none}
+.inst2 .profdet summary::after{content:"　＋";color:#e9c46a}.inst2 .profdet[open] summary::after{content:"　－"}
+.inst2 .profdet .cl{display:none}.inst2 .profdet[open] .op{display:none}.inst2 .profdet[open] .cl{display:inline}
+.inst2 .profile{margin-top:18px;padding:clamp(18px,3vw,30px);border:1px solid var(--line);border-radius:16px;background:rgba(255,255,255,.02)}
+.inst2 .profile .eyebrow{margin-bottom:14px}.inst2 .profile p+p{margin-top:16px}
+.inst2 .profile p:not(.eyebrow){font-size:.95rem;line-height:1.95;color:#d9d5ca;max-width:52em}
+.inst2 .profile .books-t{margin:26px 0 10px;font-size:.95rem;font-weight:700;letter-spacing:.08em;color:#f9c953}
+.inst2 .profile .books{margin:0;padding:0;list-style:none;max-width:52em}
+.inst2 .profile .books li{position:relative;padding-left:1.1em;font-size:.9rem;line-height:1.8;color:#d9d5ca}
+.inst2 .profile .books li+li{margin-top:6px}
+.inst2 .profile .books li::before{content:"";position:absolute;left:.1em;top:.8em;width:5px;height:5px;border-radius:50%;background:#f9c953}
+@media(min-width:680px){
+.inst2 .iw{grid-template-columns:31% minmax(0,1fr);grid-template-areas:"p h" "p l" "p y" "p d" "x x";grid-template-rows:auto auto auto auto;column-gap:clamp(22px,3.6vw,44px);row-gap:clamp(10px,1.6vw,20px);align-items:start}
+.inst2 h2{text-align:left;font-size:min(3.9vw,48px)}
+.inst2 .ip{display:block}
+.inst2 figcaption{margin-top:12px}
+.inst2 figcaption b{font-size:clamp(1.1rem,2.1vw,1.6rem)}
+.inst2 figcaption small{font-size:clamp(.76rem,1.3vw,.95rem)}
+.inst2 .il{font-size:clamp(.88rem,1.55vw,1.15rem)}
+.inst2 .iy dt{font-size:clamp(1.2rem,2.5vw,1.8rem);padding-right:clamp(12px,2vw,22px)}
+.inst2 .iy dd{font-size:clamp(.88rem,1.5vw,1.12rem);padding-left:clamp(12px,2vw,22px)}
+.inst2 .profdet{justify-self:end;width:min(100%,400px)}
+.inst2 .profdet[open]{grid-row:5;grid-column:1/-1;justify-self:stretch;width:100%}
+}
+</style>
+<section class="inst2" id="inst">
+  <div class="wrap iw">
+    <h2 class="reveal"><span>日本のメディアが伝えない、</span><span><em>DEEP AMERICA</em>を知る男。</span></h2>
+    <figure class="ip">
+      <div class="person"><img src="img/marre.webp" alt="石井 希尚（Marre）" width="800" height="1203" loading="eager" decoding="async" fetchpriority="high"></div>
+      <figcaption><span>講師</span><b>石井 希尚 Marre</b><small><span class="nw">30年以上、</span><span class="nw">聖書と世界情勢を</span><span class="nw">研究・分析。</span></small></figcaption>
+    </figure>
+    <p class="il reveal d1"><span><span class="nw">米国の教会社会に根ざした</span><span class="nw">独自のネットワーク。</span></span><span><span class="nw">トランプ側近につながる人脈から、</span><span class="nw">現地の情報を得てきた。</span></span></p>
+    <dl class="iy reveal d2">
+      <div class="iyo"><dt>2016<small>年</small></dt><dd><button type="button" class="iyb" aria-expanded="false" aria-controls="iy2016"><span><span class="nw">安倍・トランプ会談に向けた</span><span class="nw">シナリオを描く。</span></span></button></dd>
+        <dd class="iyx" id="iy2016" hidden><h3>2016年　安倍・トランプ会談の舞台裏。</h3><p>世界の主要メディアの多くがヒラリー・クリントンの勝利を予想していた2016年の米大統領選。トランプの当選を受け、日本の外務省もトランプ陣営の情報を十分に得られていなかった。</p><p>一方、Marreの親友である米国人ジャーナリストは、トランプのパーソナルアシスタントや、後に第一次トランプ政権の閣僚となる人物たちと親しい関係にあった。その人脈は、米国独自のキリスト教会ネットワークを通じて築かれたものだった。</p><p>Marreはこの親友に、世界のどの国よりも先に日本の総理大臣がトランプと会えるよう、お膳立てしたいという意向を伝えた。彼は快く協力し、会談実現に向けた具体的なシナリオを作成した。</p><p>そして、ニューヨークのトランプタワーで安倍・トランプ会談が実現。イバンカ・トランプとジャレッド・クシュナーが同席することまで、事前に情報が伝えられていた。</p><p>一般の外交ルートとは異なる、米国の教会社会に根ざした独自のネットワーク。その力が発揮された一例である。</p></dd></div>
+      <div class="iyo"><dt>2020<small>年</small></dt><dd><button type="button" class="iyb" aria-expanded="false" aria-controls="iy2020"><span>大統領選をめぐる混乱を、聖書的背景を含めて解説し、多くの人々から<span class="nw">「初めて腑に落ちた」</span>と絶賛された。</span></button></dd>
+        <dd class="iyx" id="iy2020" hidden><h3>2020年　米国政治を動かす、知られざる宗教社会を内側から知る男。</h3><p>大統領選の票集計をめぐる疑惑、QAnonの台頭。世界中で、それまで関心のなかった人々までもが、いわゆる陰謀論に目を向けるようになった。米国内ではBLM運動が広がり、一部で破壊活動も発生。社会の分断が深まり、情報が錯綜する中、多くの日本人がアメリカで何が起きているのか理解できずにいた。</p><p>Marreは米国で按手を受けた牧師であり、長年にわたり米国の教会社会の内側に身を置いてきた。</p><p>音楽活動においても、黒人ゴスペル界の巨匠アンドレ・クラウチのプロデュースにより、HEAVENESEとして2012年に米国デビューを果たしている。</p><p>米国ツアーでは、一般の海外アーティストによる商業興行ではまず訪れることのない地域でも公演を重ねてきた。中には、安全上の理由から日本の外務省が渡航に注意を促していた地域もある。そうした公演に、音楽界の巨匠クインシー・ジョーンズが足を運び、絶賛したこともあった。</p><p>観光や商業興行を通しては見えてこないアメリカ。そうした社会の深部にこそ、Marreの視点の原点がある。</p><p>人種間の分断が根深いアメリカでは、白人と黒人が互いの生活圏や文化、価値観を十分に知らないまま暮らしていることも少なくない。</p><p>Marreは日本人であるからこそ、その歴史的な対立のいずれの側にも属さず、双方のコミュニティの深部に入り、信頼関係を築いてきた。分断のただ中に身を置きながら、双方を見渡し、その隔たりを埋める独自の立ち位置にある。</p><p>現在もホワイトハウスに定期的に出入りする牧師たちは、Marreが属する教会ネットワークの仲間である。2020年の大統領選のさなか、メラニア夫人から直接電話を受け、祈りを求められた牧師も、その一人だった。</p><p>アメリカ社会において聖書がどのような位置を占め、人々の日常生活から国家の政策決定に至るまで、いかなる影響を及ぼしているのか。</p><p>キリスト教系シンクタンクやユダヤ系・イスラム系の諸団体が、ロビー活動などを通じて米国政治にどのように関与しているのか。何が政治的・宗教的論争の争点となり、なぜリベラル派と福音派の間に激しい思想的対立が生じるのか。</p><p>Marreはこれらの問題を、教会社会の内部事情と聖書に根ざした思想的背景の双方から理解している。</p><p>だからこそ、巷にあふれる陰謀論とは一線を画し、一般的な国際政治評論では見えてこないアメリカの深層を解説してきた。</p><p>それが、Marreの語る「DEEP AMERICA」である。</p></dd></div>
+    </dl>
+    <details class="profdet" id="profdet">
       <summary><span class="op">詳しいプロフィールを見る</span><span class="cl">詳しいプロフィールを閉じる</span></summary>
     <div class="profile">
       <p class="eyebrow">Profile</p>
@@ -1221,29 +1568,126 @@ l.addEventListener("scroll",upd,{passive:true});addEventListener("resize",upd);a
     </details>
   </div>
 </section>
+<div class="pg2 pgv">
 
-<script>(function(){document.querySelectorAll('.inst .person img').forEach(function(i){function ok(){return i.complete&&i.naturalWidth>0}
-i.addEventListener('error',function(){if(i.dataset.r)return;i.dataset.r='1';var u=i.getAttribute('src').split('?')[0];i.src=u+'?r='+Date.now()});
-setTimeout(function(){if(!ok()&&!i.dataset.r){i.dataset.r='1';var u=i.getAttribute('src').split('?')[0];i.src=u+'?r='+Date.now()}},5000)})})();</script>
+<script>(function(){document.querySelectorAll('#inst .person img').forEach(function(i){function ok(){return i.complete&&i.naturalWidth>0}
+i.addEventListener('error',function(){if(i.dataset.r||/^data:/.test(i.getAttribute('src')))return;i.dataset.r='1';var u=i.getAttribute('src').split('?')[0];i.src=u+'?r='+Date.now()});
+setTimeout(function(){if(!ok()&&!i.dataset.r&&!/^data:/.test(i.getAttribute('src'))){i.dataset.r='1';var u=i.getAttribute('src').split('?')[0];i.src=u+'?r='+Date.now()}},5000)})})();</script>
+
+<div class="p2" id="p2"><div class="p2in" id="p2in">
+<!-- SHORTS -->
+<section class="shorts" id="shorts">
+  <div class="wrap">
+    <p class="eyebrow reveal" style="justify-content:center">Short Movies</p>
+    <h2 class="sttl reveal"><span class="nw">他の講座の一部を無料で体験する</span></h2>
+    <div class="shwrap reveal d1" id="shwrap">
+      <button type="button" class="shnav prev" aria-label="前の動画へ">‹</button>
+      <div class="shl" id="shl" aria-label="サンプル動画の一覧">
+      <article class="shc"><div class="shstage" data-v="videos/br07.mp4"><img src="videos/br07.webp" alt="" loading="lazy" decoding="async"><small class="shdur">0:45</small><button type="button" class="shpb" aria-label="1本目を再生する：アッラーの正体"></button></div><p class="shnow"><b>1</b><span>アッラーの正体</span></p><p class="shsrc"><span class="shsrc-t">第125回「2026アラびっ<span class="nb">くり」より</span></span><span class="shsrc-d">開催日　2026年1月14日</span></p></article>
+      <article class="shc"><div class="shstage" data-v="videos/br05.mp4"><img src="videos/br05.webp" alt="" loading="lazy" decoding="async"><small class="shdur">0:51</small><button type="button" class="shpb" aria-label="2本目を再生する：イスラエルの存在は神の計画か？"></button></div><p class="shnow"><b>2</b><span><span class="nw">イスラエルの存在は</span><span class="nw">神の計画か？</span></span></p><p class="shsrc"><span class="shsrc-t">第135回「イスラエルは誰の国か？／シオニズムの真<span class="nb">実５」より</span></span><span class="shsrc-d">開催日　2026年6月10日</span></p></article>
+      <article class="shc"><div class="shstage" data-v="videos/br06.mp4"><img src="videos/br06.webp" alt="" loading="lazy" decoding="async"><small class="shdur">0:51</small><button type="button" class="shpb" aria-label="3本目を再生する：ややこしい理由"></button></div><p class="shnow"><b>3</b><span>ややこしい理由</span></p><p class="shsrc"><span class="shsrc-t">第135回「イスラエルは誰の国か？／シオニズムの真<span class="nb">実５」より</span></span><span class="shsrc-d">開催日　2026年6月10日</span></p></article>
+      <article class="shc"><div class="shstage" data-v="videos/br01.mp4"><img src="videos/br01.webp" alt="" loading="lazy" decoding="async"><small class="shdur">0:33</small><button type="button" class="shpb" aria-label="4本目を再生する：世界を読み解く鍵"></button></div><p class="shnow"><b>4</b><span>世界を読み解く鍵</span></p><p class="shsrc"><span class="shsrc-t">第1回「聖書預言とは何なの<span class="nb">か？」より</span></span><span class="shsrc-d">開催日　2020年9月30日</span></p></article>
+      <article class="shc"><div class="shstage" data-v="videos/br02.mp4"><img src="videos/br02.webp" alt="" loading="lazy" decoding="async"><small class="shdur">0:18</small><button type="button" class="shpb" aria-label="5本目を再生する：都市伝説とは次元が違う"></button></div><p class="shnow"><b>5</b><span>都市伝説とは次元が違う</span></p><p class="shsrc"><span class="shsrc-t">第1回「聖書預言とは何なの<span class="nb">か？」より</span></span><span class="shsrc-d">開催日　2020年9月30日</span></p></article>
+      <article class="shc"><div class="shstage" data-v="videos/br03.mp4"><img src="videos/br03.webp" alt="" loading="lazy" decoding="async"><small class="shdur">0:20</small><button type="button" class="shpb" aria-label="6本目を再生する：聖書の26.8％が預言"></button></div><p class="shnow"><b>6</b><span>聖書の26.8％が預言</span></p><p class="shsrc"><span class="shsrc-t">第2回「預言解釈 基本<span class="nb">のキ」より</span></span><span class="shsrc-d">開催日　2020年10月14日</span></p></article>
+      <article class="shc"><div class="shstage" data-v="videos/br04.mp4"><img src="videos/br04.webp" alt="" loading="lazy" decoding="async"><small class="shdur">0:32</small><button type="button" class="shpb" aria-label="7本目を再生する：これが分からないと全部分からない"></button></div><p class="shnow"><b>7</b><span><span class="nw">これが分からないと</span><span class="nw">全部分からない</span></span></p><p class="shsrc"><span class="shsrc-t">第2回「預言解釈 基本<span class="nb">のキ」より</span></span><span class="shsrc-d">開催日　2020年10月14日</span></p></article>
+      <article class="shc"><div class="shstage" data-v="videos/br08.mp4"><img src="videos/br08.webp" alt="" loading="lazy" decoding="async"><small class="shdur">3:59</small><button type="button" class="shpb" aria-label="8本目を再生する：666を理知的に理解せよ"></button></div><p class="shnow"><b>8</b><span>666を理知的に理解せよ</span></p><p class="shsrc"><span class="shsrc-t">第9回「６６６の<span class="nb">正体」より</span></span><span class="shsrc-d">開催日　2021年2月3日</span></p></article>
+      <article class="shc"><div class="shstage" data-v="videos/br10.mp4"><img src="videos/br10.webp" alt="" loading="lazy" decoding="async"><small class="shdur">1:36</small><button type="button" class="shpb" aria-label="9本目を再生する：プーチンの指導者"></button></div><p class="shnow"><b>9</b><span>プーチンの指導者</span></p><p class="shsrc"><span class="shsrc-t">第35回「プーチンは何者か？！ウクライナ侵攻の<span class="nb">真相」より</span></span><span class="shsrc-d">開催日　2022年3月9日</span></p></article>
+      </div>
+      <button type="button" class="shnav next" aria-label="次の動画へ">›</button>
+    </div>
+    <div class="shdots" id="shdots" aria-hidden="true"></div>
+    <p class="shhint reveal d1"><span class="nw">横にスライドして、</span><span class="nw">見たい動画を</span><span class="nw">お選びください。</span></p>
+  </div>
+</section>
 </div></div>
+</div><!-- /pg2 -->
 
-<script>(function(){var p=document.getElementById("p2"),i=document.getElementById("p2in");if(!p||!i)return;var mq=matchMedia("(min-width:900px)");
-function fit(){var det=p.querySelector("details");
-if(!mq.matches){p.classList.remove("fit");p.style.height="";i.style.transform="";return}
-p.classList.add("fit");p.style.height="";i.style.transform="none";
-var H=innerHeight,w=i.offsetWidth,h=i.offsetHeight,avail=H-84-24,open=det&&det.open;
-var s=Math.min(1.15,(innerWidth*.97)/w);if(!open)s=Math.min(s,avail/h);
-if(s<.45)s=.45;i.style.transform="scale("+s.toFixed(4)+")";
-p.style.height=Math.max(H,Math.ceil(h*s)+84+24)+"px"}
-var t;function q(){clearTimeout(t);t=setTimeout(fit,30)}
-fit();addEventListener("resize",q);addEventListener("load",fit);addEventListener("pageshow",fit);
-if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);
-var d=p.querySelector("details");
-if(d){var sm=d.querySelector("summary"),keepY=null,root=document.documentElement;
+<script>(function(){var a=document.querySelectorAll('.hero-art-d,.hero-art-m');function show(i){if(i.classList.contains('in'))return;requestAnimationFrame(function(){requestAnimationFrame(function(){i.classList.add('in')})})}
+a.forEach(function(i){if(i.complete&&i.naturalWidth>0)show(i);else{i.addEventListener('load',function(){show(i)});i.addEventListener('error',function(){i.classList.add('in')})}});
+setTimeout(function(){a.forEach(function(i){i.classList.add('in')})},4000)})();</script>
+<script>
+(function(){var w=document.getElementById("shwrap"),l=document.getElementById("shl");if(!w||!l)return;var p=w.querySelector(".prev"),n=w.querySelector(".next");
+function upd(){var m=l.scrollWidth-l.clientWidth;w.classList.toggle("can",m>6);p.disabled=l.scrollLeft<6;n.disabled=l.scrollLeft>m-6;var lr=l.getBoundingClientRect();[].forEach.call(l.querySelectorAll("video"),function(x){var r=x.getBoundingClientRect();if(r.right<lr.left+8||r.left>lr.right-8)x.pause()})}
+function go(d){var c=l.querySelector(".shc");l.scrollBy({left:d*(c.offsetWidth+(parseFloat(getComputedStyle(l).columnGap)||12)),behavior:"smooth"})}
+function home(){if([].some.call(l.querySelectorAll("video"),function(x){return !x.paused}))return;l.style.scrollSnapType="none";l.scrollLeft=0;requestAnimationFrame(function(){l.style.scrollSnapType="";upd()})}
+home();addEventListener("pageshow",home);
+if("IntersectionObserver" in window){var seen=false;new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){if(!seen)home();seen=true}else seen=false})},{threshold:.35}).observe(w)}
+p.onclick=function(){go(-1)};n.onclick=function(){go(1)};l.addEventListener("scroll",upd,{passive:true});addEventListener("resize",upd);addEventListener("load",upd);upd();
+
+/* ===== GA4 ショート動画の視聴計測（video_start / video_progress 25,50,75 / video_complete） =====
+   ・動画の識別は data-v 属性（videos/br01.mp4〜br10.mp4）、タイトルは .shnow span
+   ・対象はショート動画10本のみ。GA4の設定（G-LYL7553FF3）は既存の gtag をそのまま使う
+   ・一時停止からの再開は数えない。最後まで見た後の再生は、新しい1回として数える
+   ・各段階は1回の再生につき1回だけ送る */
+var BR_MARKS=[25,50,75];
+function brTrack(v,st){
+  var path=(st.getAttribute("data-v")||"").split("?")[0].split("#")[0];
+  var mm=/(?:^|\/)(br\d{2})\.mp4$/i.exec(path);if(!mm)return;
+  var id=mm[1].toLowerCase();
+  var card=st.closest?st.closest(".shc"):null,tn=card?card.querySelector(".shnow span"):null;
+  var title=((tn&&tn.textContent)||st.getAttribute("data-title")||id).replace(/\s+/g," ").trim().slice(0,100);
+  var s={started:false,marks:{},done:false,last:0};
+  function send(name,pct){if(typeof window.gtag!=="function")return;var q={video_id:id,video_title:title,video_percent:pct,video_provider:"self_hosted",video_url:path};if(v.duration&&isFinite(v.duration))q.video_duration=Math.round(v.duration);window.gtag("event",name,q)}
+  function start(){s={started:true,marks:{},done:false,last:0};send("video_start",0)}
+  function complete(){if(!s.started||s.done)return;s.done=true;send("video_complete",100)}
+  v.addEventListener("play",function(){if(s.started&&!s.done)return;start()});
+  v.addEventListener("timeupdate",function(){var d=v.duration;if(!d||!isFinite(d))return;
+    if(s.done&&!v.paused&&v.currentTime<s.last-1)start();s.last=v.currentTime;
+    if(!s.started||s.done)return;var pct=v.currentTime/d*100;
+    for(var i=0;i<BR_MARKS.length;i++){var k=BR_MARKS[i];if(pct>=k&&!s.marks[k]){s.marks[k]=true;send("video_progress",k)}}
+    if(v.loop&&pct>=99)complete()});
+  v.addEventListener("ended",complete);
+}
+/* ===== /GA4 ショート動画の視聴計測 ===== */
+window.brTrack=brTrack;
+
+l.addEventListener("click",function(e){var b=e.target.closest(".shpb");if(!b)return;var st=b.parentNode;
+[].forEach.call(l.querySelectorAll("video"),function(x){x.pause()});
+var v=document.createElement("video");v.controls=true;v.playsInline=true;v.preload="auto";v.setAttribute("playsinline","");v.poster=st.querySelector("img").getAttribute("src");v.src=st.dataset.v;v.setAttribute("aria-label",b.getAttribute("aria-label").replace("を再生する",""));
+brTrack(v,st);
+st.appendChild(v);b.remove();var dd=st.querySelector(".shdur");if(dd)dd.remove();
+v.addEventListener("error",function(){if(st.querySelector(".sherr"))return;var m=document.createElement("p");m.className="sherr";m.textContent="動画を読み込めませんでした。ページを再読み込みして、もう一度お試しください。";st.appendChild(m)});
+v.addEventListener("loadedmetadata",function(){try{if(v.currentTime>0.05)v.currentTime=0}catch(e){}});
+var r=v.play();if(r&&r.catch)r.catch(function(){})})})();
+</script>
+
+<script>(function(){var l=document.getElementById("shl"),d=document.getElementById("shdots");if(!l||!d)return;var cs=l.querySelectorAll(".shc");[].forEach.call(cs,function(){d.appendChild(document.createElement("i"))});var dots=d.children;
+function step(){var c=cs[0];return c.offsetWidth+(parseFloat(getComputedStyle(l).columnGap)||9)}
+function upd(){if(!cs[0])return;var i=Math.round(l.scrollLeft/step());if(l.scrollLeft+l.clientWidth>=l.scrollWidth-4)i=cs.length-1;[].forEach.call(dots,function(x,k){x.className=k===i?"on":""})}
+l.addEventListener("scroll",upd,{passive:true});addEventListener("resize",upd);addEventListener("load",upd);upd();
+[].forEach.call(dots,function(x,k){x.onclick=function(){l.scrollTo({left:k*step(),behavior:"smooth"})}})})();</script>
+
+
+<script>(function(){var d=document.getElementById("profdet");if(!d)return;var sm=d.querySelector("summary"),keepY=null,root=document.documentElement;
 function restore(){if(keepY===null)return;if(Math.abs(scrollY-keepY)>2)scrollTo({top:keepY,left:0,behavior:"instant"})}
 sm&&sm.addEventListener("click",function(){keepY=scrollY;root.style.scrollSnapType="none";root.style.scrollBehavior="auto";[0,60,200,500].forEach(function(t){setTimeout(restore,t)});setTimeout(function(){keepY=null;root.style.scrollBehavior="";if(!d.open)root.style.scrollSnapType=""},900)});
-d.addEventListener("toggle",function(){var y=keepY===null?scrollY:keepY;fit();if(Math.abs(scrollY-y)>2)scrollTo({top:y,left:0,behavior:"instant"})})}
-setTimeout(fit,400);setTimeout(fit,1500);mq.addEventListener&&mq.addEventListener("change",fit)})();</script>
+d.addEventListener("toggle",function(){var y=keepY===null?scrollY:keepY;if(Math.abs(scrollY-y)>2)scrollTo({top:y,left:0,behavior:"instant"})})})();</script>
+<style>
+@media (max-width:899px){
+#topics{padding-top:34px;padding-bottom:34px}
+#topics .eyebrow{margin-bottom:8px}
+#topics .topics-title{font-size:clamp(1.15rem,5vw,1.9rem);line-height:1.5;margin:0}
+#topics .topics-sub{font-size:.88rem;margin:8px 0 0}
+#topics .chips{gap:5px;margin-top:10px}
+#topics .chip{padding:3px 9px;font-size:.76rem}
+#topics #tpanel{margin-top:10px;padding:12px 14px;min-height:0}
+#topics #tpanel h3{margin:0;font-size:1.15rem;line-height:1.4}
+#topics #tpanel p{margin:3px 0 0;font-size:.82rem;line-height:1.55}
+#topics #tpanel ul{margin:8px 0 0;max-height:min(176px,26vh);overflow-y:auto;overscroll-behavior:auto;-webkit-overflow-scrolling:touch}
+#topics #tpanel li{padding:2px 0;margin:0;font-size:.8rem;line-height:1.5}
+}
+.inst2 .iyo dt,.inst2 .iyo>dd:not(.iyx){cursor:pointer}
+.inst2 .iyb{display:flex;align-items:center;justify-content:space-between;gap:8px;width:100%;margin:0;padding:0;border:0;background:none;font:inherit;color:inherit;text-align:left;cursor:pointer}
+.inst2 .iyb::after{content:"詳細 ▼";flex:none;padding:3px 10px;border:1px solid rgba(233,196,106,.8);border-radius:999px;color:#e9c46a;font-size:.76rem;line-height:1.6;white-space:nowrap}
+.inst2 .iyb[aria-expanded="true"]::after{content:"閉じる ▲"}
+.inst2 .iyo:hover .iyb::after{background:#e9c46a;color:#14100a}
+@media(max-width:420px){.inst2 .iy .iyo dt{padding-right:10px}.inst2 .iy .iyo>dd:not(.iyx){padding-left:10px}.inst2 .iyb{gap:4px;font-size:min(3.55vw,.9rem)}.inst2 .iyb::after{padding:2px 7px;font-size:.7rem}}
+.inst2 .iy dd.iyx{grid-column:1/-1;margin:14px 0 4px;padding:clamp(16px,2.6vw,24px);border:1px solid rgba(233,196,106,.45);border-radius:12px;background:rgba(255,255,255,.03);font-size:.95rem;line-height:1.95;color:#d9d5ca}
+.inst2 .iy dd.iyx[hidden]{display:none}
+.inst2 .iyx h3{margin:0 0 10px;font-size:clamp(1.02rem,4.4vw,1.25rem);line-height:1.5;color:#f9c953}
+.inst2 .iyx p{margin:0}.inst2 .iyx p+p{margin-top:12px}
+</style>
+<script>(function(){[].forEach.call(document.querySelectorAll(".inst2 .iyb"),function(b){var row=b.closest(".iyo"),box=row.querySelector(".iyx");row.addEventListener("click",function(e){if(box.contains(e.target))return;var o=box.hidden;box.hidden=!o;b.setAttribute("aria-expanded",o)})})})();</script>
 <!-- TOPICS -->
 <section class="topics" id="topics">
   <div class="wrap">
@@ -1254,52 +1698,41 @@ setTimeout(fit,400);setTimeout(fit,1500);mq.addEventListener&&mq.addEventListene
     <div class="topicpanel reveal d2" id="tpanel"></div>
   </div>
 </section>
-
-<!-- TRACK RECORD -->
-<section class="track" id="track">
+<!-- VOICES:START -->
+<section class="voices" id="voices">
   <div class="wrap">
-    <p class="eyebrow reveal">Track Record</p>
-    <h2 class="title reveal"><span class="nw">先に断言し、</span><br><span class="nw">記録に残してきた。</span></h2>
-    <p class="lead reveal d1"><span class="nw">これまでの世界情勢の分析が</span><span class="nw">正確だったかどうかは、</span><span class="nw">ご自身で確かめられます。</span><br><span class="nw">講座は、</span><span class="nw">すべてアーカイブに残っています。</span></p>
-    <div class="tgrid">
-      <article class="tcard reveal">
-        <figure><img src="img/ph_nyc.webp" alt="夕暮れのニューヨークのスカイライン" loading="lazy" decoding="async"><span class="yr">2001.9.12</span></figure>
-        <div class="tb">
-          <h3><span class="nw">事件の翌日に、</span><span class="nw">世界の報道とは</span><span class="nw">真逆の発言。</span></h3>
-          <p><span class="nw">2001年9月11日の</span><span class="nw">事件翌日。</span><span class="nw">おそらく世界で</span><span class="nw">最も早く、</span><span class="nw">「首謀者はオサマ・</span><span class="nw">ビン・ラディンでは</span><span class="nw">ない」と</span><span class="nw">断言しました。</span></p>
-        </div>
-      </article>
-      <article class="tcard reveal d1">
-        <figure><img src="img/ph_book.webp" alt="書籍『聖書がわかれば世界が読める』の表紙" loading="lazy" decoding="async"><span class="yr">BOOK</span></figure>
-        <div class="tb">
-          <h3><span class="nw">翌年刊行された書籍に</span><span class="nw">公安の圧力。</span></h3>
-          <p><span class="nw">オサマ・ビン・ラディンが</span><span class="nw">首謀者ではないという結論から</span><span class="nw">始まる書籍</span><span class="nw">『聖書がわかれば世界が読める』</span><span class="nw">（2002年2月10日出版）は、</span><span class="nw">「公安」の圧力を受けました</span><span class="nw">（詳細は講座内で</span><span class="nw">あかされています）。</span></p>
-        </div>
-      </article>
-      <article class="tcard reveal">
-        <figure><img src="img/ph_ukr.webp" alt="青空にはためくウクライナの旗" loading="lazy" decoding="async"><span class="yr">2022</span></figure>
-        <div class="tb">
-          <h3><span class="nw">元大使さえ「しない」と言った</span><span class="nw">侵攻を、断言。</span></h3>
-          <p><span class="nw">「ロシアは、</span><span class="nw">必ずウクライナに</span><span class="nw">侵攻する」</span><span class="nw">。</span><span class="nw">元ウクライナ大使さえ「しない」</span><span class="nw">と言っていた中で、</span><span class="nw">そう断言しました。</span><span class="nw">そして、</span><span class="nw">その戦争が長期化することも、</span><span class="nw">あらかじめ断言しました。</span></p>
-          <p class="rec">関連する講座：第33回（2022.2.9）「秒読み開始！エゼキエル戦争　プーチンはゴグなのか？」、<wbr>第34回（2022.2.23）「迫る時！カナダ暴走ロシア侵攻」</p>
-        </div>
-      </article>
-      <article class="tcard reveal d1">
-        <figure><img src="img/ph_jerusalem.webp" alt="エルサレム旧市街と岩のドーム" loading="lazy" decoding="async"><span class="yr">ISRAEL</span></figure>
-        <div class="tb">
-          <h3><span class="nw">ハマスとイスラエルの情勢も、</span><span class="nw">先に断言。</span></h3>
-          <p><span class="nw">ハマスとイスラエルの</span><span class="nw">情勢が長期化することも、</span><span class="nw">あらかじめ断言していました。</span></p>
-          <p class="rec">関連する講座：第73回「50年目のヨムキプル戦争の真相／<wbr>激突イスラエルvsハマス」、<wbr>第76回「ハマスvsイスラエル／<wbr>隠された暦の謎」、<wbr>第78回「エスカレーション／<wbr>エゼキエル戦争の胎動」、<wbr>第114回「黙示録完結！／<wbr>今明かされるハマスが攻撃した本当の理由」</p>
-        </div>
-      </article>
-    </div>
-    <div class="tconc reveal">
-      <p class="t1"><span class="nw">断言した予測が、</span><span class="nw">現実の動きと重なってきたのは、</span><br><span class="nw">世界情勢分析の指標としての</span><span class="nw">聖書が優れているから。</span></p>
-      <p class="t2"><span class="nw">この視点を、</span><span class="nw">あなたも手に入れることができる講座です。</span></p>
-      <a class="btn gold-btn cta" href="apply.html">今すぐ、この視点を手に入れる！</a>
+    <p class="eyebrow reveal">Voices</p>
+    <h2 class="title reveal"><span class="nw"><em class="gold">世界の見え方</em>が</span><span class="nw">変わった！</span></h2>
+    <p class="vsub reveal">Bible Reality 参加者の声</p>
+    <div class="vwrap reveal d1">
+      <ol class="vlist">
+        <li class="vi"><details class="vd"><summary><span class="va"><svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M2 64C2 51 14 47 32 47S62 51 62 64Z" fill="#c9a766"/><rect x="27" y="36" width="10" height="13" rx="4" fill="#c9a766"/><ellipse cx="32" cy="29" rx="11.6" ry="13.2" fill="#c9a766"/><path d="M19.8 28C18 10 46 10 44.2 28Z" fill="#c9a766"/></svg></span><span class="vtx"><span class="vwho">HAさん｜20代・男性／アルバイト</span><span class="vt">専門家の話を聞いても分からなかった私が、今では世界情勢を自分の言葉で説明できるように。</span></span></summary><div class="vbody"><p>私が世界情勢に関心を持ったきっかけは、ロシア・ウクライナ戦争でした。</p><p>SNSではさまざまな意見が飛び交い、何が本当なのか分からない。自分で調べても専門用語や歴史的背景が難しく、世界がこれからどうなっていくのか分からず、不安を感じていました。</p><p>そんなとき、友人からロシアの動きを聖書の視点から読み解けると聞き、Bible Realityに参加しました。</p><p>Bible Realityでは、聖書を通して世界の宗教や歴史的背景を学び、世界情勢を読み解いていきます。今まで自分で調べても分からなかったことが、聖書という新たな視点から学ぶことで、すっきりと理解できるようになりました。</p><p>専門家の話を聞いても分からなかった私が、今では世界情勢を自分の言葉で説明できるようになりました。</p><p>世界の行く末も自分の頭で考えられるようになり、以前感じていた将来への不安もなくなりました。</p></div></details></li>
+        <li class="vi"><details class="vd"><summary><span class="va"><svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M7 64C7 52 17 47.5 32 47.5S57 52 57 64Z" fill="#c9a766"/><path d="M19 28C17 10 47 10 45 28L49 54H15Z" fill="#c9a766"/><rect x="27" y="36" width="10" height="13" rx="4" fill="#c9a766"/><ellipse cx="32" cy="29" rx="10.6" ry="13.2" fill="#c9a766"/><path d="M19.6 28C18 11 46 11 44.4 28Z" fill="#c9a766"/></svg></span><span class="vtx"><span class="vwho">YHさん｜40代・女性／コールセンター勤務</span><span class="vt">やばかったらすぐ逃げようと思って入ってみました。</span></span></summary><div class="vbody"><p>わたしは、もともと聖書はキリスト教の経典だとしか思っていませんでした。</p><p>しかも、宗教アレルギーでしたし、聖書アレルギーであったと思います。</p><p>初めは、聖書と聞いただけで正直怪しすぎる！と思いましたが、と言ってもわたし自身は、聖書のことを全く知らなかったので、知りもしないで批判するのは筋違いだなと思い、ひと月だけ入ってみて、やばかったらすぐ逃げようと思って入ってみました。</p><p>しかし、1から順番に視聴を進めていくと、牧師であるマレさんが「非キリスト教宣言」をしていたり、宗教と信仰は違うというお話も、宗教アレルギーのわたしにはとても納得できるものばかりで、全く宗教の勧誘はされないばかりか、宗教なんてやらなくて良い！と力強く言われ、宗教アレルギーでむしろよかったのか！と思えたのは、最初の驚きでした。</p><p>さらに、聖書が歴史書であり、その信憑性の高さが他の歴史文献とは比べ物にならないものであることが、考古学的な証拠に基づいた、非常に科学的で現実的な解説がなされたことも驚きでした。</p><p>わたしが思っていた聖書の第一印象が180度、ひっくり返されました。</p><p>さらには、中東、ヨーロッパ、アメリカの歴史と現在進行形の情勢が、聖書が土台、前提となって展開されており、聖書ありきで考えないと表面的な部分をなぞるだけで、本質的な理解に至らないと教わり、確かにその通りだと納得することばかりで、衝撃でした。</p><p>さまざまなニュースの具体例と共にわかりやすく解説され、毎回、目から鱗の連続です。</p><p>学校教育では教われない、物事の考え方、検証吟味の仕方、視点も教わることができ、これまで情報の波に溺れていたわたしに、少しずつものの考え方の基礎が培われてきたように思いますし、不安が増す世の中ですが、信頼できる視点と指針があることが何よりありがたいと感じるこの頃です。</p><p>心底、たくさんの方に知っていただきたいと思いますし、絶対に損はしないと思います。</p><p>力の限りおすすめです。</p></div></details></li>
+        <li class="vi"><details class="vd"><summary><span class="va"><svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M7 64C7 52 17 47.5 32 47.5S57 52 57 64Z" fill="#c9a766"/><path d="M19 28C17 10 47 10 45 28L47 43Q32 48 17 43Z" fill="#c9a766"/><rect x="27" y="36" width="10" height="13" rx="4" fill="#c9a766"/><ellipse cx="32" cy="29" rx="10.6" ry="13.2" fill="#c9a766"/><path d="M19.6 28C18 11 46 11 44.4 28Z" fill="#c9a766"/></svg></span><span class="vtx"><span class="vwho">MKさん｜30代・女性／会社員</span><span class="vt">支配欲だけでは到底説明がつかない。ずっと抱いていた疑問が腑に落ちました。</span></span></summary><div class="vbody"><p>2020年以降がらっと世の中が変わってしまい、テレビや新聞では一方向の情報しか流れず、ファシズムに向かっていることを確信していました。けれど、もう既に世界を動かすほどの強大な影響力や富を持っている人たちが、ここまでして更にそれらを強固にする必要性について、ずっと疑問がありました。</p><p>そんな中でBible Realityを知って、見て納得。支配欲だけでは到底説明がつかないと感じていた部分が、なるほどそうだったのかと腑に落ちました。</p><p>2022年から視聴を始めて、ロシア・ウクライナ戦争、中東戦争、アメリカの選挙、チャーリー・カーク暗殺…世界を揺るがす出来事の度にSNSの情報は混乱を極めましたが、これを観ていたので情報に振り回されずに済みました。</p><p>少しでも興味を持った方、この数年世界情勢を追ってきたけれどどこか腑に落ちない方、これから更に混乱するであろう世界をより正確に捉えていきたい方に、心からお勧めします。</p></div></details></li>
+      </ol>
+      <details class="vall" id="vall">
+        <summary><span class="op">ほかの参加者の声を見る</span><span class="cl">ほかの参加者の声を閉じる</span></summary>
+        <ol class="vlist" start="4">
+          <li class="vi"><details class="vd"><summary><span class="va"><svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M2 64C2 51 14 47 32 47S62 51 62 64Z" fill="#c9a766"/><rect x="27" y="36" width="10" height="13" rx="4" fill="#c9a766"/><ellipse cx="32" cy="29" rx="11.6" ry="13.2" fill="#c9a766"/><path d="M19.5 28C17 9 47 9 44.5 28L40 17C34 20 25 18 20 22Z" fill="#c9a766"/></svg></span><span class="vtx"><span class="vwho">TOさん｜20代・男性／会社員</span><span class="vt">毎回「そうだったのか！」の連続。知的好奇心を刺激される講座です。</span></span></summary><div class="vbody"><p>毎回内容が「そうだったのか！」の連続で、先行きの見えない不安定な情勢下でも迷わずに生きていくための必要な知識が、この講座から得られているなと日々実感しています。</p><p>特に中東情勢に関しては、この講座を受ける前は何が起きているのかさっぱり分からなかったのですが、講座の中で中東の歴史的背景まで含めて明確に教えてくれるので、受講後はより解像度高く中東情勢に関する報道を観察することができるようになりました。</p><p>他にも日本のルーツに関わる「神道」の話題や、聖書預言に関する話題など、知的好奇心を刺激する内容ばかりなので、より多くの方々に届いてほしいなと思っています！</p></div></details></li>
+          <li class="vi"><details class="vd"><summary><span class="va"><svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M2 64C2 51 14 47 32 47S62 51 62 64Z" fill="#c9a766"/><rect x="27" y="36" width="10" height="13" rx="4" fill="#c9a766"/><ellipse cx="32" cy="29" rx="11.6" ry="13.2" fill="#c9a766"/></svg></span><span class="vtx"><span class="vwho">OMさん｜50代・男性／会社経営者</span><span class="vt">「何が得か」ではなく、「何が正しいのか」。</span></span></summary><div class="vbody"><p>私は会社を経営しています。経営者は、日々さまざまな情報に触れて判断を重ねていきます。しかし、目の前の出来事や数字に追われると、その背景にある大事なものを見失いがちです。その時「何が得か」でなく、「何が正しいのか」を考える基準として、聖書ほど基準になるものはありません。</p><p>Bible Realityでは、ニュースで報じられる出来事だけでなく、表だって報じられない出来事を含めて、聖書の視点から考えさせてくれます。</p><p>これは、私たちが何を大切にして仕事をしていくべきかを知ることにもつながります。</p><p>経営者の方はもちろん、世の中をより深く理解したい方や、自分の生き方を見つめ直したい方にもおすすめします。</p></div></details></li>
+          <li class="vi"><details class="vd"><summary><span class="va"><svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M7 64C7 52 17 47.5 32 47.5S57 52 57 64Z" fill="#c9a766"/><path d="M42 17C56 17 58 36 50 46C52 36 49 29 42 26Z" fill="#c9a766"/><rect x="27" y="36" width="10" height="13" rx="4" fill="#c9a766"/><ellipse cx="32" cy="29" rx="10.6" ry="13.2" fill="#c9a766"/><path d="M19.6 28C18 11 46 11 44.4 28Z" fill="#c9a766"/></svg></span><span class="vtx"><span class="vwho">STさん｜20代・女性／フリーランス</span><span class="vt">ネットに飛び交う情報に振り回されることがなくなりました。</span></span></summary><div class="vbody"><p>コロナを機にテレビの情報の裏を知り、真実を知るべくネット上で様々な陰謀論を調べるようになりましたが、フェイクニュースを見極めるのが難しく情報に振り回されていました。</p><p>そんな時に出会ったのがこのBible Reality。</p><p>聖書というとキリスト教のイメージが強く、最初は不安もありましたが、実際に学んでみると聖書のイメージがガラッと変わり、目から鱗の情報が満載でした。</p><p>聖書は第一級の歴史書であり、世の中のあらゆるテーマが聖書によって読み解けることをこの講座で学び、ネットに飛び交う情報に振り回されることがなくなりました。</p><p>同じ会場で参加している仲間やチャット上の皆とリアルタイムで理解を深められたり、アーカイブも24時間どこでも見放題なので、自分のペースで内容をしっかり落とし込むことが出来るのも嬉しいポイントです。</p><p>この世の真実や本質を追求したい人には、是非とも一度は聞いてほしい内容です。</p></div></details></li>
+          <li class="vi"><details class="vd"><summary><span class="va"><svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M7 64C7 52 17 47.5 32 47.5S57 52 57 64Z" fill="#c9a766"/><path d="M19 28C17 10 47 10 45 28L47 43Q32 48 17 43Z" fill="#c9a766"/><rect x="27" y="36" width="10" height="13" rx="4" fill="#c9a766"/><ellipse cx="32" cy="29" rx="10.6" ry="13.2" fill="#c9a766"/><path d="M19.6 28C18 11 46 11 44.4 28Z" fill="#c9a766"/></svg></span><span class="vtx"><span class="vwho">TYさん｜40代・女性／IT事務職</span><span class="vt">仏教を学んでいた私が、片道3時間かけて通うようになった講座。</span></span></summary><div class="vbody"><p>聖書とは無縁の仏教を学んでいた者ですが こちらの講座を知り、片道3時間掛けて通って真理は聖書だった！と解りました。</p><p>聖書も解説が丁寧で理解しやすく、復習もしてくれるのでありがたいです。</p><p>日本人なら殆どの方々が【そうだったのか！】と納得出来ると思います。</p><p>いつの間にか、仏教のことも神道のことも世界宗教の見方も変わってました（笑）</p><p>唯一無二の講座だと思います。</p></div></details></li>
+          <li class="vi"><details class="vd"><summary><span class="va"><svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M7 64C7 52 17 47.5 32 47.5S57 52 57 64Z" fill="#c9a766"/><circle cx="32" cy="11.5" r="6.2" fill="#c9a766"/><rect x="27" y="36" width="10" height="13" rx="4" fill="#c9a766"/><ellipse cx="32" cy="29" rx="10.6" ry="13.2" fill="#c9a766"/><path d="M19.6 28C18 11 46 11 44.4 28Z" fill="#c9a766"/></svg></span><span class="vtx"><span class="vwho">YSさん｜40代・女性／薬剤師</span><span class="vt">何千年も前の事実が紐解かれるワクワク感！</span></span></summary><div class="vbody"><p>この講座を知ってからは世の中の出来事、ニュースや様々な情報を客観的に、これまでとは全く違う視点から見られるようになりました。聖書はキリスト教のものではなく、非常に興味深い書物であることは、入門編をご覧いただくとすんなり理解できます。個人的にオススメは考古学！何千年も前の事実が紐解かれるワクワク感。今も考古学者による発掘が続けられており、次第に明らかになっていくことに更なる期待が膨らみます。</p></div></details></li>
+          <li class="vi"><details class="vd"><summary><span class="va"><svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M7 64C7 52 17 47.5 32 47.5S57 52 57 64Z" fill="#c9a766"/><path d="M19 28C17 10 47 10 45 28L49 54H15Z" fill="#c9a766"/><rect x="27" y="36" width="10" height="13" rx="4" fill="#c9a766"/><ellipse cx="32" cy="29" rx="10.6" ry="13.2" fill="#c9a766"/><path d="M19.6 28C18 11 46 11 44.4 28Z" fill="#c9a766"/></svg></span><span class="vtx"><span class="vwho">MNさん｜20代・女性／会社員</span><span class="vt">世界で巻き起こる出来事を、自分ごととして捉えるようになりました。</span></span></summary><div class="vbody"><p>Bible Realityを受講して、情報を見極めることの大切さを改めて実感しています！</p><p>特にイランをめぐる中東情勢など、目まぐるしく変化する世界情勢に対して、「これは聖書の預言と一致している」「聖書に照らし合わせると、今後はこう動いていくのではないか？」と、聖書を軸に世界情勢を考察するという新たな視点を得ることができました。</p><p>20代前半ということもあり、身近なことに関心が向きがちな年代ですが、例えば台湾有事が起きれば、日本に住む私たちも決して無関係ではありません。世界で巻き起こる出来事を自分ごととして捉える意識も強まりました。</p><p>メディアで飛び交うさまざまな見解や予測が刻々と変化する一方で、ブレない神の言葉である聖書を軸に世界情勢を学べることは、この講座ならではの魅力だと感じています。</p><p>この動乱の時代に、溢れる情報や世の中の出来事に振り回されずに生きていくために、本当に必要なことを学べる場だと思います！</p></div></details></li>
+          <li class="vi"><details class="vd"><summary><span class="va"><svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M2 64C2 51 14 47 32 47S62 51 62 64Z" fill="#c9a766"/><rect x="27" y="36" width="10" height="13" rx="4" fill="#c9a766"/><ellipse cx="32" cy="29" rx="11.6" ry="13.2" fill="#c9a766"/><path d="M19.8 28C18 10 46 10 44.2 28Z" fill="#c9a766"/></svg></span><span class="vtx"><span class="vwho">WIさん｜40代・男性／飲食業</span><span class="vt">聖書なんて日本人には必要ない。そう思っていた私が、考えを改めました。</span></span></summary><div class="vbody"><p>自分は生まれたときからエホバの証人の集まりに連れて行かれていました。</p><p>訳の分からない教え（学校の運動会で応援してはいけない、誕生日を明かしてはいけない、君が代を歌ってはいけない等）が色々あり、とても肩身の狭い子供時代の思い出があります。</p><p>その中でもあの分厚く何ともインパクトのある聖書に対して憎しみとまではいきませんでしたが、良い印象のあるものではありませんでした。</p><p>そこから20数年が経ち、歴史を学ぶことで日本の素晴らしさを知り日本精神こそがNo.1だと確信していた頃、再び聖書というものが目の前に現れました。</p><p>その時の自分は、聖書のような白人の作った宗教の経典などNo Thank you。日本人にとって水と油であり、一神教など全く不必要な物と思っていました。</p><p>しかし聖書を調べてみると、自分が聖書やその教えと思い込んでいたものは、ほぼカトリシズムやエホバの証人から来ているものでした。</p><p>実は聖書の中身は全く西洋文明とはかけ離れたとても日本的な内容であり、『道』を重んじる日本人こそ聖書をよく理解出来るんじゃないのかと思いました。</p><p>また世界情勢や考古学と照らし合わせて読み解く預言解釈は驚くべきものです。日本人の頭に頑固な鉄鍋の焦げのようにこびり付いてしまっている聖書への偏見を、是非Bible Realityで洗い流していただきたいです。</p></div></details></li>
+          <li class="vi"><details class="vd"><summary><span class="va"><svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M2 64C2 51 14 47 32 47S62 51 62 64Z" fill="#c9a766"/><rect x="27" y="36" width="10" height="13" rx="4" fill="#c9a766"/><ellipse cx="32" cy="29" rx="11.6" ry="13.2" fill="#c9a766"/><path d="M19.8 28C18 10 46 10 44.2 28Z" fill="#c9a766"/></svg></span><span class="vtx"><span class="vwho">SHさん｜20代・男性／会社員</span><span class="vt">何の情報を選べばいいのか分からなかった自分が変わりました。</span></span></summary><div class="vbody"><p>はじめに入門編を観て聖書が現実離れしたとんでも書物どころか、どんな本よりも科学的根拠に基づいた現実的な書物だということがわかりました。</p><p>今まで世の中の情勢に興味はあるけど、何の情報を選べば良いかさっぱりわからなかった自分でしたが、講座を受けてから徐々に世界情勢の動きがわかるようになりました。</p><p>さらに情報に対する汲み取り方や情報に振り回されない視点を持てるようになってきました。</p><p>時には難しい内容の回もありますが、現地のKICK BACK CAFEで受講している方々と楽しみながら学べるので、是非たくさんの方にもっと知ってほしい講座です。</p></div></details></li>
+          <li class="vi"><details class="vd"><summary><span class="va"><svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M2 64C2 51 14 47 32 47S62 51 62 64Z" fill="#c9a766"/><rect x="27" y="36" width="10" height="13" rx="4" fill="#c9a766"/><ellipse cx="32" cy="29" rx="11.6" ry="13.2" fill="#c9a766"/></svg></span><span class="vtx"><span class="vwho">NKさん｜50代・男性／会社経営者</span><span class="vt">経営者として抱えていた将来への不安が少なくなりました。</span><span class="vs">知識の習得だけではなく、仕事、家庭、生き方にも変化をもたらしたという感想です。</span></span></summary><div class="vbody"><p>Bible Realityを通じて聖書や世界情勢への理解が深まるにつれ、経営者として抱えていた将来への不安が少なくなり、聖書を軸にして自分に与えられた能力や経験をどのように活かすべきかを考えるようになりました。</p><p>すると、仕事・家庭・信仰のバランスが整い、本来の自分を大切にしながら生きられるようになりました。</p><p>Bible Realityは、単に聖書の知識を得る場ではなく、物事の本質を捉え直し、日々の判断や行動、生き方そのものを見つめ直す機会を与えてくれる場です。</p><p>経営者をはじめ、さまざまな責任を担う方々にも、ぜひ体験していただきたいです。</p></div></details></li>
+          <li class="vi"><details class="vd"><summary><span class="va"><svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M7 64C7 52 17 47.5 32 47.5S57 52 57 64Z" fill="#c9a766"/><path d="M19 28C17 10 47 10 45 28L47 43Q32 48 17 43Z" fill="#c9a766"/><rect x="27" y="36" width="10" height="13" rx="4" fill="#c9a766"/><ellipse cx="32" cy="29" rx="10.6" ry="13.2" fill="#c9a766"/><path d="M19.6 28C18 11 46 11 44.4 28Z" fill="#c9a766"/></svg></span><span class="vtx"><span class="vwho">TMさん｜50代・女性／フリーランス</span><span class="vt">Bible Realityに出逢えなかったら、SNSの陰謀論に翻弄されていました。</span></span></summary><div class="vbody"><p>Bible Realityに出逢えなかったらSNSの陰謀論に翻弄されていました。</p><p>全ての原点が聖書だとは思いもせず、宗教の書物と勘違いしていました。</p><p>知れば知るほど、聖書に記された歴史の今をリアルタイムに生きている事の凄さに、心がピョンピョン飛び跳ねています。</p><p>冷静にニュースを検証できる力がついてることも本当に有難いです。</p><p>騙される事なく、この時代をしっかりと目撃して行きたいです。</p><p>いつもわかりやすい解説をありがとうございます。</p></div></details></li>
+          <li class="vi"><details class="vd"><summary><span class="va"><svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M2 64C2 51 14 47 32 47S62 51 62 64Z" fill="#c9a766"/><rect x="27" y="36" width="10" height="13" rx="4" fill="#c9a766"/><ellipse cx="32" cy="29" rx="11.6" ry="13.2" fill="#c9a766"/></svg></span><span class="vtx"><span class="vwho">TMさん｜50代・男性／訪問介護事業所経営者</span><span class="vt">物事の「真実は何か」を探し求める大切さに気づきました。</span></span></summary><div class="vbody"><p>訪問介護事業を営む私にとって、Bible Realityの受講は自分自身を大きく変えるきっかけとなりました。物事の「真実は何か」を探し求める大切さに気づかされたのです。</p><p>現在、多くの高齢者はいわゆるオールドメディアの情報のみで判断をしており、それはご家族においても同様です。</p><p>しかし、この講座で学んだことで、私からより正しい情報をお伝えできるようになりました。</p><p>これまで耳にしていた情報とは異なる視点に触れることで、高齢者ご自身が「考えるきっかけ」を持ち、それが結果として心身の活性化にも繋がっています。</p><p>一人でも多くの高齢者はもちろん、周囲のケアマネジャーやご家族にも、ぜひこのBible Realityを知っていただきたいです。心からそう思わせてくれる講座でした。</p></div></details></li>
+          <li class="vi"><details class="vd"><summary><span class="va"><svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M7 64C7 52 17 47.5 32 47.5S57 52 57 64Z" fill="#c9a766"/><circle cx="32" cy="11.5" r="6.2" fill="#c9a766"/><rect x="27" y="36" width="10" height="13" rx="4" fill="#c9a766"/><ellipse cx="32" cy="29" rx="10.6" ry="13.2" fill="#c9a766"/><path d="M19.6 28C18 11 46 11 44.4 28Z" fill="#c9a766"/></svg></span><span class="vtx"><span class="vwho">KYさん｜50代・女性／自営業</span><span class="vt">なるほど！そうか！と毎回拍手喝采です。</span></span></summary><div class="vbody"><p>この講座で聖書が信頼に値する歴史書・預言書であることが分かり、目から鱗がボロボロ落ちました。</p><p>聖書そのものや神道・古代日本に関する解説の回も面白いし、最新の世界情勢を取り上げる回では、聖書を知らないと得られない視点での読み解きに、なるほど！そうか！と毎回拍手喝采です。</p><p>聖書に書かれた預言が刻々と進んでいることも手に取るように分かり、とてもエキサイティングであると同時に、この終末の時代をどう生きるかを考えさせられます。</p><p>この講座に出会っていなかったら、世の中に飛び交う様々な情報に振り回されたり、不安になったり、漠然と生きていたりしていたと思います。</p><p>共に講座を聞き、シェアし合う仲間に出会えたことも財産です。</p><p>これからの講座にも期待しかありません。いつも有難うございます！</p></div></details></li>
+          <li class="vi"><details class="vd"><summary><span class="va"><svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M7 64C7 52 17 47.5 32 47.5S57 52 57 64Z" fill="#c9a766"/><circle cx="22" cy="22" r="5" fill="#c9a766"/><circle cx="27" cy="16.5" r="5.4" fill="#c9a766"/><circle cx="32" cy="14.5" r="5.6" fill="#c9a766"/><circle cx="37" cy="16.5" r="5.4" fill="#c9a766"/><circle cx="42" cy="22" r="5" fill="#c9a766"/><circle cx="20.5" cy="30" r="4" fill="#c9a766"/><circle cx="43.5" cy="30" r="4" fill="#c9a766"/><rect x="27" y="36" width="10" height="13" rx="4" fill="#c9a766"/><ellipse cx="32" cy="29" rx="10.6" ry="13.2" fill="#c9a766"/></svg></span><span class="vtx"><span class="vwho">YNさん｜70代・女性</span><span class="vt">もしこの講座を知らなかったら、混迷を深める今、どうしていいか分からなくなっていたと思います。</span></span></summary><div class="vbody"><p>Bible Realityに出逢わなかったら、「聖書」は西洋のキリスト教の経典と思っていたままだったでしょう。</p><p>でもそうではなく、西洋のキリスト教というものが出来る遥か昔から「聖書」は存在していたことを知りました。</p><p>受講を重ねるうちに、世界は「聖書」の通りに進んでいること、また近日の考古学の回からは、「聖書」は創作ではない最古の事実の歴史書であることを確信しました。</p><p>もしBible Realityを知らなかったら、混迷を深めている今、どうしていいか分からなくなっていたと思います。</p><p>共に学びシェア出来る仲間がいることも大きな恵みです。</p><p>今、情報の波が押し寄せて何を選択して良いのか分からずにいる方々に、是非受講をして欲しい講座です。</p></div></details></li>
+          <li class="vi"><details class="vd"><summary><span class="va"><svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M7 64C7 52 17 47.5 32 47.5S57 52 57 64Z" fill="#c9a766"/><path d="M19 28C17 10 47 10 45 28L47 43Q32 48 17 43Z" fill="#c9a766"/><rect x="27" y="36" width="10" height="13" rx="4" fill="#c9a766"/><ellipse cx="32" cy="29" rx="10.6" ry="13.2" fill="#c9a766"/><path d="M19.6 28C18 11 46 11 44.4 28Z" fill="#c9a766"/></svg></span><span class="vtx"><span class="vwho">YGさん｜60代・女性／介護職</span><span class="vt">月額料金にひるんで4か月。入ってすぐに、もっと早く入ればよかった！</span></span></summary><div class="vbody"><p>小学校に入ったあたりから私はイエス・キリストが好き、イエスが私の神と何の根拠もなく信じて（思い込んで）いました。</p><p>中学の時に日本基督教団の中学生向け日曜学校に通ったがピンとこず、ではカトリックだと、20代後半に受洗講座を受けて洗礼も受けたけど、やっぱり違うとあっという間に行かなくなり、コロナ前に、引きこもりから社会復帰するために何十年ぶりに改めて1年ほどカトリック教会にお世話になりましたが、ちょうどよい時に？コロナ騒ぎになり、日曜日の番組やBible Realityに出会うことができました。</p><p>なんちゃってクリスチャンであり、なんちゃってカトリックだった私は、Bible Realityを受講するようになって本当に驚きました。</p><p>聖書ってこういうものだったのか？知らなかった。</p><p>聖書が預言書だったことも知らなかった。</p><p>ほとんど何も知らずふんわり知ってる気になっているだけだった。</p><p>聖書をどのように読んでいくのかの基本の基を、一から順番に視聴することにより知ることができました。</p><p>カトリックに関して違和感を感じたことの答え合わせもできました。（中学の時に通っていた日曜学校に関しても同じだった。）</p><p>聖書を基本に世の中を考えることの大切さを知ることができ、何が正しくて何がおかしいかの基準ができました。そして心のなかに芯ができました。</p><p>聖書のような本は他にはない。</p><p>そして、その聖書をここまで深く広く学べる講座も他にはない。</p><p>参加月額にひるんで4ヶ月ほど悩んだが、入ってすぐに、もっと早く入ればよかった！と後悔しつつ感動して、それから毎回感動し続けています。</p><p>Bible Realityにたどり着けて本当に良かったです。</p></div></details></li>
+        </ol>
+      </details>
     </div>
   </div>
 </section>
+<!-- VOICES:END -->
 
 <!-- 紹介動画(Bannedの直前) -->
 <section class="pvsec" id="movie" style="padding:clamp(44px,7vw,80px) 0;background:#07080d">
@@ -1309,6 +1742,7 @@ setTimeout(fit,400);setTimeout(fit,1500);mq.addEventListener&&mq.addEventListene
         <video id="pvvid" src="pv.mp4" controls playsinline preload="metadata" poster="img/ph_pv.webp" aria-label="Bible Reality 紹介動画"></video>
         
       </div>
+      <div class="pv-go"><p>都市伝説の、その先へ。<br><span class="nw">世界の見え方が変われば、</span><span class="nw">ニュースの意味も変わる。</span></p><a class="btn gold-btn xl cta go-btn" href="apply.html"><span style="text-align:center;line-height:1.5;letter-spacing:.12em">GO</span></a><small>申込フォーム（リザーブストック）へ移動します</small></div>
     </div>
   </div>
 </section>
@@ -1330,16 +1764,14 @@ setTimeout(fit,400);setTimeout(fit,1500);mq.addEventListener&&mq.addEventListene
   <div class="wrap">
     <p class="eyebrow reveal">Price</p>
     <h2 class="title reveal"><span class="nw">まず、</span><span class="nw"><em class="gold">1か月</em>だけ。</span><br><span class="nw">それでも、</span><span class="nw">いい。</span></h2>
-    <div class="pbox reveal d1">
-      <div>
-        <div class="was">入会費＋初月 7,000円</div>
-        <div class="amt gold">4,500<small>円／月</small></div>
-        <p style="margin-top:14px;color:#d6c9a8">割引期間、延長中。</p>
-        <div class="safe">1か月だけ入って、やめてもかまいません。だから安心です。</div>
-      </div>
-      <div class="pcalc">
-        <p style="font-size:.95rem;color:#cfcbc0">お支払いはクレジット決済、銀行振込、会場での現金払いに対応。退会はメールで随時受け付けています。</p>
-      </div>
+    <div class="pbox pone reveal d1">
+      <p class="p-lead">毎月2回、各120分の徹底解説。<br>隔週水曜日開催</p>
+      <p class="p-arc">140回以上の過去講座も見放題</p>
+      <p class="p-was">月額7,000円への価格改定前</p>
+      <p class="p-now">今なら月額</p>
+      <div class="amt gold">4,500<small>円</small></div>
+      <div class="safe"><span style="display:inline-block">いつでも解約可能・</span><span style="display:inline-block">契約期間の縛りなし</span></div>
+      <p class="p-pay">お支払いはクレジット決済、銀行振込、会場での現金払いに対応。退会はメールで随時受け付けています。</p>
     </div>
   </div>
 </section>
@@ -1532,39 +1964,6 @@ setTimeout(fit,400);setTimeout(fit,1500);mq.addEventListener&&mq.addEventListene
   </div>
 </section>
 
-<section class="voices" id="voices">
-  <div class="wrap">
-    <p class="eyebrow reveal">Voices</p>
-    <h2 class="title reveal"><span class="nw"><em class="gold">世界の見え方</em>が</span><span class="nw">変わった！</span></h2>
-    <p class="vsub reveal">Bible Reality 参加者の声</p>
-    <div class="vwrap reveal d1">
-      <ol class="vlist">
-        <li class="vi"><details class="vd"><summary><span class="va"><svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M2 64C2 51 14 47 32 47S62 51 62 64Z" fill="#c9a766"/><rect x="27" y="36" width="10" height="13" rx="4" fill="#c9a766"/><ellipse cx="32" cy="29" rx="11.6" ry="13.2" fill="#c9a766"/><path d="M19.8 28C18 10 46 10 44.2 28Z" fill="#c9a766"/></svg></span><span class="vtx"><span class="vwho">HAさん｜20代・男性／アルバイト</span><span class="vt">専門家の話を聞いても分からなかった私が、今では世界情勢を自分の言葉で説明できるように。</span></span></summary><div class="vbody"><p>私が世界情勢に関心を持ったきっかけは、ロシア・ウクライナ戦争でした。</p><p>SNSではさまざまな意見が飛び交い、何が本当なのか分からない。自分で調べても専門用語や歴史的背景が難しく、世界がこれからどうなっていくのか分からず、不安を感じていました。</p><p>そんなとき、友人からロシアの動きを聖書の視点から読み解けると聞き、Bible Realityに参加しました。</p><p>Bible Realityでは、聖書を通して世界の宗教や歴史的背景を学び、世界情勢を読み解いていきます。今まで自分で調べても分からなかったことが、聖書という新たな視点から学ぶことで、すっきりと理解できるようになりました。</p><p>専門家の話を聞いても分からなかった私が、今では世界情勢を自分の言葉で説明できるようになりました。</p><p>世界の行く末も自分の頭で考えられるようになり、以前感じていた将来への不安もなくなりました。</p></div></details></li>
-        <li class="vi"><details class="vd"><summary><span class="va"><svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M7 64C7 52 17 47.5 32 47.5S57 52 57 64Z" fill="#c9a766"/><path d="M19 28C17 10 47 10 45 28L49 54H15Z" fill="#c9a766"/><rect x="27" y="36" width="10" height="13" rx="4" fill="#c9a766"/><ellipse cx="32" cy="29" rx="10.6" ry="13.2" fill="#c9a766"/><path d="M19.6 28C18 11 46 11 44.4 28Z" fill="#c9a766"/></svg></span><span class="vtx"><span class="vwho">YHさん｜40代・女性／コールセンター勤務</span><span class="vt">やばかったらすぐ逃げようと思って入ってみました。</span></span></summary><div class="vbody"><p>わたしは、もともと聖書はキリスト教の経典だとしか思っていませんでした。</p><p>しかも、宗教アレルギーでしたし、聖書アレルギーであったと思います。</p><p>初めは、聖書と聞いただけで正直怪しすぎる！と思いましたが、と言ってもわたし自身は、聖書のことを全く知らなかったので、知りもしないで批判するのは筋違いだなと思い、ひと月だけ入ってみて、やばかったらすぐ逃げようと思って入ってみました。</p><p>しかし、1から順番に視聴を進めていくと、牧師であるマレさんが「非キリスト教宣言」をしていたり、宗教と信仰は違うというお話も、宗教アレルギーのわたしにはとても納得できるものばかりで、全く宗教の勧誘はされないばかりか、宗教なんてやらなくて良い！と力強く言われ、宗教アレルギーでむしろよかったのか！と思えたのは、最初の驚きでした。</p><p>さらに、聖書が歴史書であり、その信憑性の高さが他の歴史文献とは比べ物にならないものであることが、考古学的な証拠に基づいた、非常に科学的で現実的な解説がなされたことも驚きでした。</p><p>わたしが思っていた聖書の第一印象が180度、ひっくり返されました。</p><p>さらには、中東、ヨーロッパ、アメリカの歴史と現在進行形の情勢が、聖書が土台、前提となって展開されており、聖書ありきで考えないと表面的な部分をなぞるだけで、本質的な理解に至らないと教わり、確かにその通りだと納得することばかりで、衝撃でした。</p><p>さまざまなニュースの具体例と共にわかりやすく解説され、毎回、目から鱗の連続です。</p><p>学校教育では教われない、物事の考え方、検証吟味の仕方、視点も教わることができ、これまで情報の波に溺れていたわたしに、少しずつものの考え方の基礎が培われてきたように思いますし、不安が増す世の中ですが、信頼できる視点と指針があることが何よりありがたいと感じるこの頃です。</p><p>心底、たくさんの方に知っていただきたいと思いますし、絶対に損はしないと思います。</p><p>力の限りおすすめです。</p></div></details></li>
-        <li class="vi"><details class="vd"><summary><span class="va"><svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M7 64C7 52 17 47.5 32 47.5S57 52 57 64Z" fill="#c9a766"/><path d="M19 28C17 10 47 10 45 28L47 43Q32 48 17 43Z" fill="#c9a766"/><rect x="27" y="36" width="10" height="13" rx="4" fill="#c9a766"/><ellipse cx="32" cy="29" rx="10.6" ry="13.2" fill="#c9a766"/><path d="M19.6 28C18 11 46 11 44.4 28Z" fill="#c9a766"/></svg></span><span class="vtx"><span class="vwho">MKさん｜30代・女性／会社員</span><span class="vt">支配欲だけでは到底説明がつかない。ずっと抱いていた疑問が腑に落ちました。</span></span></summary><div class="vbody"><p>2020年以降がらっと世の中が変わってしまい、テレビや新聞では一方向の情報しか流れず、ファシズムに向かっていることを確信していました。けれど、もう既に世界を動かすほどの強大な影響力や富を持っている人たちが、ここまでして更にそれらを強固にする必要性について、ずっと疑問がありました。</p><p>そんな中でBible Realityを知って、見て納得。支配欲だけでは到底説明がつかないと感じていた部分が、なるほどそうだったのかと腑に落ちました。</p><p>2022年から視聴を始めて、ロシア・ウクライナ戦争、中東戦争、アメリカの選挙、チャーリー・カーク暗殺…世界を揺るがす出来事の度にSNSの情報は混乱を極めましたが、これを観ていたので情報に振り回されずに済みました。</p><p>少しでも興味を持った方、この数年世界情勢を追ってきたけれどどこか腑に落ちない方、これから更に混乱するであろう世界をより正確に捉えていきたい方に、心からお勧めします。</p></div></details></li>
-      </ol>
-      <details class="vall" id="vall">
-        <summary><span class="op">ほかの参加者の声を見る</span><span class="cl">ほかの参加者の声を閉じる</span></summary>
-        <ol class="vlist" start="4">
-          <li class="vi"><details class="vd"><summary><span class="va"><svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M2 64C2 51 14 47 32 47S62 51 62 64Z" fill="#c9a766"/><rect x="27" y="36" width="10" height="13" rx="4" fill="#c9a766"/><ellipse cx="32" cy="29" rx="11.6" ry="13.2" fill="#c9a766"/><path d="M19.5 28C17 9 47 9 44.5 28L40 17C34 20 25 18 20 22Z" fill="#c9a766"/></svg></span><span class="vtx"><span class="vwho">TOさん｜20代・男性／会社員</span><span class="vt">毎回「そうだったのか！」の連続。知的好奇心を刺激される講座です。</span></span></summary><div class="vbody"><p>毎回内容が「そうだったのか！」の連続で、先行きの見えない不安定な情勢下でも迷わずに生きていくための必要な知識が、この講座から得られているなと日々実感しています。</p><p>特に中東情勢に関しては、この講座を受ける前は何が起きているのかさっぱり分からなかったのですが、講座の中で中東の歴史的背景まで含めて明確に教えてくれるので、受講後はより解像度高く中東情勢に関する報道を観察することができるようになりました。</p><p>他にも日本のルーツに関わる「神道」の話題や、聖書預言に関する話題など、知的好奇心を刺激する内容ばかりなので、より多くの方々に届いてほしいなと思っています！</p></div></details></li>
-          <li class="vi"><details class="vd"><summary><span class="va"><svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M2 64C2 51 14 47 32 47S62 51 62 64Z" fill="#c9a766"/><rect x="27" y="36" width="10" height="13" rx="4" fill="#c9a766"/><ellipse cx="32" cy="29" rx="11.6" ry="13.2" fill="#c9a766"/></svg></span><span class="vtx"><span class="vwho">OMさん｜50代・男性／会社経営者</span><span class="vt">「何が得か」ではなく、「何が正しいのか」。</span></span></summary><div class="vbody"><p>私は会社を経営しています。経営者は、日々さまざまな情報に触れて判断を重ねていきます。しかし、目の前の出来事や数字に追われると、その背景にある大事なものを見失いがちです。その時「何が得か」でなく、「何が正しいのか」を考える基準として、聖書ほど基準になるものはありません。</p><p>Bible Realityでは、ニュースで報じられる出来事だけでなく、表だって報じられない出来事を含めて、聖書の視点から考えさせてくれます。</p><p>これは、私たちが何を大切にして仕事をしていくべきかを知ることにもつながります。</p><p>経営者の方はもちろん、世の中をより深く理解したい方や、自分の生き方を見つめ直したい方にもおすすめします。</p></div></details></li>
-          <li class="vi"><details class="vd"><summary><span class="va"><svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M7 64C7 52 17 47.5 32 47.5S57 52 57 64Z" fill="#c9a766"/><path d="M42 17C56 17 58 36 50 46C52 36 49 29 42 26Z" fill="#c9a766"/><rect x="27" y="36" width="10" height="13" rx="4" fill="#c9a766"/><ellipse cx="32" cy="29" rx="10.6" ry="13.2" fill="#c9a766"/><path d="M19.6 28C18 11 46 11 44.4 28Z" fill="#c9a766"/></svg></span><span class="vtx"><span class="vwho">STさん｜20代・女性／フリーランス</span><span class="vt">ネットに飛び交う情報に振り回されることがなくなりました。</span></span></summary><div class="vbody"><p>コロナを機にテレビの情報の裏を知り、真実を知るべくネット上で様々な陰謀論を調べるようになりましたが、フェイクニュースを見極めるのが難しく情報に振り回されていました。</p><p>そんな時に出会ったのがこのBible Reality。</p><p>聖書というとキリスト教のイメージが強く、最初は不安もありましたが、実際に学んでみると聖書のイメージがガラッと変わり、目から鱗の情報が満載でした。</p><p>聖書は第一級の歴史書であり、世の中のあらゆるテーマが聖書によって読み解けることをこの講座で学び、ネットに飛び交う情報に振り回されることがなくなりました。</p><p>同じ会場で参加している仲間やチャット上の皆とリアルタイムで理解を深められたり、アーカイブも24時間どこでも見放題なので、自分のペースで内容をしっかり落とし込むことが出来るのも嬉しいポイントです。</p><p>この世の真実や本質を追求したい人には、是非とも一度は聞いてほしい内容です。</p></div></details></li>
-          <li class="vi"><details class="vd"><summary><span class="va"><svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M7 64C7 52 17 47.5 32 47.5S57 52 57 64Z" fill="#c9a766"/><path d="M19 28C17 10 47 10 45 28L47 43Q32 48 17 43Z" fill="#c9a766"/><rect x="27" y="36" width="10" height="13" rx="4" fill="#c9a766"/><ellipse cx="32" cy="29" rx="10.6" ry="13.2" fill="#c9a766"/><path d="M19.6 28C18 11 46 11 44.4 28Z" fill="#c9a766"/></svg></span><span class="vtx"><span class="vwho">TYさん｜40代・女性／IT事務職</span><span class="vt">仏教を学んでいた私が、片道3時間かけて通うようになった講座。</span></span></summary><div class="vbody"><p>聖書とは無縁の仏教を学んでいた者ですが こちらの講座を知り、片道3時間掛けて通って真理は聖書だった！と解りました。</p><p>聖書も解説が丁寧で理解しやすく、復習もしてくれるのでありがたいです。</p><p>日本人なら殆どの方々が【そうだったのか！】と納得出来ると思います。</p><p>いつの間にか、仏教のことも神道のことも世界宗教の見方も変わってました（笑）</p><p>唯一無二の講座だと思います。</p></div></details></li>
-          <li class="vi"><details class="vd"><summary><span class="va"><svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M7 64C7 52 17 47.5 32 47.5S57 52 57 64Z" fill="#c9a766"/><circle cx="32" cy="11.5" r="6.2" fill="#c9a766"/><rect x="27" y="36" width="10" height="13" rx="4" fill="#c9a766"/><ellipse cx="32" cy="29" rx="10.6" ry="13.2" fill="#c9a766"/><path d="M19.6 28C18 11 46 11 44.4 28Z" fill="#c9a766"/></svg></span><span class="vtx"><span class="vwho">YSさん｜40代・女性／薬剤師</span><span class="vt">何千年も前の事実が紐解かれるワクワク感！</span></span></summary><div class="vbody"><p>この講座を知ってからは世の中の出来事、ニュースや様々な情報を客観的に、これまでとは全く違う視点から見られるようになりました。聖書はキリスト教のものではなく、非常に興味深い書物であることは、入門編をご覧いただくとすんなり理解できます。個人的にオススメは考古学！何千年も前の事実が紐解かれるワクワク感。今も考古学者による発掘が続けられており、次第に明らかになっていくことに更なる期待が膨らみます。</p></div></details></li>
-          <li class="vi"><details class="vd"><summary><span class="va"><svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M7 64C7 52 17 47.5 32 47.5S57 52 57 64Z" fill="#c9a766"/><path d="M19 28C17 10 47 10 45 28L49 54H15Z" fill="#c9a766"/><rect x="27" y="36" width="10" height="13" rx="4" fill="#c9a766"/><ellipse cx="32" cy="29" rx="10.6" ry="13.2" fill="#c9a766"/><path d="M19.6 28C18 11 46 11 44.4 28Z" fill="#c9a766"/></svg></span><span class="vtx"><span class="vwho">MNさん｜20代・女性／会社員</span><span class="vt">世界で巻き起こる出来事を、自分ごととして捉えるようになりました。</span></span></summary><div class="vbody"><p>Bible Realityを受講して、情報を見極めることの大切さを改めて実感しています！</p><p>特にイランをめぐる中東情勢など、目まぐるしく変化する世界情勢に対して、「これは聖書の預言と一致している」「聖書に照らし合わせると、今後はこう動いていくのではないか？」と、聖書を軸に世界情勢を考察するという新たな視点を得ることができました。</p><p>20代前半ということもあり、身近なことに関心が向きがちな年代ですが、例えば台湾有事が起きれば、日本に住む私たちも決して無関係ではありません。世界で巻き起こる出来事を自分ごととして捉える意識も強まりました。</p><p>メディアで飛び交うさまざまな見解や予測が刻々と変化する一方で、ブレない神の言葉である聖書を軸に世界情勢を学べることは、この講座ならではの魅力だと感じています。</p><p>この動乱の時代に、溢れる情報や世の中の出来事に振り回されずに生きていくために、本当に必要なことを学べる場だと思います！</p></div></details></li>
-          <li class="vi"><details class="vd"><summary><span class="va"><svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M2 64C2 51 14 47 32 47S62 51 62 64Z" fill="#c9a766"/><rect x="27" y="36" width="10" height="13" rx="4" fill="#c9a766"/><ellipse cx="32" cy="29" rx="11.6" ry="13.2" fill="#c9a766"/><path d="M19.8 28C18 10 46 10 44.2 28Z" fill="#c9a766"/></svg></span><span class="vtx"><span class="vwho">WIさん｜40代・男性／飲食業</span><span class="vt">聖書なんて日本人には必要ない。そう思っていた私が、考えを改めました。</span></span></summary><div class="vbody"><p>自分は生まれたときからエホバの証人の集まりに連れて行かれていました。</p><p>訳の分からない教え（学校の運動会で応援してはいけない、誕生日を明かしてはいけない、君が代を歌ってはいけない等）が色々あり、とても肩身の狭い子供時代の思い出があります。</p><p>その中でもあの分厚く何ともインパクトのある聖書に対して憎しみとまではいきませんでしたが、良い印象のあるものではありませんでした。</p><p>そこから20数年が経ち、歴史を学ぶことで日本の素晴らしさを知り日本精神こそがNo.1だと確信していた頃、再び聖書というものが目の前に現れました。</p><p>その時の自分は、聖書のような白人の作った宗教の経典などNo Thank you。日本人にとって水と油であり、一神教など全く不必要な物と思っていました。</p><p>しかし聖書を調べてみると、自分が聖書やその教えと思い込んでいたものは、ほぼカトリシズムやエホバの証人から来ているものでした。</p><p>実は聖書の中身は全く西洋文明とはかけ離れたとても日本的な内容であり、『道』を重んじる日本人こそ聖書をよく理解出来るんじゃないのかと思いました。</p><p>また世界情勢や考古学と照らし合わせて読み解く預言解釈は驚くべきものです。日本人の頭に頑固な鉄鍋の焦げのようにこびり付いてしまっている聖書への偏見を、是非Bible Realityで洗い流していただきたいです。</p></div></details></li>
-          <li class="vi"><details class="vd"><summary><span class="va"><svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M2 64C2 51 14 47 32 47S62 51 62 64Z" fill="#c9a766"/><rect x="27" y="36" width="10" height="13" rx="4" fill="#c9a766"/><ellipse cx="32" cy="29" rx="11.6" ry="13.2" fill="#c9a766"/><path d="M19.8 28C18 10 46 10 44.2 28Z" fill="#c9a766"/></svg></span><span class="vtx"><span class="vwho">SHさん｜20代・男性／会社員</span><span class="vt">何の情報を選べばいいのか分からなかった自分が変わりました。</span></span></summary><div class="vbody"><p>はじめに入門編を観て聖書が現実離れしたとんでも書物どころか、どんな本よりも科学的根拠に基づいた現実的な書物だということがわかりました。</p><p>今まで世の中の情勢に興味はあるけど、何の情報を選べば良いかさっぱりわからなかった自分でしたが、講座を受けてから徐々に世界情勢の動きがわかるようになりました。</p><p>さらに情報に対する汲み取り方や情報に振り回されない視点を持てるようになってきました。</p><p>時には難しい内容の回もありますが、現地のKICK BACK CAFEで受講している方々と楽しみながら学べるので、是非たくさんの方にもっと知ってほしい講座です。</p></div></details></li>
-          <li class="vi"><details class="vd"><summary><span class="va"><svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M2 64C2 51 14 47 32 47S62 51 62 64Z" fill="#c9a766"/><rect x="27" y="36" width="10" height="13" rx="4" fill="#c9a766"/><ellipse cx="32" cy="29" rx="11.6" ry="13.2" fill="#c9a766"/></svg></span><span class="vtx"><span class="vwho">NKさん｜50代・男性／会社経営者</span><span class="vt">経営者として抱えていた将来への不安が少なくなりました。</span><span class="vs">知識の習得だけではなく、仕事、家庭、生き方にも変化をもたらしたという感想です。</span></span></summary><div class="vbody"><p>Bible Realityを通じて聖書や世界情勢への理解が深まるにつれ、経営者として抱えていた将来への不安が少なくなり、聖書を軸にして自分に与えられた能力や経験をどのように活かすべきかを考えるようになりました。</p><p>すると、仕事・家庭・信仰のバランスが整い、本来の自分を大切にしながら生きられるようになりました。</p><p>Bible Realityは、単に聖書の知識を得る場ではなく、物事の本質を捉え直し、日々の判断や行動、生き方そのものを見つめ直す機会を与えてくれる場です。</p><p>経営者をはじめ、さまざまな責任を担う方々にも、ぜひ体験していただきたいです。</p></div></details></li>
-          <li class="vi"><details class="vd"><summary><span class="va"><svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M7 64C7 52 17 47.5 32 47.5S57 52 57 64Z" fill="#c9a766"/><path d="M19 28C17 10 47 10 45 28L47 43Q32 48 17 43Z" fill="#c9a766"/><rect x="27" y="36" width="10" height="13" rx="4" fill="#c9a766"/><ellipse cx="32" cy="29" rx="10.6" ry="13.2" fill="#c9a766"/><path d="M19.6 28C18 11 46 11 44.4 28Z" fill="#c9a766"/></svg></span><span class="vtx"><span class="vwho">TMさん｜50代・女性／フリーランス</span><span class="vt">Bible Realityに出逢えなかったら、SNSの陰謀論に翻弄されていました。</span></span></summary><div class="vbody"><p>Bible Realityに出逢えなかったらSNSの陰謀論に翻弄されていました。</p><p>全ての原点が聖書だとは思いもせず、宗教の書物と勘違いしていました。</p><p>知れば知るほど、聖書に記された歴史の今をリアルタイムに生きている事の凄さに、心がピョンピョン飛び跳ねています。</p><p>冷静にニュースを検証できる力がついてることも本当に有難いです。</p><p>騙される事なく、この時代をしっかりと目撃して行きたいです。</p><p>いつもわかりやすい解説をありがとうございます。</p></div></details></li>
-          <li class="vi"><details class="vd"><summary><span class="va"><svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M2 64C2 51 14 47 32 47S62 51 62 64Z" fill="#c9a766"/><rect x="27" y="36" width="10" height="13" rx="4" fill="#c9a766"/><ellipse cx="32" cy="29" rx="11.6" ry="13.2" fill="#c9a766"/></svg></span><span class="vtx"><span class="vwho">TMさん｜50代・男性／訪問介護事業所経営者</span><span class="vt">物事の「真実は何か」を探し求める大切さに気づきました。</span></span></summary><div class="vbody"><p>訪問介護事業を営む私にとって、Bible Realityの受講は自分自身を大きく変えるきっかけとなりました。物事の「真実は何か」を探し求める大切さに気づかされたのです。</p><p>現在、多くの高齢者はいわゆるオールドメディアの情報のみで判断をしており、それはご家族においても同様です。</p><p>しかし、この講座で学んだことで、私からより正しい情報をお伝えできるようになりました。</p><p>これまで耳にしていた情報とは異なる視点に触れることで、高齢者ご自身が「考えるきっかけ」を持ち、それが結果として心身の活性化にも繋がっています。</p><p>一人でも多くの高齢者はもちろん、周囲のケアマネジャーやご家族にも、ぜひこのBible Realityを知っていただきたいです。心からそう思わせてくれる講座でした。</p></div></details></li>
-          <li class="vi"><details class="vd"><summary><span class="va"><svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M7 64C7 52 17 47.5 32 47.5S57 52 57 64Z" fill="#c9a766"/><circle cx="32" cy="11.5" r="6.2" fill="#c9a766"/><rect x="27" y="36" width="10" height="13" rx="4" fill="#c9a766"/><ellipse cx="32" cy="29" rx="10.6" ry="13.2" fill="#c9a766"/><path d="M19.6 28C18 11 46 11 44.4 28Z" fill="#c9a766"/></svg></span><span class="vtx"><span class="vwho">KYさん｜50代・女性／自営業</span><span class="vt">なるほど！そうか！と毎回拍手喝采です。</span></span></summary><div class="vbody"><p>この講座で聖書が信頼に値する歴史書・預言書であることが分かり、目から鱗がボロボロ落ちました。</p><p>聖書そのものや神道・古代日本に関する解説の回も面白いし、最新の世界情勢を取り上げる回では、聖書を知らないと得られない視点での読み解きに、なるほど！そうか！と毎回拍手喝采です。</p><p>聖書に書かれた預言が刻々と進んでいることも手に取るように分かり、とてもエキサイティングであると同時に、この終末の時代をどう生きるかを考えさせられます。</p><p>この講座に出会っていなかったら、世の中に飛び交う様々な情報に振り回されたり、不安になったり、漠然と生きていたりしていたと思います。</p><p>共に講座を聞き、シェアし合う仲間に出会えたことも財産です。</p><p>これからの講座にも期待しかありません。いつも有難うございます！</p></div></details></li>
-          <li class="vi"><details class="vd"><summary><span class="va"><svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M7 64C7 52 17 47.5 32 47.5S57 52 57 64Z" fill="#c9a766"/><circle cx="22" cy="22" r="5" fill="#c9a766"/><circle cx="27" cy="16.5" r="5.4" fill="#c9a766"/><circle cx="32" cy="14.5" r="5.6" fill="#c9a766"/><circle cx="37" cy="16.5" r="5.4" fill="#c9a766"/><circle cx="42" cy="22" r="5" fill="#c9a766"/><circle cx="20.5" cy="30" r="4" fill="#c9a766"/><circle cx="43.5" cy="30" r="4" fill="#c9a766"/><rect x="27" y="36" width="10" height="13" rx="4" fill="#c9a766"/><ellipse cx="32" cy="29" rx="10.6" ry="13.2" fill="#c9a766"/></svg></span><span class="vtx"><span class="vwho">YNさん｜70代・女性</span><span class="vt">もしこの講座を知らなかったら、混迷を深める今、どうしていいか分からなくなっていたと思います。</span></span></summary><div class="vbody"><p>Bible Realityに出逢わなかったら、「聖書」は西洋のキリスト教の経典と思っていたままだったでしょう。</p><p>でもそうではなく、西洋のキリスト教というものが出来る遥か昔から「聖書」は存在していたことを知りました。</p><p>受講を重ねるうちに、世界は「聖書」の通りに進んでいること、また近日の考古学の回からは、「聖書」は創作ではない最古の事実の歴史書であることを確信しました。</p><p>もしBible Realityを知らなかったら、混迷を深めている今、どうしていいか分からなくなっていたと思います。</p><p>共に学びシェア出来る仲間がいることも大きな恵みです。</p><p>今、情報の波が押し寄せて何を選択して良いのか分からずにいる方々に、是非受講をして欲しい講座です。</p></div></details></li>
-          <li class="vi"><details class="vd"><summary><span class="va"><svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M7 64C7 52 17 47.5 32 47.5S57 52 57 64Z" fill="#c9a766"/><path d="M19 28C17 10 47 10 45 28L47 43Q32 48 17 43Z" fill="#c9a766"/><rect x="27" y="36" width="10" height="13" rx="4" fill="#c9a766"/><ellipse cx="32" cy="29" rx="10.6" ry="13.2" fill="#c9a766"/><path d="M19.6 28C18 11 46 11 44.4 28Z" fill="#c9a766"/></svg></span><span class="vtx"><span class="vwho">YGさん｜60代・女性／介護職</span><span class="vt">月額料金にひるんで4か月。入ってすぐに、もっと早く入ればよかった！</span></span></summary><div class="vbody"><p>小学校に入ったあたりから私はイエス・キリストが好き、イエスが私の神と何の根拠もなく信じて（思い込んで）いました。</p><p>中学の時に日本基督教団の中学生向け日曜学校に通ったがピンとこず、ではカトリックだと、20代後半に受洗講座を受けて洗礼も受けたけど、やっぱり違うとあっという間に行かなくなり、コロナ前に、引きこもりから社会復帰するために何十年ぶりに改めて1年ほどカトリック教会にお世話になりましたが、ちょうどよい時に？コロナ騒ぎになり、日曜日の番組やBible Realityに出会うことができました。</p><p>なんちゃってクリスチャンであり、なんちゃってカトリックだった私は、Bible Realityを受講するようになって本当に驚きました。</p><p>聖書ってこういうものだったのか？知らなかった。</p><p>聖書が預言書だったことも知らなかった。</p><p>ほとんど何も知らずふんわり知ってる気になっているだけだった。</p><p>聖書をどのように読んでいくのかの基本の基を、一から順番に視聴することにより知ることができました。</p><p>カトリックに関して違和感を感じたことの答え合わせもできました。（中学の時に通っていた日曜学校に関しても同じだった。）</p><p>聖書を基本に世の中を考えることの大切さを知ることができ、何が正しくて何がおかしいかの基準ができました。そして心のなかに芯ができました。</p><p>聖書のような本は他にはない。</p><p>そして、その聖書をここまで深く広く学べる講座も他にはない。</p><p>参加月額にひるんで4ヶ月ほど悩んだが、入ってすぐに、もっと早く入ればよかった！と後悔しつつ感動して、それから毎回感動し続けています。</p><p>Bible Realityにたどり着けて本当に良かったです。</p></div></details></li>
-        </ol>
-      </details>
-    </div>
-  </div>
-</section>
 <section class="hybrid" id="hybrid">
   <div class="wrap">
     <p class="eyebrow reveal">Online × Real</p>
@@ -1719,8 +2118,6 @@ setTimeout(fit,400);setTimeout(fit,1500);mq.addEventListener&&mq.addEventListene
 
 <!-- METHOD -->
 <!-- ARCHIVE -->
-<!-- VOICES:START -->
-<!-- VOICES:END -->
 
 <!-- FAQ -->
 <section class="faq" id="faq" style="padding-top:20px">
@@ -2021,13 +2418,38 @@ function clearTitle(){
     layout();
   }
 }
+const ttl=hi.querySelector('.hero-ttl');
+function placeTitle(){
+  /* 見出しを、背景画像のタイトルがあった高さに中央合わせする */
+  if(!ttl)return;
+  const m=/scale\(([\d.]+)\)/.exec(hi.style.transform),z=m?+m[1]:1;
+  const hiTop=hi.getBoundingClientRect().top,pc=artD&&getComputedStyle(artD).display!=='none',im=pc?artD:art;
+  if(!im)return;
+  let c;
+  if(pc){const H=Math.floor((probe.offsetHeight||innerHeight)-mq.offsetHeight),sc=Math.max(hero.clientWidth/1600,1.12*H/900),ih=900*sc;c=hero.getBoundingClientRect().top-.06*H+.275*ih-.22*Math.max(0,ih-1.12*H)}
+  else{const r=im.getBoundingClientRect(),h=r.height,ih=900*Math.max(r.width/1600,h/900);c=r.top+(h-ih)*.38+.26*ih}
+  const top=Math.max((c-hiTop)/z-ttl.offsetHeight/2,pc?0:im.offsetTop+4);
+  ttl.style.top=top+'px';
+}
+/* 1画面目: 見出し・画像・本文・ボタン・流れる帯が、どの端末でもちょうど収まるようにする。まず画像の高さで調整し、足りないときだけ全体を縮める */
+function sizeArt(h,w){
+  art.style.setProperty('aspect-ratio','auto','important');
+  art.style.setProperty('height',h+'px','important');
+  art.style.setProperty('width',w+'px','important');
+  art.style.setProperty('margin-left','calc(50% - '+(w/2)+'px)','important');
+  art.style.setProperty('margin-right','calc(50% - '+(w/2)+'px)','important');
+}
 function fit(){
-  if(art)art.style.aspectRatio='';
-  hi.style.paddingTop='';
-  let z=layout();
-  /* 縮小しすぎて文字が小さくなる画面では、先に宝箱の画像を低く(横に長く)して、文字の大きさを保つ */
-  if(art&&z<ZT&&getComputedStyle(art).display!=='none'){for(const r of [1.7,1.9,2.1,2.25]){art.style.aspectRatio=r+'/1';z=layout();if(z>=ZT)break}}
-  clearTitle();
+  if(!art)return;
+  ['aspect-ratio','height','width','margin-left','margin-right'].forEach(k=>art.style.removeProperty(k));
+  hi.style.transform='';hi.style.width='';hi.style.marginBottom='';
+  if(getComputedStyle(art).position==='absolute')return;
+  const H=probe.offsetHeight||innerHeight,cw=document.documentElement.clientWidth,pc=cw>=900;
+  const w=Math.min(cw,1800),maxH=pc?w/3:w/1.35,minH=Math.min(H*(pc?.3:.2),maxH);
+  const bottom=()=>mq.getBoundingClientRect().bottom+scrollY;
+  let h=maxH;sizeArt(h,w);
+  for(let i=0;i<3;i++){const d=bottom()-H;if(Math.abs(d)<2)break;h=Math.max(minH,Math.min(maxH,h-d));sizeArt(h,w)}
+  if(bottom()-H>2){const z=layout();sizeArt(h,w/z)}
 }
 fit();
 (function(){const root=document.documentElement;let done=false;function release(){if(done)return;done=true;fit();requestAnimationFrame(()=>{root.classList.remove('fitwait');setTimeout(()=>root.classList.add('hd'),3200)})}
@@ -2133,5 +2555,122 @@ $$('.th').forEach(el=>{
 (function(){var b=document.getElementById('kbcbtn'),m=document.getElementById('kbcmore');if(!b||!m)return;
 b.addEventListener('click',function(){var o=m.hidden;m.hidden=!o;b.setAttribute('aria-expanded',o?'true':'false');b.firstChild.nodeValue=o?'写真を閉じる':'ほかの写真も見る';});})();
 </script>
+<script>[].forEach.call(document.querySelectorAll(".trplay"),function(b){
+b.addEventListener("click",function(){var m=document.createElement("div");m.className="trmodal";m.setAttribute("role","dialog");m.setAttribute("aria-label",b.getAttribute("data-title"));
+var v=document.createElement("video");v.controls=true;v.playsInline=true;v.setAttribute("playsinline","");v.preload="auto";v.src=b.getAttribute("data-v");
+var x=document.createElement("button");x.type="button";x.textContent="×";x.setAttribute("aria-label","閉じる");
+function close(){v.pause();m.remove();removeEventListener("keydown",key);b.focus({preventScroll:true})}
+function key(e){if(e.key==="Escape")close()}
+x.onclick=close;m.addEventListener("click",function(e){if(e.target===m)close()});addEventListener("keydown",key);
+[].forEach.call(document.querySelectorAll("video"),function(o){if(o.id!=="pvvid")o.pause()});
+if(window.brTrack)window.brTrack(v,b);
+var v2=b.getAttribute("data-v2"),tabs=null;if(v2){tabs=document.createElement("div");tabs.className="trtabs";var src=[b.getAttribute("data-v"),v2],cur=0,go=function(i){cur=i;[].forEach.call(tabs.children,function(t,k){t.setAttribute("aria-pressed",k===i)});v.src=src[i];var p=v.play();if(p&&p.catch)p.catch(function(){})};[b.getAttribute("data-n"),b.getAttribute("data-n2")].forEach(function(n,i){var t=document.createElement("button");t.type="button";t.textContent=n;t.setAttribute("aria-pressed","false");t.onclick=function(){go(i)};tabs.appendChild(t)});v.addEventListener("ended",function(){if(cur===0)go(1)});m.appendChild(tabs);cur=+b.getAttribute("data-start")||0;b.removeAttribute("data-start");v.src=src[cur];tabs.children[cur].setAttribute("aria-pressed","true")}
+m.appendChild(v);m.appendChild(x);document.body.appendChild(m);
+var r=v.play();if(r&&r.catch)r.catch(function(){})})});
+[].forEach.call(document.querySelectorAll(".trnums button"),function(c){c.addEventListener("click",function(){var b=c.closest(".trpick").querySelector(".trplay");b.setAttribute("data-start",c.getAttribute("data-i"));b.click()})});</script>
+<style>
+/* phones only: shorter archive / method / online x real sections */
+@media(max-width:599px){
+#archive{padding-top:28px!important;padding-bottom:22px!important}
+#archive .title,#hybrid .title{font-size:26px!important;line-height:1.4!important}
+#archive .lead,#method .lead{font-size:13.5px!important;line-height:1.7!important;margin-top:10px!important}
+#archive .lead br,#method .lead br{display:none}
+#archive .arc-list{display:grid!important;grid-template-columns:1fr 1fr;gap:8px;margin-top:14px!important;border:0!important}
+#archive .arc-list .ai{padding:10px!important;border:1px solid rgba(201,154,60,.28)!important;border-radius:8px}
+#archive .arc-list .ai h4{font-size:13px!important;line-height:1.45!important}
+#archive .arc-list .ai p{font-size:11.5px!important;line-height:1.6!important;margin-top:3px!important}
+#method{padding-top:24px!important;padding-bottom:24px!important}
+#method .quote-title{font-size:21px!important;line-height:1.5!important}
+#method .quote-title br{line-height:1}
+#method .steps2{margin-top:12px!important}
+#method .steps2 li{padding:10px 12px!important;column-gap:10px!important}
+#method .steps2 li *{margin-top:0!important;margin-bottom:0!important;line-height:1.55!important}
+#method .steps2 li div *{font-size:13px}
+#hybrid{padding-top:26px!important;padding-bottom:26px!important}
+#hybrid .two{margin-top:18px!important;gap:10px!important}
+#hybrid .pane{padding:14px!important}
+#hybrid .pane .pic{height:96px!important;width:100%!important;object-fit:cover;margin-bottom:8px!important}
+#hybrid .pane h3{font-size:17px!important;line-height:1.45!important;margin-top:4px!important}
+#hybrid .pane p{font-size:13px!important;line-height:1.65!important}
+#hybrid .pane ul{margin-top:8px!important}
+#hybrid .pane li{font-size:12.5px!important;line-height:1.6!important;padding-top:2px!important;padding-bottom:2px!important;margin:0!important}
+#hybrid .pane .oknote{margin-top:8px!important;padding:8px!important;font-size:12px!important;line-height:1.6!important}
+#hybrid .venue{display:grid!important;grid-template-columns:1fr;gap:8px;margin-top:10px!important}
+#hybrid .venue figure{margin:0!important;min-width:0}
+#hybrid .venue img{width:100%!important;height:auto!important;aspect-ratio:3/2;object-fit:cover}
+#hybrid .venue figcaption{grid-column:1/-1;font-size:11px!important}
+#hybrid .kbc{margin-top:18px!important}
+#hybrid .kbc h3{font-size:15px!important;line-height:1.5!important}
+#hybrid .kbc .kbclead{font-size:12.5px!important;line-height:1.6!important;margin-top:4px!important}
+#hybrid .kbc .menu{grid-template-columns:1fr 1fr!important;gap:6px!important;margin-top:8px!important}
+#hybrid .kbc .menu figure{margin:0!important;min-width:0}
+#hybrid .kbc .menu img{width:100%!important;height:auto!important;aspect-ratio:3/2;object-fit:cover}
+#hybrid .kbc .menu figcaption{font-size:9px!important;line-height:1.3!important}
+#hybrid .kbcbtnwrap{margin-top:8px!important}
+#hybrid .kbcbtn{padding:8px 12px!important;font-size:13px!important}
+#hybrid .kbcnote{margin-top:4px!important;font-size:12px!important}
+}
+</style>
+<style>/* top screen: price button hidden (delete this line to restore) */.hero .hx .hxgo{display:none!important}</style>
+<style>/* top screen headline, in the place of the old price button */
+.hero .hx .hxsay{margin:4.6vh 0 0;font-family:var(--serif);font-weight:800;font-size:min(5.6vw,3.2vh,30px);line-height:1.5;letter-spacing:.04em;color:#fbf1da;white-space:nowrap;text-align:center;text-shadow:0 0 3px #000,0 2px 8px #000,0 0 18px rgba(0,0,0,.9)}
+.hero .hx .hxsay em{font-style:normal;color:#ffd04d}
+@media(min-width:900px) and (min-height:501px){.hero .hx>.hxsay{position:absolute;left:50%;transform:translateX(-50%);top:calc(var(--w)*.522);margin:0;font-size:calc(var(--w)*.031)}}
+@media(orientation:landscape) and (max-height:500px){.hero .hx .hxsay{margin-top:2vh;font-size:min(3vw,6vh)}}
+#track{padding-top:28px}
+</style>
+<style>/* top screen headline drawn as the gold-framed button */
+.hero .hx .hxsay{display:flex;align-items:center;justify-content:center;gap:8px;width:max-content;max-width:96vw;box-sizing:border-box;padding:11px 14px;border:1px solid #c99a3c;border-radius:6px;box-shadow:inset 0 0 0 3px rgba(8,7,10,.55),inset 0 0 0 4px rgba(201,154,60,.6);background:rgba(8,7,10,.55);text-decoration:none;font-size:min(4.6vw,2.8vh,24px);letter-spacing:.02em;cursor:pointer;pointer-events:auto}
+.hero .hx .hxsay::before,.hero .hx .hxsay::after{color:#e2b552;font-size:14px;line-height:1}
+.hero .hx .hxsay::before{content:"\2192"}.hero .hx .hxsay::after{content:"\2190"}
+@media(min-width:900px) and (min-height:501px){.hero .hx>.hxsay{top:calc(var(--w)*.516);padding:calc(var(--w)*.008) calc(var(--w)*.018);gap:calc(var(--w)*.012);font-size:calc(var(--w)*.026)}}
+@media(orientation:landscape) and (max-height:500px){.hero .hx .hxsay{padding:5px 10px;font-size:min(2.8vw,5.4vh)}}
+</style>
+<style>#trru{scroll-margin-top:140px}</style>
+<style>/* top screen: arrow under the button; spread out layout with a four line description on upright phones */
+.hero .hx .hx4m{display:none}
+.hero .hx .hxarrow{display:block;width:34px;margin:8px auto 0;line-height:0;flex:none;pointer-events:auto}
+.hero .hx .hxarrow svg{display:block;width:100%;height:auto;filter:drop-shadow(0 1px 4px #000)}
+@media(min-width:900px) and (min-height:501px){.hero .hx>.hxsay{top:calc(var(--w)*.49)}.hero .hx>.hxarrow{position:absolute;left:50%;transform:translateX(-50%);top:calc(var(--w)*.539);width:calc(var(--w)*.03);margin:0}}
+@media(orientation:landscape) and (max-height:500px){.hero .hx .hxarrow{width:22px;margin-top:2px}}
+@media(max-width:599px) and (orientation:portrait){
+.hero .hero-inner>.hx{justify-content:flex-start}
+.hero .hx .hx1{margin-top:6vh}
+.hero .hx .hx2{margin-top:auto}
+.hero .hx .hx3{margin-top:3.2vh}
+.hero .hx .hx4{display:none}
+.hero .hx .hx4m{--k:min(.066vw,.031vh);order:0;display:flex;flex-direction:column;align-items:center;gap:.5vh;margin-top:12.5vw}
+.hero .hx .hx4m img{width:calc(var(--w4)*var(--k));max-width:none;height:auto}
+.hero .hx .hxsay{margin-top:auto}
+.hero .hx .hxarrow{width:42px;margin-top:2vh;margin-bottom:2.6vh}
+}
+</style>
+<style>/* wide screens: button a little lower, arrow clear of its frame */
+@media(min-width:900px) and (min-height:501px){.hero .hx>.hxsay{top:calc(var(--w)*.51);padding:calc(var(--w)*.005) calc(var(--w)*.018);font-size:calc(var(--w)*.024)}.hero .hx>.hxarrow{top:calc(var(--w)*.565);width:calc(var(--w)*.028)}}
+</style>
+<style>/* top headline button: round gold with chevron (delete this block to restore) */
+.hero .hx>.hxsay{display:flex;align-items:center;justify-content:center;gap:.35em;width:max-content;max-width:96vw;box-sizing:border-box;height:2.5em;padding:0 .35em 0 .8em;border:2px solid #f5e2a6;border-radius:999px;background:linear-gradient(90deg,rgba(122,74,6,.36),rgba(122,74,6,.08) 16%,rgba(122,74,6,0) 34%,rgba(122,74,6,0) 66%,rgba(122,74,6,.08) 84%,rgba(122,74,6,.36)),linear-gradient(180deg,#f2e3a6 0%,#efe09a 18%,#e6cb7a 45%,#d6b056 68%,#c4922f 88%,#b9862a 100%);background-origin:border-box;box-shadow:inset 0 2px 2px rgba(255,250,225,.8),inset 0 -3px 5px rgba(120,76,10,.55),0 0 0 1.5px #8a5c16,0 0 14px rgba(232,180,70,.35),0 8px 18px rgba(0,0,0,.65);filter:none;font-size:min(5.35vw,3.2vh,32px);font-weight:900;letter-spacing:0;text-shadow:none}
+.hero .hx>.hxsay::before{content:none}
+.hero .hx>.hxsay::after{content:"";flex:none;font-size:inherit;width:1.2em;height:1.2em;background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2040%2040%22%3E%3Ccircle%20cx%3D%2220%22%20cy%3D%2220%22%20r%3D%2220%22%20fill%3D%22%232a1a07%22/%3E%3Cpath%20d%3D%22M13%2017.5L20%2024L27%2017.5%22%20fill%3D%22none%22%20stroke%3D%22%23f3dd9c%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22/%3E%3C/svg%3E") center/contain no-repeat}
+.hero .hx>.hxsay span,.hero .hx>.hxsay em{color:#140b02;text-shadow:0 1px 0 rgba(255,244,205,.45)}
+.hero .hx>.hxarrow{display:none}
+@media(max-width:599px) and (orientation:portrait){.hero .hx>.hxsay{margin-bottom:5vh}}
+@media(min-width:900px) and (min-height:501px){.hero .hx>.hxsay{top:calc(var(--w)*.497);height:calc(var(--w)*.064);gap:.63em;padding:0 .57em 0 1.59em;font-size:calc(var(--w)*.0315)}.hero .hx>.hxsay::after{width:1.17em;height:1.17em}}
+@media(orientation:landscape) and (max-height:500px){.hero .hx>.hxsay{height:2.2em;font-size:min(3vw,6vh)}}
+</style>
+<style>/* track record: description above thumbnail (delete this block to restore) */
+#track .trw .trlist .trow{display:flex;flex-direction:column;align-items:stretch}
+#track .trw .trlist .trow .trb{order:-1;margin:6px 2px 12px}
+#track .trw .trlist .trow .trpick{margin-top:auto}
+</style>
+<style>/* track record: one gold line beside text and thumbnail (delete this block to restore) */
+#track .trw .trlist .trow{position:relative;padding:8px 8px 8px 22px}
+#track .trw .trlist .trow::before{content:"";position:absolute;left:9px;top:14px;bottom:8px;width:2.25px;border-radius:2px;background:#f9c953}
+#track .trw .trlist .trow .trb{border-left:0;padding-left:0;margin-left:0;margin-right:0}
+</style>
+<style>/* top headline button: heavier text, higher on phones (delete this block to restore) */
+.hero .hx>.hxsay span,.hero .hx>.hxsay em{-webkit-text-stroke:.028em #140b02;paint-order:stroke fill}
+@media(max-width:599px) and (orientation:portrait){.hero .hx>.hxsay{position:relative;top:calc(-1 * clamp(20px,22vh - 112px,80px))}}
+</style>
 </body>
 </html>

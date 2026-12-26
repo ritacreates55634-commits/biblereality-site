@@ -101,6 +101,15 @@ li::before{content:"◆";position:absolute;left:0;color:var(--gold3);font-size:.
 .note{font-size:.82rem;color:var(--sub);margin-top:12px}
 footer{text-align:center;font-size:.82rem;color:var(--sub);padding:30px 20px 46px;border-top:1px solid var(--line);margin-top:40px}
 .arc{display:table;margin:14px auto 6px;padding:7px 22px;font-size:1.08rem;font-weight:900;letter-spacing:.05em;color:#1b1100;background:linear-gradient(180deg,#fff0a8,#ffd04d 60%,#eaa81c);border-radius:999px;box-shadow:0 0 18px rgba(255,208,77,.35)}
+.price .p-lead{margin-top:14px;font-family:var(--serif);font-weight:800;font-size:clamp(1.1rem,4.4vw,1.35rem)}
+.price .p-was{margin-top:12px;color:var(--sub)}
+.price .p-now{font-weight:900;font-size:1.15rem;color:var(--gold1)}
+.price .arc{padding:7px 14px;font-size:clamp(.88rem,3.8vw,1.08rem);letter-spacing:0;white-space:nowrap}
+.price .p-free{margin:6px 0 18px;padding:11px 12px;border:1px solid rgba(255,208,77,.75);border-radius:12px;background:rgba(255,208,77,.1);color:var(--gold1);font-weight:700;font-size:clamp(.98rem,4vw,1.12rem);line-height:1.7}
+.price b{font-size:clamp(3.6rem,17vw,6rem);line-height:1.1;margin:6px 0 4px}
+.price b .num{background:linear-gradient(180deg,#f7c64a 0%,#d98a12 50%,#ffe58a 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.price b .yen{font-family:'Noto Sans JP',sans-serif;font-size:.34em;color:var(--gold1);margin-left:6px}
+.price .p-pay{display:block}
 </style>
 </head>
 <body>
@@ -112,8 +121,13 @@ footer{text-align:center;font-size:.82rem;color:var(--sub);padding:30px 20px 46p
 
 <h2>プランと価格</h2>
 <div class="card price"><span>「Bible Reality 聖書がわかれば世界が読める」</span>
-<p class="arc">全回アーカイブ見放題</p>
-<b>毎月 4,500円</b><small>お支払方法：クレジット決済（Stripe）／銀行振込</small></div>
+<p class="p-lead">毎月2回、各120分の徹底解説。<br>隔週水曜日開催</p>
+<p class="arc">140回以上の過去講座も見放題</p>
+<p class="p-was">月額7,000円への価格改定前</p>
+<p class="p-now">今なら月額</p>
+<b><span class="num">4,500</span><span class="yen">円</span></b>
+<p class="p-free"><span style="display:inline-block">いつでも解約可能・</span><span style="display:inline-block">契約期間の縛りなし</span></p>
+<small class="p-pay">お支払いはクレジット決済、銀行振込、会場での現金払いに対応。退会はメールで随時受け付けています。</small></div>
 
 <h2>キャンセルポリシー</h2>
 <div class="card">
